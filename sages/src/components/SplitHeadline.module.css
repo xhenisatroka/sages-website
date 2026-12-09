@@ -1,0 +1,21 @@
+.headline {
+  display: block;
+}
+
+.line {
+  display: block;
+}
+
+.mask {
+  display: inline-block;
+  overflow: hidden;
+  /* room for descenders and Albanian/Italian accents above caps */
+  padding: 0.12em 0 0.06em;
+  margin: -0.12em 0 -0.06em;
+  vertical-align: top;
+}
+
+.word {
+  display: inline-block;
+  will-change: transform;
+}

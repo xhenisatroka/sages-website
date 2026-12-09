@@ -1,0 +1,211 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: var(--space-xl) clamp(2rem, 1rem + 4vw, 5rem);
+  align-items: center;
+  padding-top: calc(var(--nav-h) + clamp(2rem, 1rem + 4vw, 4.5rem));
+  padding-bottom: var(--space-xl);
+}
+
+.copy {
+  display: grid;
+  gap: 1.4rem;
+  max-width: 40rem;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.title {
+  font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
+  font-weight: 300;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.title > span:nth-child(2) {
+  font-style: italic;
+}
+
+.sub {
+  font-size: var(--step-1);
+  line-height: 1.6;
+  opacity: 0.86;
+}
+
+.bullets {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.bullets li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+
+.bullets svg {
+  flex: none;
+  margin-top: 0.15em;
+  color: var(--accent);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+.media {
+  position: relative;
+  min-width: 0;
+}
+
+/* "Today's ledger" card over the image */
+.ledger {
+  position: absolute;
+  left: clamp(-1.5rem, -2vw, -0.5rem);
+  bottom: 2rem;
+  width: min(19rem, 80%);
+  padding: 1.1rem 1.25rem;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow);
+}
+
+.ledgerHead {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.ledger ul {
+  list-style: none;
+}
+
+.ledger li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.92rem;
+  transform-origin: left center;
+}
+
+.ledger li:last-child {
+  border-bottom: 0;
+}
+
+.ledger li span:last-child {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.ok {
+  color: var(--accent-text);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .ledger {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: auto;
+    margin: -3.5rem 1rem 0;
+  }
+}
+
+/* ---- Visual layer: glow, parallax frame, floating chips ---- */
+.media {
+  isolation: isolate;
+}
+
+.glow {
+  position: absolute;
+  inset: -12% -10% auto auto;
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent) 0%, transparent 65%);
+  opacity: 0.35;
+  filter: blur(40px);
+  z-index: -1;
+  animation: drift 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(-6%, 8%, 0) scale(1.12); }
+}
+
+.frame {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.parallax {
+  position: relative;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.parallax::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, transparent 55%, color-mix(in srgb, var(--accent) 22%, transparent));
+  pointer-events: none;
+}
+
+.chip {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  white-space: nowrap;
+  color: var(--text);
+}
+
+.chip::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--glow);
+}
+
+@media (max-width: 900px) {
+  .chip {
+    font-size: 0.68rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow {
+    animation: none;
+  }
+}

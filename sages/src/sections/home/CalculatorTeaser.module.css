@@ -1,0 +1,133 @@
+.section {
+  padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+}
+
+/* A single panel: controls on the left, chart and totals on the right */
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 1rem + 2vw, 3rem);
+  padding: clamp(1.5rem, 1rem + 2vw, 3rem);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg-elev);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), transparent 70%);
+}
+
+.control {
+  grid-row: 1 / span 2;
+  display: grid;
+  align-content: start;
+  gap: 0.8rem;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 2rem + 4vw, 5.2rem);
+  line-height: 0.95;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.scale {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+/* 12 bars that climb as hours are handed over across the year */
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(4px, 0.4vw, 8px);
+  height: clamp(200px, 22vw, 280px);
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.barCell {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar {
+  display: block;
+  width: 100%;
+  min-height: 4px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 35%, transparent));
+}
+
+.results {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin-top: 0.2rem;
+}
+
+.results p {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.big {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 1.6vw, 2.8rem);
+  line-height: 1;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.unit {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.cta {
+  grid-column: 1 / -1;
+  margin-top: var(--space-s);
+}
+
+/* Charts sit under the controls on narrower screens */
+@media (max-width: 960px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+  .control {
+    grid-row: auto;
+  }
+  .chart,
+  .results {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .results {
+    grid-template-columns: 1fr;
+  }
+}

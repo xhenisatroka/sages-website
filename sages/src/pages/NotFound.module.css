@@ -1,0 +1,113 @@
+.wrap {
+  min-height: 92vh;
+  display: grid;
+  grid-template-columns: 6fr 6fr;
+  gap: var(--space-2xl);
+  align-items: center;
+  padding-top: calc(var(--nav-h) + var(--space-xl));
+}
+
+.copy {
+  display: grid;
+  gap: var(--space-l);
+  align-content: center;
+}
+
+.title {
+  font-size: clamp(2rem, 1.35rem + 2.4vw, 3.25rem);
+  font-weight: 300;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  max-width: 12ch;
+  overflow-wrap: break-word;
+}
+
+.body {
+  color: var(--text-muted);
+  font-size: var(--step-1);
+  max-width: 40ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+}
+
+/* Filing drawer built from stacked index cards */
+.drawer {
+  position: relative;
+  height: 420px;
+  max-width: 460px;
+  width: 100%;
+  justify-self: center;
+  perspective: 900px;
+}
+
+.card {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 70px;
+  height: 230px;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px 6px 0 0;
+  background: var(--paper);
+  color: var(--text-muted);
+  box-shadow: 0 -6px 14px -10px rgba(0, 0, 0, 0.4);
+}
+
+/* Fan the cards back into the drawer */
+.card:nth-child(1) { bottom: 150px; }
+.card:nth-child(2) { bottom: 140px; }
+.card:nth-child(3) { bottom: 130px; }
+.card:nth-child(4) { bottom: 120px; }
+.card:nth-child(5) { bottom: 110px; }
+.card:nth-child(6) { bottom: 100px; }
+.card:nth-child(7) { bottom: 90px; }
+.card:nth-child(8) { bottom: 80px; }
+.card:nth-child(9) { bottom: 70px; }
+
+.lost {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--shadow);
+}
+
+.lost span {
+  font-size: 1.6rem;
+}
+
+.front {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 15;
+  height: 130px;
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  display: grid;
+  place-items: center;
+}
+
+.handle {
+  width: 30%;
+  height: 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-sunken);
+}
+
+@media (max-width: 860px) {
+  .wrap {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .drawer {
+    height: 360px;
+  }
+}

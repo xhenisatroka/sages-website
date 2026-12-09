@@ -1,0 +1,93 @@
+.section {
+  padding-top: var(--space-2xl);
+}
+
+.outer {
+  position: relative;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-xl);
+  overflow: hidden;
+}
+
+.clock {
+  margin-inline: var(--gutter);
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.clockFill {
+  display: block;
+  height: 3px;
+  margin-top: -1px;
+  background: var(--accent);
+}
+
+.track {
+  list-style: none;
+  display: flex;
+  gap: 14px;
+  padding-inline: var(--gutter);
+  width: max-content;
+}
+
+.card {
+  width: clamp(300px, 28vw, 420px);
+  min-height: 340px;
+  display: grid;
+  align-content: start;
+  gap: 0.8rem;
+  padding: 1.75rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+}
+
+.card:nth-child(even) {
+  margin-top: 60px;
+}
+
+.time {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 1.6vw, 2.8rem);
+  font-weight: 300;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-text);
+}
+
+.title {
+  font-size: var(--step-2);
+}
+
+/* Vertical fallback */
+.stack {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.stackItem {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 2fr) 10fr;
+  gap: var(--space-l);
+  padding-block: var(--space-l);
+  border-bottom: 1px solid var(--line);
+}
+
+.stackItem .time {
+  font-size: var(--step-3);
+}
+
+@media (max-width: 520px) {
+  .stackItem {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}

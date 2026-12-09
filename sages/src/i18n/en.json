@@ -1,0 +1,1019 @@
+{
+  "a11y": {
+    "skip": "Skip to content",
+    "navigated": "Page loaded: {{title}}"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "tourism": "Tourism",
+    "process": "Process",
+    "about": "About",
+    "calculator": "Calculator",
+    "work": "Work",
+    "contact": "Contact",
+    "homeLabel": "SAGES, back to home",
+    "main": "Main",
+    "language": "Language",
+    "menu": "Menu",
+    "close": "Close menu",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme"
+  },
+  "common": {
+    "placeholder": "Placeholder",
+    "placeholderNote": "Sample details, to be replaced",
+    "viewAll": "See all services",
+    "details": "Read more",
+    "step": "Step"
+  },
+  "marquee": {
+    "label": "What we handle",
+    "pause": "Pause the moving list",
+    "play": "Play the moving list",
+    "words": [
+      "Data entry",
+      "Accounting",
+      "ERP",
+      "CRM",
+      "Bookings",
+      "Back office",
+      "Reporting"
+    ]
+  },
+  "footer": {
+    "pages": "Pages",
+    "services": "Services",
+    "office": "Office",
+    "social": "Social profiles",
+    "preferences": "Language and theme",
+    "legal": "© {{year}} SAGES. Company registration details to be added.",
+    "made": "Made in Tirana for businesses everywhere",
+    "pitchLine1": "Hand us the paperwork.",
+    "pitchLine2": "Keep the business.",
+    "pitchBody": "Tell us where to reach you and what's piling up. We'll reply within one working day with a time for a free call.",
+    "follow": "Follow",
+    "form": {
+      "title": "Get a free proposal",
+      "email": "Your email",
+      "emailPlaceholder": "Your work email",
+      "service": "What do you need help with?",
+      "servicePlaceholder": "What's piling up?",
+      "submit": "Continue",
+      "note": "Next you can add details. No newsletter, no spam."
+    }
+  },
+  "cta": {
+    "secondary": "Estimate your hours",
+    "inline": {
+      "label": "Not sure where to start?",
+      "title": "Send us one messy month. We'll show you what we'd take off your desk.",
+      "body": "Share a sample of your invoices, bookings or records. In a free 30-minute call we'll walk through what we found, which tasks we'd take first and what it would cost. You'll get a written proposal within a week.",
+      "primary": "Book a free review"
+    },
+    "services": {
+      "label": "Combine services",
+      "title": "Need more than one? Most clients combine three or four.",
+      "body": "Tell us what's on your desk. We'll group it into one package with one team, one contact person and one monthly price, and adjust it as your season changes.",
+      "primary": "Build my package"
+    },
+    "tourism": {
+      "label": "Before the season starts",
+      "title": "Get your booking back office ready before summer.",
+      "body": "The best time to hand over reservations and supplier work is in spring, when there's time for a pilot. Book a call and we'll plan the handover around your season.",
+      "primary": "Plan my season"
+    },
+    "process": {
+      "label": "Step one takes 30 minutes",
+      "title": "Start with a short call. No commitment, no sales script.",
+      "body": "Tell us about your volumes and tools. If we're a good fit, you'll have a written proposal within a week. If we're not, we'll say so.",
+      "primary": "Book the first call"
+    },
+    "about": {
+      "label": "Meet the team",
+      "title": "Talk to the people who would actually do your work.",
+      "body": "No account managers in between. On the first call you'll meet the team lead who would run your back office, in your language.",
+      "primary": "Book a call"
+    },
+    "work": {
+      "label": "Your story could be next",
+      "title": "Have a backlog like one of these?",
+      "body": "Every case here started with a short call and a sample of real documents. Send us yours and we'll show you what we would change in the first month.",
+      "primary": "Start with a call"
+    },
+    "calculator": {
+      "label": "Turn the estimate into a plan",
+      "title": "Let's check these numbers against your real work.",
+      "body": "Send us a sample month and we'll replace the assumptions with real figures: which tasks we'd take, how many hours, and the price.",
+      "primary": "Discuss my estimate"
+    },
+    "detail": {
+      "label": "Want this off your desk?",
+      "title": "Tell us about your volume and tools.",
+      "body": "We'll reply within one working day with a short proposal: what we'd take on, how we'd check it and what it would cost.",
+      "primary": "Ask for a proposal"
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Back office, done wisely",
+      "description": "SAGES handles data entry, accounting records, tourism operations and back-office work for businesses in Albania and abroad, so you can run the business."
+    },
+    "hero": {
+      "label": "Back-office and admin outsourcing from Tirana",
+      "headline": "We do the back office,\nyou do the business.",
+      "sub": "SAGES is a team of accountants, administrators and operations specialists in Albania. We take over the work that slows companies down: entering invoices, keeping records straight, confirming bookings and preparing reports. You get a named team, written procedures and a weekly report, in English, Italian or Albanian.",
+      "primary": "Book a free call",
+      "secondary": "Explore services",
+      "scroll": "Scroll",
+      "caption": "Your paperwork, settling into rows",
+      "bullets": [
+        "Start with one task, add more when you're ready",
+        "Every batch checked by a second person",
+        "Same working hours as Italy and Central Europe"
+      ],
+      "ledger": {
+        "title": "Today's ledger",
+        "sample": "Sample",
+        "rows": [
+          {
+            "label": "Invoices entered",
+            "value": "148"
+          },
+          {
+            "label": "Bookings confirmed",
+            "value": "36"
+          },
+          {
+            "label": "Open errors",
+            "value": "0"
+          }
+        ]
+      },
+      "chips": [
+        "Invoices entered · 148",
+        "Second-person check ✓",
+        "Reply within 24 h"
+      ]
+    },
+    "calc": {
+      "label": "Hours-saved estimator",
+      "title": "How much time is admin costing you?",
+      "body": "Move the slider to the hours your team spends on admin each month. We assume we take over 65% of it.",
+      "hours": "Admin hours per month",
+      "resultHours": "hours back per year",
+      "resultMoney": "of time freed up",
+      "cta": "Open the full calculator"
+    },
+    "figures": {
+      "label": "Key figures",
+      "items": [
+        {
+          "value": "24 h",
+          "text": "Typical turnaround for data entry batches"
+        },
+        {
+          "value": "3",
+          "text": "Working languages: English, Italian, Albanian"
+        },
+        {
+          "value": "CET",
+          "text": "Same time zone as Rome, Vienna and Berlin"
+        },
+        {
+          "value": "2×",
+          "text": "Every batch reviewed by a second person"
+        }
+      ]
+    },
+    "why": {
+      "label": "Why Albania, why SAGES",
+      "title": "Close to Europe, fluent in your language, careful with your numbers.",
+      "body": "Albania has become a natural home for back-office work for Italian and European companies. Many people here speak Italian and English, and the working day matches yours. SAGES builds on that with a small, experienced team that treats your records with an accountant's care.",
+      "reasons": [
+        {
+          "title": "The same working day",
+          "text": "We're online when you are. Questions sent in the morning get answers before lunch, not the next day."
+        },
+        {
+          "title": "Your language, written and spoken",
+          "text": "Emails, procedures and reports in English, Italian or Albanian, so nothing gets lost in translation."
+        },
+        {
+          "title": "Costs that make sense",
+          "text": "You pay for the hours you use, with no recruiting, office space or training costs on your side."
+        },
+        {
+          "title": "Your data handled carefully",
+          "text": "Signed confidentiality agreements, access only to what we need, and work done inside your own systems."
+        }
+      ]
+    },
+    "services": {
+      "label": "What we take on",
+      "title": "The work that keeps a company running.",
+      "body": "Most clients start with one of these and add more within a few months. Each service has its own procedures, its own checks and its own weekly report.",
+      "all": "See all nine services"
+    },
+    "tourism": {
+      "label": "For tour operators, agencies and hotels",
+      "title": "High season, handled.",
+      "body": "In summer, reservations, contracts, guests and suppliers all move at once. We confirm every booking the same day, chase every unsigned contract and check every supplier invoice against what was booked. Your team can spend the season with travellers instead of inboxes.",
+      "points": [
+        "Reservations and changes",
+        "Client and supplier contracts",
+        "Guest records and follow-ups",
+        "Season-end reconciliation"
+      ],
+      "cta": "See tourism support"
+    },
+    "industries": {
+      "label": "Who we work with",
+      "title": "Built for companies with lots of paperwork and small teams.",
+      "items": [
+        {
+          "name": "Tourism and travel",
+          "text": "Tour operators and agencies with seasonal peaks in bookings and supplier work."
+        },
+        {
+          "name": "Hospitality",
+          "text": "Hotels and guesthouses that need clean guest records and supplier invoices checked."
+        },
+        {
+          "name": "Retail and distribution",
+          "text": "Shops and distributors with high volumes of supplier invoices and stock documents."
+        },
+        {
+          "name": "Foreign companies in Albania",
+          "text": "Italian and European firms that need a local back office working in their language."
+        },
+        {
+          "name": "Professional services",
+          "text": "Agencies, studios and consultancies that would rather bill hours than file them."
+        },
+        {
+          "name": "Growing startups",
+          "text": "Small teams that need finance admin done properly before they hire for it."
+        }
+      ]
+    },
+    "how": {
+      "label": "How it works",
+      "title": "From first call to steady routine in about a month.",
+      "link": "Read about our process"
+    }
+  },
+  "services": {
+    "meta": {
+      "title": "Services",
+      "description": "Data entry, accounting records, tourism operations, back office, reporting, digital systems, integrations, consulting and partnerships."
+    },
+    "hero": {
+      "title": "Nine ways to take admin off your desk.",
+      "intro": "Pick one task or hand us the whole back office. Every service runs on written procedures, a second-person check and a regular report, so you always know what was done and what needs your decision.",
+      "more": "Most clients start with data entry or accounting records, then add reporting or tourism support within the first three months."
+    },
+    "featured": "Most requested",
+    "openTourism": "Visit the tourism page",
+    "openDetail": "Service details",
+    "items": {
+      "data-entry": {
+        "title": "Data entry and processing",
+        "short": "Clean, checked data in your accounting, finance and management systems.",
+        "preview": "Typical turnaround: 24 hours",
+        "intro": "We type, import and check the data your systems depend on: invoices, receipts, timesheets, orders and stock counts. Every batch is checked twice before it reaches your books.",
+        "deliverables": [
+          "Invoice and receipt entry",
+          "Bulk imports from spreadsheets and scans",
+          "Double-checked batches with an error log",
+          "Data in your system, not ours"
+        ],
+        "steps": [
+          {
+            "title": "Map",
+            "text": "We agree on fields, formats and deadlines with you."
+          },
+          {
+            "title": "Process",
+            "text": "Documents arrive by email, upload or shared folder and are entered daily."
+          },
+          {
+            "title": "Check",
+            "text": "A second person reviews each batch and flags anything unclear."
+          }
+        ]
+      },
+      "accounting-records": {
+        "title": "Accounting records and invoicing",
+        "short": "Ledgers, invoices and financial documents kept current and easy to find.",
+        "preview": "Month-end ready",
+        "intro": "We keep your accounting records up to date and organised, issue and track invoices, and file supporting documents so your accountant has everything at month-end.",
+        "deliverables": [
+          "Issuing and tracking invoices",
+          "Reconciling payments with bank statements",
+          "Organised digital archive of documents",
+          "Month-end pack for your accountant"
+        ],
+        "steps": [
+          {
+            "title": "Review",
+            "text": "We look at your current records and fill the gaps."
+          },
+          {
+            "title": "Maintain",
+            "text": "Entries, invoices and archives are updated every week."
+          },
+          {
+            "title": "Hand over",
+            "text": "Your accountant receives a tidy pack at month-end."
+          }
+        ]
+      },
+      "tourism-operations": {
+        "title": "Tourism operations",
+        "short": "Reservations, contracts, clients and suppliers for travel and hospitality businesses.",
+        "preview": "Built for high season",
+        "intro": "Tour operators, agencies and hotels hand us the operational load: confirming bookings, preparing contracts, keeping client records and coordinating suppliers.",
+        "deliverables": [
+          "Reservation handling and confirmations",
+          "Contracts with clients and suppliers",
+          "Client database and follow-ups",
+          "Supplier coordination and payments tracking"
+        ],
+        "steps": [
+          {
+            "title": "Connect",
+            "text": "We get access to your booking system and inboxes."
+          },
+          {
+            "title": "Run",
+            "text": "Daily confirmations, changes and supplier updates."
+          },
+          {
+            "title": "Report",
+            "text": "A weekly summary of bookings, issues and cash due."
+          }
+        ]
+      },
+      "back-office": {
+        "title": "Back office and outsourcing",
+        "short": "Administrative, financial and operational processes, run for you.",
+        "preview": "One team, many tasks",
+        "intro": "A dedicated team that runs your recurring admin: document handling, supplier communication, filing, scheduling and the many small tasks that add up.",
+        "deliverables": [
+          "A named team that knows your business",
+          "Written procedures for each task",
+          "Shared task board you can see",
+          "Monthly service review"
+        ],
+        "steps": [
+          {
+            "title": "List",
+            "text": "Together we list the tasks that take your time."
+          },
+          {
+            "title": "Document",
+            "text": "We write each one down as a clear procedure."
+          },
+          {
+            "title": "Take over",
+            "text": "We run them, and you see progress on a shared board."
+          }
+        ]
+      },
+      "reporting": {
+        "title": "Data analysis and reporting",
+        "short": "Numbers turned into reports you can act on.",
+        "preview": "Weekly or monthly",
+        "intro": "We pull data from your systems, clean it and turn it into clear reports: sales, costs, bookings, cash flow, whatever you need to decide with confidence.",
+        "deliverables": [
+          "Recurring reports on your schedule",
+          "Dashboards in tools you already use",
+          "Plain-language summaries",
+          "One-off analyses on request"
+        ],
+        "steps": [
+          {
+            "title": "Ask",
+            "text": "We start from the questions you need answered."
+          },
+          {
+            "title": "Build",
+            "text": "We set up the data sources and the report."
+          },
+          {
+            "title": "Deliver",
+            "text": "Reports arrive on time, with notes on what changed."
+          }
+        ]
+      },
+      "digital-systems": {
+        "title": "Digital systems and automation",
+        "short": "The right software, set up properly, with the dull steps automated.",
+        "preview": "Less copy and paste",
+        "intro": "We help you choose, set up and use software platforms, and automate repetitive steps so data moves between tools without someone retyping it.",
+        "deliverables": [
+          "Tool selection and setup",
+          "Automated workflows between apps",
+          "Templates and shared folders",
+          "Training for your team"
+        ],
+        "steps": [
+          {
+            "title": "Audit",
+            "text": "We look at the tools and steps you use today."
+          },
+          {
+            "title": "Set up",
+            "text": "We configure and connect what is worth keeping."
+          },
+          {
+            "title": "Train",
+            "text": "Your team learns the new way of working."
+          }
+        ]
+      },
+      "integrations": {
+        "title": "ERP, CRM and booking integrations",
+        "short": "Management systems that talk to each other.",
+        "preview": "ERP · CRM · booking",
+        "intro": "We support you when integrating management systems such as ERP, CRM and booking platforms, from data migration to day-to-day use after go-live.",
+        "deliverables": [
+          "Data migration and clean-up",
+          "Field mapping between systems",
+          "Testing before go-live",
+          "Support in the first months"
+        ],
+        "steps": [
+          {
+            "title": "Plan",
+            "text": "We map what data lives where and where it should go."
+          },
+          {
+            "title": "Migrate",
+            "text": "We move and check the data in stages."
+          },
+          {
+            "title": "Support",
+            "text": "We stay on hand while your team settles in."
+          }
+        ]
+      },
+      "consulting": {
+        "title": "Process and digital consulting",
+        "short": "Practical advice on organising work and going digital.",
+        "preview": "Small changes, real gains",
+        "intro": "Basic consulting on how your processes are organised, where time is lost, and which digital steps would make the biggest difference for the least effort.",
+        "deliverables": [
+          "Review of current processes",
+          "List of quick wins",
+          "Simple roadmap for digitalisation",
+          "Follow-up session after three months"
+        ],
+        "steps": [
+          {
+            "title": "Observe",
+            "text": "We watch how work actually moves through your team."
+          },
+          {
+            "title": "Recommend",
+            "text": "You get a short, prioritised list of changes."
+          },
+          {
+            "title": "Follow up",
+            "text": "We check back and adjust what isn't working."
+          }
+        ]
+      },
+      "partnerships": {
+        "title": "Partnerships and projects",
+        "short": "Working with local and international partners in tourism and technology.",
+        "preview": "Albania and abroad",
+        "intro": "We collaborate with local and international partners on projects in tourism, technology and related services, bringing an operational team that is ready to start.",
+        "deliverables": [
+          "Operational support for joint projects",
+          "A local team for foreign partners",
+          "Coordination across languages",
+          "Clear reporting to every partner"
+        ],
+        "steps": [
+          {
+            "title": "Meet",
+            "text": "We discuss the project and each partner's role."
+          },
+          {
+            "title": "Agree",
+            "text": "Scope, responsibilities and reporting are put in writing."
+          },
+          {
+            "title": "Deliver",
+            "text": "Our team runs its part and keeps everyone informed."
+          }
+        ]
+      }
+    },
+    "detail": {
+      "label": "Service",
+      "deliverables": "What you get",
+      "how": "How it works",
+      "related": "Often paired with",
+      "back": "All services",
+      "next": "Next service"
+    },
+    "models": {
+      "label": "Ways to work together",
+      "title": "Pay for what you use, and change it when you need to.",
+      "items": [
+        {
+          "tag": "Per task",
+          "title": "Pay as you go",
+          "text": "A fixed price per invoice, booking or report. Good for testing us with one clearly defined job.",
+          "best": "Best for one-off clean-ups and small volumes"
+        },
+        {
+          "tag": "Monthly",
+          "title": "Dedicated team",
+          "text": "A named team with agreed hours each month, one contact person and a monthly review of the work.",
+          "best": "Best for ongoing accounting and back office"
+        },
+        {
+          "tag": "Seasonal",
+          "title": "Scale with the season",
+          "text": "More hours in high season and fewer in winter, agreed in advance so you never pay for idle time.",
+          "best": "Best for tourism and hospitality"
+        }
+      ]
+    },
+    "faq": {
+      "label": "Questions",
+      "title": "What people ask before they start.",
+      "body": "Can't find your question?",
+      "link": "Write to us",
+      "items": [
+        {
+          "q": "Do you work inside our systems?",
+          "a": "Yes. We use your accounting software, booking system or CRM, with access limited to what each task needs. Your data stays where it is."
+        },
+        {
+          "q": "How do you keep our data confidential?",
+          "a": "Every team member signs a confidentiality agreement, access is personal and logged, and we follow written rules for handling documents and personal data."
+        },
+        {
+          "q": "Which languages do you work in?",
+          "a": "English, Italian and Albanian, both written and spoken. Procedures and reports are written in the language you prefer."
+        },
+        {
+          "q": "How quickly can we start?",
+          "a": "Usually within three weeks of the first call: one week to agree the scope, then a short pilot so you can check our work."
+        },
+        {
+          "q": "Is there a minimum contract?",
+          "a": "No long lock-in. Monthly plans can be changed or stopped with one month's notice."
+        }
+      ]
+    }
+  },
+  "tourism": {
+    "meta": {
+      "title": "Tourism operations support",
+      "description": "Reservations, contracts, client and supplier management for tour operators, agencies and hotels in Albania and abroad."
+    },
+    "hero": {
+      "label": "For tour operators, agencies and hotels",
+      "title": "Your guests see the coast. We see the confirmations.",
+      "intro": "When the season starts, bookings, changes and supplier messages arrive all day. We run that part so your team can focus on the trip.",
+      "more": "We work for tour operators, travel agencies, hotels and guesthouses along the coast and in the cities, in Albanian, English and Italian, and inside the booking systems you already use."
+    },
+    "areas": {
+      "label": "Four areas we cover",
+      "title": "One team behind every booking.",
+      "items": [
+        {
+          "title": "Reservations",
+          "text": "New bookings, changes and cancellations confirmed the same day, in the guest's language."
+        },
+        {
+          "title": "Contracts",
+          "text": "Contracts with clients, hotels, transport and guides prepared, sent and tracked until signed."
+        },
+        {
+          "title": "Clients",
+          "text": "A clean client database with history, preferences and follow-ups after the trip."
+        },
+        {
+          "title": "Suppliers",
+          "text": "Allotments, rates and payments due, checked against every booking."
+        }
+      ]
+    },
+    "day": {
+      "label": "A sample day in high season",
+      "title": "Here's what a working day looks like.",
+      "intro": "Scroll through a typical day for a tour operator we support. Times are illustrative.",
+      "items": [
+        {
+          "time": "08:00",
+          "title": "Overnight inbox",
+          "text": "Requests from other time zones sorted and answered or routed."
+        },
+        {
+          "time": "09:30",
+          "title": "Booking confirmations",
+          "text": "New reservations entered in the booking system and confirmed to guests."
+        },
+        {
+          "time": "11:00",
+          "title": "Contracts out",
+          "text": "Group contracts prepared and sent for signature."
+        },
+        {
+          "time": "13:30",
+          "title": "Supplier check",
+          "text": "Hotel allotments and transfer times matched against tomorrow's arrivals."
+        },
+        {
+          "time": "15:30",
+          "title": "Guest changes",
+          "text": "Date changes, room upgrades and special requests handled."
+        },
+        {
+          "time": "17:30",
+          "title": "Daily report",
+          "text": "A one-page summary: bookings, open issues and payments due."
+        }
+      ]
+    },
+    "systems": {
+      "label": "Your tools, not ours",
+      "title": "We work inside the booking and management systems you already use.",
+      "body": "If you're moving to a new booking system or CRM, we can help migrate the data and support your team through the switch."
+    }
+  },
+  "process": {
+    "meta": {
+      "title": "How we work",
+      "description": "Four steps from first call to regular reporting: discover, set up, operate, report."
+    },
+    "hero": {
+      "label": "From first call to steady routine",
+      "title": "Four steps, no surprises.",
+      "intro": "Every engagement follows the same path. You always know what happens next and who is responsible.",
+      "more": "Most clients go from the first call to a steady weekly routine in three to four weeks. Here is what happens at each step and how long it usually takes."
+    },
+    "panelLabel": "Step in detail",
+    "steps": [
+      {
+        "name": "Discover",
+        "title": "We learn how your work moves.",
+        "short": "A call and a look at your documents and tools.",
+        "body": "We ask about volumes, tools, deadlines and the tasks that frustrate your team most. You get a clear proposal with scope and price.",
+        "points": [
+          "30-minute intro call",
+          "Sample documents reviewed",
+          "Written proposal within a week"
+        ],
+        "duration": "About one week"
+      },
+      {
+        "name": "Set up",
+        "title": "We write it down and plug in.",
+        "short": "Access, procedures and a small pilot.",
+        "body": "We agree on access to your systems, write a procedure for every task and run a small pilot so you can check our work before we scale up.",
+        "points": [
+          "Secure access agreed",
+          "Procedures you approve",
+          "Two-week pilot"
+        ],
+        "duration": "Two to three weeks"
+      },
+      {
+        "name": "Operate",
+        "title": "We run it, every day.",
+        "short": "Your named team handles the work.",
+        "body": "Your named team handles the work on an agreed schedule. Questions go to one contact person, and nothing waits in a queue for days.",
+        "points": [
+          "One contact person",
+          "Agreed response times",
+          "Shared task board"
+        ],
+        "duration": "Ongoing"
+      },
+      {
+        "name": "Report",
+        "title": "You see what was done.",
+        "short": "Regular reports and a monthly review.",
+        "body": "You receive regular reports on what was processed, what needs your decision and where we see room to save more time.",
+        "points": [
+          "Weekly or monthly reports",
+          "Monthly review call",
+          "Suggestions for improvement"
+        ],
+        "duration": "Every month"
+      }
+    ]
+  },
+  "about": {
+    "meta": {
+      "title": "About SAGES",
+      "description": "SAGES means wise people. We are a team in Albania that brings order and quiet expertise to back-office work."
+    },
+    "hero": {
+      "label": "About us",
+      "title": "Sages: the quiet experts behind busy companies.",
+      "intro": "We're an Albanian team that turns messy admin into calm, predictable routine.",
+      "more": "We started SAGES because we kept seeing good companies slowed down by paperwork. Our team combines accounting, tourism operations and software experience, and we work as an extension of yours."
+    },
+    "wise": {
+      "label": "The name",
+      "title": "Wisdom here means care, not cleverness.",
+      "body": [
+        "Sages are the people who notice the missing invoice, double-check the date and ask before guessing. That's the kind of team we built.",
+        "We work for local firms and for foreign companies working with Albania, in English, Italian and Albanian, and we treat your data as if it were our own."
+      ]
+    },
+    "story": {
+      "label": "From chaos to clarity",
+      "steps": [
+        {
+          "title": "It starts as a pile.",
+          "text": "Receipts in email, bookings in spreadsheets, contracts in someone's drawer."
+        },
+        {
+          "title": "We sort it.",
+          "text": "Every document is entered, checked and given a place."
+        },
+        {
+          "title": "It becomes a routine.",
+          "text": "Records line up, deadlines go on the calendar and nothing gets lost."
+        }
+      ],
+      "cards": [
+        "Invoice 0417",
+        "Hotel contract",
+        "Receipt, fuel",
+        "Booking change",
+        "Supplier quote",
+        "Bank statement",
+        "Payroll sheet",
+        "Guest list"
+      ],
+      "ledgerHead": [
+        "Document",
+        "Status",
+        "Amount"
+      ],
+      "status": "Filed",
+      "calendar": "Deadlines this month"
+    },
+    "values": {
+      "label": "What we hold to",
+      "title": "Five promises we keep.",
+      "items": [
+        {
+          "title": "Accuracy",
+          "text": "Everything is checked twice, and errors are logged, not hidden."
+        },
+        {
+          "title": "Confidentiality",
+          "text": "Signed NDAs, limited access and clear rules for handling your data."
+        },
+        {
+          "title": "Digital-first",
+          "text": "We work in your systems and automate what makes sense."
+        },
+        {
+          "title": "Multilingual support",
+          "text": "English, Italian and Albanian, written and spoken."
+        },
+        {
+          "title": "Flexible engagement",
+          "text": "Start with one task, scale up in high season, scale down after."
+        }
+      ]
+    },
+    "numbers": {
+      "label": "In numbers",
+      "title": "A small team with a steady output.",
+      "note": "All figures are placeholders until the client confirms real numbers.",
+      "items": [
+        {
+          "value": 120000,
+          "suffix": "+",
+          "label": "documents processed"
+        },
+        {
+          "value": 40,
+          "suffix": "",
+          "label": "clients served"
+        },
+        {
+          "value": 3,
+          "suffix": "",
+          "label": "working languages"
+        },
+        {
+          "value": 99.6,
+          "suffix": "%",
+          "label": "accuracy after review",
+          "decimals": 1
+        }
+      ]
+    }
+  },
+  "calculator": {
+    "meta": {
+      "title": "Hours-saved calculator",
+      "description": "Estimate how many hours and how much money your team could save by outsourcing admin work to SAGES."
+    },
+    "hero": {
+      "label": "Estimator",
+      "title": "Put a number on the paperwork.",
+      "intro": "Three inputs, one honest estimate. Adjust them to match your team.",
+      "more": "Use it to get a feel for the numbers before a call. We'll replace the assumptions with real figures once we've seen a sample of your work."
+    },
+    "form": {
+      "legend": "Your team today",
+      "hours": "Admin hours per month",
+      "hoursHelp": "All hours your team spends on data entry, invoices, bookings and filing.",
+      "rate": "Cost of one hour",
+      "rateHelp": "Average hourly cost of the people doing this work now.",
+      "share": "Share we could take over",
+      "shareHelp": "Most clients hand over between 50% and 80%."
+    },
+    "results": {
+      "title": "Your estimate",
+      "hours": "hours back per year",
+      "money": "of staff time freed per year",
+      "weeks": "working weeks returned",
+      "live": "Estimate: {{hours}} hours, {{money}} and {{weeks}} working weeks per year."
+    },
+    "assumptions": {
+      "title": "How we calculate this",
+      "items": [
+        "Hours saved = monthly admin hours × 12 × the share we take over.",
+        "Time freed = hours saved × your hourly cost. It is the value of your team's time, not a quote.",
+        "A working week is 40 hours.",
+        "Our own fees are not subtracted. Ask us for a quote to see the net figure."
+      ]
+    },
+    "note": "This is an estimate for planning, not an offer.",
+    "cta": "Discuss your estimate"
+  },
+  "work": {
+    "meta": {
+      "title": "Work and clients",
+      "description": "Sample case studies from tourism, retail, hospitality and foreign companies working with Albania."
+    },
+    "hero": {
+      "label": "Selected work",
+      "title": "Quiet results, in four industries.",
+      "intro": "The case studies below are placeholders that show the format. Real stories will replace them once clients approve.",
+      "more": "Each story follows the same pattern: a backlog, a short pilot, then a routine that runs without the client having to chase it."
+    },
+    "filters": {
+      "label": "Filter by industry",
+      "all": "All",
+      "tourism": "Tourism",
+      "retail": "Retail",
+      "hospitality": "Hospitality",
+      "foreign": "Foreign companies"
+    },
+    "cases": [
+      {
+        "tag": "tourism",
+        "client": "Tour operator, Sarandë",
+        "title": "A summer of bookings with no backlog",
+        "summary": "Reservations and supplier confirmations moved to our team for the season.",
+        "metric": "2,400",
+        "metricLabel": "bookings confirmed"
+      },
+      {
+        "tag": "retail",
+        "client": "Retail chain, Tirana",
+        "title": "Invoices entered the day they arrive",
+        "summary": "Supplier invoices from twelve shops entered and reconciled every day.",
+        "metric": "−70%",
+        "metricLabel": "month-end delays"
+      },
+      {
+        "tag": "hospitality",
+        "client": "Boutique hotel group",
+        "title": "One client database instead of four",
+        "summary": "Guest data merged from four systems into a single CRM.",
+        "metric": "18k",
+        "metricLabel": "records cleaned"
+      },
+      {
+        "tag": "foreign",
+        "client": "Italian distributor",
+        "title": "A back office in Albania, in Italian",
+        "summary": "Order processing and reporting for an Italian company, handled in Italian.",
+        "metric": "3 wks",
+        "metricLabel": "from first call to go-live"
+      }
+    ],
+    "testimonials": {
+      "label": "What clients say",
+      "title": "In their words.",
+      "prev": "Previous quote",
+      "next": "Next quote",
+      "pause": "Pause rotation",
+      "play": "Resume rotation",
+      "position": "Quote {{current}} of {{total}}",
+      "drag": "Drag",
+      "items": [
+        {
+          "quote": "We stopped dreading the first week of every month. The records are simply ready.",
+          "name": "Name Surname",
+          "role": "Finance manager, retail company"
+        },
+        {
+          "quote": "In August we had twice the bookings and half the stress. They answered guests faster than we could.",
+          "name": "Name Surname",
+          "role": "Owner, tour operator"
+        },
+        {
+          "quote": "Having a team in Tirana that writes to us in our own language made the decision easy.",
+          "name": "Name Surname",
+          "role": "Operations director, foreign company"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Tell SAGES what's taking your team's time. We reply within one working day."
+    },
+    "hero": {
+      "label": "Contact",
+      "title": "Let's clear your desk.",
+      "intro": "Tell us a little about your business. We reply within one working day, in your language.",
+      "more": "Prefer to talk? Call or email the office directly. The details are next to the form."
+    },
+    "form": {
+      "legend": "Your details",
+      "name": "Your name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "service": "What do you need help with?",
+      "servicePlaceholder": "Choose a service",
+      "serviceOther": "Not sure yet",
+      "message": "Message",
+      "messageHint": "Volumes, tools you use, deadlines. Anything helps.",
+      "optional": "optional",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "errorSummary": "Please fix {{count}} field(s) below.",
+      "errors": {
+        "name": "Enter your name.",
+        "email": "Enter your email address.",
+        "emailFormat": "Enter an email address like name@company.com.",
+        "phone": "Enter a phone number using digits, spaces and +.",
+        "message": "Write a short message, at least 10 characters.",
+        "submit": "The message could not be sent. Check your connection and try again."
+      },
+      "privacy": "We only use your details to reply to you.",
+      "success": {
+        "title": "Message sent.",
+        "body": "Thank you, {{name}}. We'll reply within one working day.",
+        "again": "Send another message"
+      }
+    },
+    "office": {
+      "title": "Office",
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone",
+      "hours": "Hours",
+      "hoursValue": "Monday to Friday, 08:30–17:30"
+    },
+    "map": {
+      "label": "Map of our office location",
+      "caption": "Map placeholder. An embedded map will go here."
+    }
+  },
+  "notFound": {
+    "meta": {
+      "title": "Page not found",
+      "description": "This page doesn't exist."
+    },
+    "label": "Error 404",
+    "title": "This page got misfiled.",
+    "body": "We looked through every drawer and couldn't find it. The link may be old, or the address may have a typo.",
+    "home": "Back to home",
+    "services": "Browse services"
+  },
+  "images": {
+    "office": "Illustration of a desk in the Tirana office with a laptop showing a ledger",
+    "tirana": "Illustration of Tirana with colourful buildings and the mountains behind",
+    "coast": "Illustration of the Albanian coast with a sailing boat and beach umbrellas",
+    "meeting": "Illustration of a meeting table seen from above, with laptops and notes",
+    "documents": "Illustration of a stack of checked documents with an approval stamp",
+    "hotel": "Illustration of a hotel reception desk with a key rack and a bell",
+    "planning": "Illustration of a wall calendar with scheduled work and sticky notes",
+    "retail": "Illustration of a shop front with an awning and boxes",
+    "portrait": "Placeholder portrait of a client"
+  }
+}

@@ -1,0 +1,45 @@
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: border-color var(--dur) var(--ease-out);
+}
+
+.card:hover,
+.card:focus-within {
+  border-color: var(--line-strong);
+}
+
+.spot {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--glow), transparent 65%);
+  transition: opacity var(--dur) var(--ease-out);
+}
+
+.card:hover .spot {
+  opacity: 1;
+}
+
+/* Whole-card link: one inner link stretches over the card */
+.card :global(.stretched)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.card :global(.stretched):focus-visible {
+  outline: none;
+}
+.card:has(:global(.stretched):focus-visible) {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}

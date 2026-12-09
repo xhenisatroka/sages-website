@@ -1,0 +1,502 @@
+/* Shared vertical rhythm for home sections: tighter than the global --space-2xl */
+.section,
+.band,
+.why {
+  padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+}
+
+.band {
+  background: var(--bg-sunken);
+  border-block: 1px solid var(--line);
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+/* Key figures: four cells with an accent sweep on top */
+.figures {
+  position: relative;
+  border-block: 1px solid var(--line);
+  background: var(--bg-sunken);
+}
+
+.figGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  padding-block: var(--space-m);
+}
+
+.figCell {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.35rem;
+  padding: clamp(1rem, 0.6rem + 1.2vw, 1.75rem) clamp(0.75rem, 0.5rem + 1vw, 1.5rem);
+}
+
+.figCell + .figCell {
+  border-left: 1px solid var(--line);
+}
+
+.figCell::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), transparent 80%);
+  transform: scaleX(0.2);
+  transform-origin: left;
+  opacity: 0.5;
+}
+
+.figValue {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 1.5rem + 2vw, 3.4rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.figText {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* Why Albania */
+.why {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--space-xl) clamp(2rem, 1rem + 4vw, 5rem);
+  align-items: start;
+}
+
+.collage {
+  display: grid;
+  gap: 1rem;
+}
+
+.collageRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.tightHead {
+  margin-bottom: var(--space-l);
+}
+
+.reasons {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.reasons li {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reasonIdx {
+  flex: none;
+  width: 1.8rem;
+  padding-top: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.reasonTitle {
+  font-size: 1.35rem;
+  font-weight: 400;
+  margin-bottom: 0.3rem;
+}
+
+.reasonText {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* Services grid */
+.svcGrid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.svcGrid > li {
+  display: flex;
+}
+
+.svcCard {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.75rem;
+}
+
+.svcNum {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+.svcIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--accent-text);
+  transition: transform var(--dur), background-color var(--dur);
+}
+
+.svcCard:hover .svcIcon {
+  transform: rotate(-8deg) scale(1.08);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.svcTitle {
+  font-size: 1.5rem;
+  line-height: 1.15;
+}
+
+.svcTitle a {
+  text-decoration: none;
+}
+
+.svcText {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.svcList {
+  list-style: none;
+  display: grid;
+  gap: 0.35rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.svcList li::before {
+  content: '— ';
+  color: var(--accent);
+}
+
+.svcMore {
+  margin-top: auto;
+  padding-top: 0.4rem;
+  font-size: 0.92rem;
+  color: var(--accent-text);
+}
+
+/* Tourism band: full-bleed image that drifts on scroll */
+.tourism {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.tourismBg {
+  position: absolute;
+  inset: -12% 0;
+  z-index: -1;
+}
+
+.tourismInner {
+  position: relative;
+  padding-block: var(--space-xl);
+}
+
+.tourismCard {
+  max-width: 34rem;
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1.75rem, 1rem + 2vw, 2.75rem);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.cardTitle {
+  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem);
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.cardText {
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.points {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 1.25rem;
+  font-size: 0.92rem;
+  padding-bottom: 0.4rem;
+}
+
+.points li::before {
+  content: '— ';
+  color: var(--accent);
+}
+
+/* Industries: tiles with a hover fill */
+.indGrid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.indTile {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+  padding: 1.75rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-elev);
+  overflow: hidden;
+  transition: transform var(--dur), border-color var(--dur);
+}
+
+.indTile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 0%), var(--glow), transparent 60%);
+  opacity: 0;
+  transition: opacity var(--dur);
+  pointer-events: none;
+}
+
+.indTile:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+}
+
+.indTile:hover::after {
+  opacity: 1;
+}
+
+.indIdx {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+.indIcon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--accent-text);
+}
+
+/* How it works: a line that draws across, nodes with checkpoints */
+.timeline {
+  position: relative;
+}
+
+.track {
+  position: absolute;
+  top: 17px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent) 55%, var(--line) 100%);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+.steps {
+  position: relative;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.steps > li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding-top: 3.5rem;
+}
+
+.node {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  color: var(--accent-text);
+}
+
+.stepMeta {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.stepTitle {
+  font-size: 1.5rem;
+}
+
+.checks {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.checks li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.checks svg {
+  flex: none;
+  margin-top: 0.2em;
+  color: var(--accent-text);
+}
+
+/* Testimonial */
+.quote {
+  display: grid;
+  grid-template-columns: minmax(160px, 240px) minmax(0, 1fr);
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.portrait {
+  max-width: 240px;
+}
+
+.rule {
+  display: block;
+  width: 64px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.quoteBody {
+  margin: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.quoteBody blockquote {
+  margin: 0;
+}
+
+.quoteBody blockquote p {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2.1rem);
+  line-height: 1.28;
+  max-width: 36ch;
+}
+
+.quoteBody figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+@media (max-width: 1020px) {
+  .figGrid,
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .steps > li {
+    padding-top: 3.5rem;
+  }
+  .track {
+    display: none;
+  }
+  .svcGrid,
+  .indGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .why {
+    grid-template-columns: 1fr;
+  }
+  .figCell:nth-child(3) {
+    border-left: 0;
+  }
+  .figCell:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .figGrid,
+  .steps,
+  .svcGrid,
+  .indGrid,
+  .points {
+    grid-template-columns: 1fr;
+  }
+  .figCell + .figCell,
+  .figCell:nth-child(3) {
+    border-left: 0;
+  }
+  .figCell:nth-child(n + 2) {
+    border-top: 1px solid var(--line);
+    margin-top: 0.5rem;
+  }
+  .quote {
+    grid-template-columns: 1fr;
+  }
+  .portrait {
+    max-width: 160px;
+  }
+}

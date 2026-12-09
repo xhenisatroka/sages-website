@@ -1,0 +1,67 @@
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-xl);
+  align-items: center;
+  padding-top: calc(var(--nav-h) + clamp(2.5rem, 1.5rem + 4vw, 5rem));
+  padding-bottom: var(--space-xl);
+}
+
+.withImage {
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+}
+
+.body {
+  min-width: 0;
+  display: grid;
+  gap: 1.1rem;
+  max-width: 40rem;
+}
+
+.label {
+  display: flex;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.index {
+  color: var(--text-muted);
+}
+
+/* Smaller, calmer page titles than before */
+.title {
+  font-size: clamp(2rem, 1.35rem + 2.4vw, 3.25rem);
+  font-weight: 300;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  max-width: 20ch;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.intro {
+  font-size: var(--step-1);
+  line-height: 1.55;
+  color: var(--text);
+  opacity: 0.86;
+}
+
+.more {
+  color: var(--text-muted);
+}
+
+.aside {
+  margin-top: 0.4rem;
+}
+
+.media {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .withImage {
+    grid-template-columns: 1fr;
+  }
+}

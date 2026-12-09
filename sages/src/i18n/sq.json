@@ -1,0 +1,1019 @@
+{
+  "a11y": {
+    "skip": "Kalo te përmbajtja",
+    "navigated": "Faqja u ngarkua: {{title}}"
+  },
+  "nav": {
+    "home": "Kreu",
+    "services": "Shërbimet",
+    "tourism": "Turizmi",
+    "process": "Procesi",
+    "about": "Rreth nesh",
+    "calculator": "Llogaritësi",
+    "work": "Punët",
+    "contact": "Na kontakto",
+    "homeLabel": "SAGES, kthehu në kreu",
+    "main": "Kryesore",
+    "language": "Gjuha",
+    "menu": "Menyja",
+    "close": "Mbyll menynë",
+    "themeToLight": "Kalo në temën e çelët",
+    "themeToDark": "Kalo në temën e errët"
+  },
+  "common": {
+    "placeholder": "Shembull",
+    "placeholderNote": "Të dhëna shembull, do të zëvendësohen",
+    "viewAll": "Shiko të gjitha shërbimet",
+    "details": "Lexo më shumë",
+    "step": "Hapi"
+  },
+  "marquee": {
+    "label": "Çfarë menaxhojmë",
+    "pause": "Ndalo listën lëvizëse",
+    "play": "Rinis listën lëvizëse",
+    "words": [
+      "Futja e të dhënave",
+      "Kontabiliteti",
+      "ERP",
+      "CRM",
+      "Rezervimet",
+      "Back office",
+      "Raportimi"
+    ]
+  },
+  "footer": {
+    "pages": "Faqet",
+    "services": "Shërbimet",
+    "office": "Zyra",
+    "social": "Profilet sociale",
+    "preferences": "Gjuha dhe tema",
+    "legal": "© {{year}} SAGES. Të dhënat e regjistrimit të shoqërisë do të shtohen.",
+    "made": "Bërë në Tiranë për biznese kudo",
+    "pitchLine1": "Na lër shkresat neve.",
+    "pitchLine2": "Ti merru me biznesin.",
+    "pitchBody": "Na trego ku të gjejmë dhe çfarë po grumbullohet. Të përgjigjemi brenda një dite pune me një orar për një telefonatë falas.",
+    "follow": "Na ndiq",
+    "form": {
+      "title": "Merr një propozim falas",
+      "email": "Email-i yt",
+      "emailPlaceholder": "Email-i yt i punës",
+      "service": "Për çfarë të duhet ndihmë?",
+      "servicePlaceholder": "Çfarë po grumbullohet?",
+      "submit": "Vazhdo",
+      "note": "Më pas mund të shtosh detaje. Pa buletine, pa spam."
+    }
+  },
+  "cta": {
+    "secondary": "Llogarit orët e tua",
+    "inline": {
+      "label": "Nuk e di nga të nisësh?",
+      "title": "Na dërgo një muaj të rrëmujshëm. Të tregojmë çfarë do të hiqnim nga tavolina jote.",
+      "body": "Ndaj me ne një shembull faturash, rezervimesh ose regjistrash. Në një telefonatë falas 30-minutëshe të tregojmë çfarë gjetëm, cilat detyra do të merrnim të parat dhe sa do të kushtonte. Merr një propozim me shkrim brenda një jave.",
+      "primary": "Rezervo një rishikim falas"
+    },
+    "services": {
+      "label": "Kombino shërbimet",
+      "title": "Të duhet më shumë se një? Shumica e klientëve kombinojnë tre ose katër.",
+      "body": "Na trego çfarë ke në tavolinë. E bashkojmë në një paketë me një ekip, një person kontakti dhe një çmim mujor, dhe e përshtatim kur ndryshon sezoni.",
+      "primary": "Ndërto paketën time"
+    },
+    "tourism": {
+      "label": "Para se të nisë sezoni",
+      "title": "Përgatit back office-in e rezervimeve para verës.",
+      "body": "Koha më e mirë për të na besuar rezervimet dhe furnitorët është pranvera, kur ka kohë për një pilot. Rezervo një telefonatë dhe e planifikojmë dorëzimin sipas sezonit tënd.",
+      "primary": "Planifiko sezonin tim"
+    },
+    "process": {
+      "label": "Hapi i parë zgjat 30 minuta",
+      "title": "Fillon me një telefonatë të shkurtër. Pa detyrim, pa fjalime shitjeje.",
+      "body": "Na trego për vëllimet dhe mjetet. Nëse jemi zgjedhja e duhur, merr një propozim me shkrim brenda një jave. Nëse jo, ta themi.",
+      "primary": "Rezervo telefonatën e parë"
+    },
+    "about": {
+      "label": "Njihu me ekipin",
+      "title": "Fol me njerëzit që do ta bënin vërtet punën tënde.",
+      "body": "Pa ndërmjetës. Në telefonatën e parë njihesh me drejtuesin e ekipit që do të menaxhonte back office-in tënd, në gjuhën tënde.",
+      "primary": "Rezervo një telefonatë"
+    },
+    "work": {
+      "label": "Historia tjetër mund të jetë e jotja",
+      "title": "Ke punë të grumbulluar si këto?",
+      "body": "Çdo rast këtu nisi me një telefonatë të shkurtër dhe një shembull dokumentesh reale. Na dërgo të tuat dhe të tregojmë çfarë do të ndryshonim në muajin e parë.",
+      "primary": "Fillo me një telefonatë"
+    },
+    "calculator": {
+      "label": "Ktheje vlerësimin në plan",
+      "title": "Le t'i krahasojmë këto shifra me punën tënde reale.",
+      "body": "Na dërgo një muaj shembull dhe i zëvendësojmë supozimet me shifra reale: cilat detyra do të merrnim, sa orë dhe me çfarë çmimi.",
+      "primary": "Diskuto vlerësimin tim"
+    },
+    "detail": {
+      "label": "Do ta heqësh nga tavolina?",
+      "title": "Na trego për vëllimet dhe mjetet.",
+      "body": "Të përgjigjemi brenda një dite pune me një propozim të shkurtër: çfarë do të merrnim përsipër, si do ta kontrollonim dhe sa do të kushtonte.",
+      "primary": "Kërko një propozim"
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Back office, i bërë me mençuri",
+      "description": "SAGES kujdeset për futjen e të dhënave, regjistrat kontabël, operacionet turistike dhe punën e back office-it për biznese në Shqipëri dhe jashtë saj, që ti të drejtosh biznesin."
+    },
+    "hero": {
+      "label": "Outsourcing i back office-it dhe administratës nga Tirana",
+      "headline": "Ne e bëjmë punën e prapaskenës,\nti e bën biznesin.",
+      "sub": "SAGES është një ekip kontabilistësh, administratorësh dhe specialistësh operativë në Shqipëri. Marrim përsipër punën që i ngadalëson kompanitë: hedhjen e faturave, rregullimin e regjistrave, konfirmimin e rezervimeve dhe përgatitjen e raporteve. Merr një ekip me emra, procedura të shkruara dhe një raport javor, në shqip, anglisht ose italisht.",
+      "primary": "Rezervo një telefonatë falas",
+      "secondary": "Shiko shërbimet",
+      "scroll": "Lëviz poshtë",
+      "caption": "Dokumentet e tua, duke zënë rreshtin",
+      "bullets": [
+        "Nis me një detyrë, shto të tjera kur të jesh gati",
+        "Çdo grup kontrollohet nga një person i dytë",
+        "I njëjti orar pune si Italia dhe Evropa Qendrore"
+      ],
+      "ledger": {
+        "title": "Regjistri i sotëm",
+        "sample": "Shembull",
+        "rows": [
+          {
+            "label": "Fatura të hedhura",
+            "value": "148"
+          },
+          {
+            "label": "Rezervime të konfirmuara",
+            "value": "36"
+          },
+          {
+            "label": "Gabime të hapura",
+            "value": "0"
+          }
+        ]
+      },
+      "chips": [
+        "Fatura të regjistruara · 148",
+        "Kontroll nga një person tjetër ✓",
+        "Përgjigje brenda 24 orësh"
+      ]
+    },
+    "calc": {
+      "label": "Llogaritësi i orëve të kursyera",
+      "title": "Sa kohë të kushton administrata?",
+      "body": "Lëviz rrëshqitësin te orët që ekipi yt u kushton punëve administrative çdo muaj. Supozojmë se marrim përsipër 65% të tyre.",
+      "hours": "Orë administrative në muaj",
+      "resultHours": "orë të rifituara në vit",
+      "resultMoney": "kohë e çliruar",
+      "cta": "Hap llogaritësin e plotë"
+    },
+    "figures": {
+      "label": "Shifrat kryesore",
+      "items": [
+        {
+          "value": "24 orë",
+          "text": "Afati i zakonshëm për grupet e të dhënave"
+        },
+        {
+          "value": "3",
+          "text": "Gjuhë pune: shqip, anglisht, italisht"
+        },
+        {
+          "value": "CET",
+          "text": "E njëjta zonë kohore si Roma, Vjena dhe Berlini"
+        },
+        {
+          "value": "2×",
+          "text": "Çdo grup rishikohet nga një person i dytë"
+        }
+      ]
+    },
+    "why": {
+      "label": "Pse Shqipëria, pse SAGES",
+      "title": "Pranë Evropës, në gjuhën tënde, të kujdesshëm me shifrat e tua.",
+      "body": "Shqipëria është bërë një vend i natyrshëm për punën e back office-it të kompanive italiane dhe evropiane. Shumë njerëz këtu flasin italisht dhe anglisht, dhe dita e punës përputhet me tënden. SAGES ndërton mbi këtë me një ekip të vogël dhe me përvojë që i trajton regjistrat e tu me kujdesin e një kontabilisti.",
+      "reasons": [
+        {
+          "title": "E njëjta ditë pune",
+          "text": "Jemi online kur je edhe ti. Pyetjet e dërguara në mëngjes marrin përgjigje para drekës, jo të nesërmen."
+        },
+        {
+          "title": "Gjuha jote, me shkrim dhe me gojë",
+          "text": "Email-e, procedura dhe raporte në shqip, anglisht ose italisht, që asgjë të mos humbasë në përkthim."
+        },
+        {
+          "title": "Kosto që kanë kuptim",
+          "text": "Paguan orët që përdor, pa kosto rekrutimi, zyre apo trajnimi nga ana jote."
+        },
+        {
+          "title": "Të dhënat e tua trajtohen me kujdes",
+          "text": "Marrëveshje konfidencialiteti të nënshkruara, akses vetëm te ajo që na duhet dhe punë brenda sistemeve të tua."
+        }
+      ]
+    },
+    "services": {
+      "label": "Çfarë marrim përsipër",
+      "title": "Puna që e mban një kompani në këmbë.",
+      "body": "Shumica e klientëve nisin me një nga këto dhe shtojnë të tjera brenda pak muajsh. Çdo shërbim ka procedurat, kontrollet dhe raportin e vet javor.",
+      "all": "Shiko të nëntë shërbimet"
+    },
+    "tourism": {
+      "label": "Për operatorë turistikë, agjenci dhe hotele",
+      "title": "Sezoni i lartë, nën kontroll.",
+      "body": "Në verë rezervimet, kontratat, mysafirët dhe furnitorët lëvizin të gjithë njëherësh. Konfirmojmë çdo rezervim brenda ditës, ndjekim çdo kontratë të panënshkruar dhe kontrollojmë çdo faturë furnitori me atë që u rezervua. Ekipi yt e kalon sezonin me udhëtarët, jo me emailet.",
+      "points": [
+        "Rezervime dhe ndryshime",
+        "Kontrata me klientë dhe furnitorë",
+        "Të dhënat e mysafirëve dhe ndjekja",
+        "Rakordimi në fund të sezonit"
+      ],
+      "cta": "Shiko mbështetjen për turizmin"
+    },
+    "industries": {
+      "label": "Me kë punojmë",
+      "title": "Ndërtuar për kompani me shumë shkresa dhe ekipe të vogla.",
+      "items": [
+        {
+          "name": "Turizëm dhe udhëtime",
+          "text": "Operatorë turistikë dhe agjenci me kulme sezonale rezervimesh dhe pune me furnitorët."
+        },
+        {
+          "name": "Mikpritje",
+          "text": "Hotele dhe bujtina që kanë nevojë për të dhëna të pastra mysafirësh dhe fatura të kontrolluara."
+        },
+        {
+          "name": "Tregti dhe shpërndarje",
+          "text": "Dyqane dhe distributorë me shumë fatura furnitorësh dhe dokumente magazine."
+        },
+        {
+          "name": "Kompani të huaja në Shqipëri",
+          "text": "Firma italiane dhe evropiane që duan një back office vendas në gjuhën e tyre."
+        },
+        {
+          "name": "Shërbime profesionale",
+          "text": "Agjenci, studio dhe konsulencë që preferojnë të faturojnë orë sesa të arkivojnë shkresa."
+        },
+        {
+          "name": "Startup-e në rritje",
+          "text": "Ekipe të vogla që duan administratë financiare të rregullt para se të punësojnë për të."
+        }
+      ]
+    },
+    "how": {
+      "label": "Si funksionon",
+      "title": "Nga telefonata e parë te rutina në rreth një muaj.",
+      "link": "Lexo për procesin tonë"
+    }
+  },
+  "services": {
+    "meta": {
+      "title": "Shërbimet",
+      "description": "Futja e të dhënave, regjistrat kontabël, operacionet turistike, back office, raportimi, sistemet digjitale, integrimet, konsulenca dhe partneritetet."
+    },
+    "hero": {
+      "title": "Nëntë mënyra për të hequr administratën nga tavolina jote.",
+      "intro": "Na beso një detyrë ose gjithë back office-in. Çdo shërbim funksionon me procedura të shkruara, kontroll nga një person i dytë dhe raport të rregullt, që të dish gjithmonë çfarë u bë dhe çfarë kërkon vendimin tënd.",
+      "more": "Shumica e klientëve nisin me futjen e të dhënave ose regjistrat kontabël, pastaj shtojnë raportimin ose mbështetjen për turizmin brenda tre muajve të parë."
+    },
+    "featured": "Më i kërkuari",
+    "openTourism": "Shko te faqja e turizmit",
+    "openDetail": "Detajet e shërbimit",
+    "items": {
+      "data-entry": {
+        "title": "Futja dhe përpunimi i të dhënave",
+        "short": "Të dhëna të pastra dhe të kontrolluara në sistemet tuaja kontabël, financiare dhe të menaxhimit.",
+        "preview": "Afati i zakonshëm: 24 orë",
+        "intro": "Hedhim, importojmë dhe kontrollojmë të dhënat nga të cilat varen sistemet e tua: fatura, kupona, fletë prezence, porosi dhe inventarë. Çdo grup kontrollohet dy herë para se të hyjë në librat e tu.",
+        "deliverables": [
+          "Regjistrimi i faturave dhe kuponave",
+          "Importime masive nga tabela dhe skanime",
+          "Grupe të kontrolluara dy herë, me regjistër gabimesh",
+          "Të dhënat në sistemin tënd, jo në tonin"
+        ],
+        "steps": [
+          {
+            "title": "Përcaktimi",
+            "text": "Bien dakord me ty për fushat, formatet dhe afatet."
+          },
+          {
+            "title": "Përpunimi",
+            "text": "Dokumentet vijnë me email, ngarkim ose dosje të përbashkët dhe hidhen çdo ditë."
+          },
+          {
+            "title": "Kontrolli",
+            "text": "Një person i dytë rishikon çdo grup dhe sinjalizon çdo paqartësi."
+          }
+        ]
+      },
+      "accounting-records": {
+        "title": "Regjistrat kontabël dhe faturimi",
+        "short": "Regjistra, fatura dhe dokumente financiare gjithmonë të përditësuara dhe të lehta për t'u gjetur.",
+        "preview": "Gati për mbylljen e muajit",
+        "intro": "Mbajmë regjistrat e tu kontabël të përditësuar dhe të rregullt, lëshojmë dhe ndjekim faturat dhe arkivojmë dokumentet mbështetëse, që kontabilisti yt të ketë gjithçka në fund të muajit.",
+        "deliverables": [
+          "Lëshimi dhe ndjekja e faturave",
+          "Rakordimi i pagesave me pasqyrat bankare",
+          "Arkiv digjital i rregullt i dokumenteve",
+          "Paketë fundmuaji për kontabilistin"
+        ],
+        "steps": [
+          {
+            "title": "Rishikimi",
+            "text": "Shohim regjistrat aktualë dhe plotësojmë boshllëqet."
+          },
+          {
+            "title": "Mirëmbajtja",
+            "text": "Regjistrimet, faturat dhe arkivi përditësohen çdo javë."
+          },
+          {
+            "title": "Dorëzimi",
+            "text": "Në fund të muajit kontabilisti merr një paketë të rregullt."
+          }
+        ]
+      },
+      "tourism-operations": {
+        "title": "Operacionet turistike",
+        "short": "Rezervime, kontrata, klientë dhe furnitorë për bizneset e udhëtimit dhe mikpritjes.",
+        "preview": "Ndërtuar për sezonin e lartë",
+        "intro": "Operatorët turistikë, agjencitë dhe hotelet na besojnë ngarkesën operative: konfirmimin e rezervimeve, përgatitjen e kontratave, mbajtjen e të dhënave të klientëve dhe koordinimin e furnitorëve.",
+        "deliverables": [
+          "Menaxhimi dhe konfirmimi i rezervimeve",
+          "Kontrata me klientë dhe furnitorë",
+          "Databazë klientësh dhe ndjekje",
+          "Koordinimi i furnitorëve dhe ndjekja e pagesave"
+        ],
+        "steps": [
+          {
+            "title": "Lidhja",
+            "text": "Marrim akses në sistemin tënd të rezervimeve dhe në emailet."
+          },
+          {
+            "title": "Puna",
+            "text": "Konfirmime, ndryshime dhe përditësime me furnitorët çdo ditë."
+          },
+          {
+            "title": "Raporti",
+            "text": "Një përmbledhje javore e rezervimeve, problemeve dhe arkëtimeve."
+          }
+        ]
+      },
+      "back-office": {
+        "title": "Back office dhe outsourcing",
+        "short": "Procese administrative, financiare dhe operative, të drejtuara për ty.",
+        "preview": "Një ekip, shumë detyra",
+        "intro": "Një ekip i dedikuar që kryen administratën tënde të përsëritur: dokumentet, komunikimin me furnitorët, arkivimin, oraret dhe gjithë ato punë të vogla që mblidhen.",
+        "deliverables": [
+          "Një ekip me emra që e njeh biznesin tënd",
+          "Procedura të shkruara për çdo detyrë",
+          "Tabelë e përbashkët detyrash",
+          "Rishikim mujor i shërbimit"
+        ],
+        "steps": [
+          {
+            "title": "Lista",
+            "text": "Bashkë listojmë detyrat që të marrin kohë."
+          },
+          {
+            "title": "Dokumentimi",
+            "text": "Secilën e shkruajmë si procedurë të qartë."
+          },
+          {
+            "title": "Marrja përsipër",
+            "text": "Ne i kryejmë, dhe ti e sheh ecurinë në një tabelë të përbashkët."
+          }
+        ]
+      },
+      "reporting": {
+        "title": "Analiza e të dhënave dhe raportimi",
+        "short": "Numra të kthyer në raporte mbi të cilat mund të veprosh.",
+        "preview": "Javore ose mujore",
+        "intro": "Nxjerrim të dhënat nga sistemet e tua, i pastrojmë dhe i kthejmë në raporte të qarta: shitje, kosto, rezervime, fluks parash, çdo gjë që të duhet për të vendosur me siguri.",
+        "deliverables": [
+          "Raporte të rregullta sipas kalendarit tënd",
+          "Panele në mjetet që përdor tashmë",
+          "Përmbledhje në gjuhë të thjeshtë",
+          "Analiza të veçanta sipas kërkesës"
+        ],
+        "steps": [
+          {
+            "title": "Pyetjet",
+            "text": "Nisemi nga pyetjet për të cilat të duhen përgjigje."
+          },
+          {
+            "title": "Ndërtimi",
+            "text": "Ngremë burimet e të dhënave dhe raportin."
+          },
+          {
+            "title": "Dorëzimi",
+            "text": "Raportet vijnë në kohë, me shënime për çfarë ka ndryshuar."
+          }
+        ]
+      },
+      "digital-systems": {
+        "title": "Sisteme digjitale dhe automatizim",
+        "short": "Programi i duhur, i konfiguruar mirë, me hapat e mërzitshëm të automatizuar.",
+        "preview": "Më pak kopjo-ngjit",
+        "intro": "Të ndihmojmë të zgjedhësh, të konfigurosh dhe të përdorësh platforma softuerike, dhe automatizojmë hapat e përsëritur që të dhënat të kalojnë nga një mjet te tjetri pa i rishkruar dikush.",
+        "deliverables": [
+          "Zgjedhja dhe konfigurimi i mjeteve",
+          "Rrjedha të automatizuara mes aplikacioneve",
+          "Shabllone dhe dosje të përbashkëta",
+          "Trajnim për ekipin tënd"
+        ],
+        "steps": [
+          {
+            "title": "Auditimi",
+            "text": "Shohim mjetet dhe hapat që përdor sot."
+          },
+          {
+            "title": "Konfigurimi",
+            "text": "Konfigurojmë dhe lidhim atë që ia vlen të mbahet."
+          },
+          {
+            "title": "Trajnimi",
+            "text": "Ekipi yt mëson mënyrën e re të punës."
+          }
+        ]
+      },
+      "integrations": {
+        "title": "Integrime ERP, CRM dhe rezervimesh",
+        "short": "Sisteme menaxhimi që flasin me njëri-tjetrin.",
+        "preview": "ERP · CRM · rezervime",
+        "intro": "Të mbështesim në integrimin e sistemeve të menaxhimit si ERP, CRM dhe platformat e rezervimeve, nga migrimi i të dhënave deri te përdorimi i përditshëm pas nisjes.",
+        "deliverables": [
+          "Migrimi dhe pastrimi i të dhënave",
+          "Përputhja e fushave mes sistemeve",
+          "Testime para nisjes",
+          "Mbështetje në muajt e parë"
+        ],
+        "steps": [
+          {
+            "title": "Plani",
+            "text": "Hartëzojmë ku ndodhen të dhënat dhe ku duhet të shkojnë."
+          },
+          {
+            "title": "Migrimi",
+            "text": "I zhvendosim dhe i kontrollojmë të dhënat me faza."
+          },
+          {
+            "title": "Mbështetja",
+            "text": "Qëndrojmë pranë ndërsa ekipi yt mësohet."
+          }
+        ]
+      },
+      "consulting": {
+        "title": "Konsulencë për proceset dhe digjitalizimin",
+        "short": "Këshilla praktike për organizimin e punës dhe kalimin në digjital.",
+        "preview": "Ndryshime të vogla, përfitime reale",
+        "intro": "Konsulencë bazë për mënyrën si janë organizuar proceset e tua, ku humbet koha dhe cilët hapa digjitalë sjellin ndryshimin më të madh me sa më pak mund.",
+        "deliverables": [
+          "Rishikim i proceseve aktuale",
+          "Listë përmirësimesh të shpejta",
+          "Plan i thjeshtë digjitalizimi",
+          "Takim ndjekës pas tre muajsh"
+        ],
+        "steps": [
+          {
+            "title": "Vëzhgimi",
+            "text": "Shohim si lëviz realisht puna në ekipin tënd."
+          },
+          {
+            "title": "Rekomandimi",
+            "text": "Merr një listë të shkurtër ndryshimesh sipas prioritetit."
+          },
+          {
+            "title": "Ndjekja",
+            "text": "Kthehemi të kontrollojmë dhe rregullojmë atë që nuk funksionon."
+          }
+        ]
+      },
+      "partnerships": {
+        "title": "Partneritete dhe projekte",
+        "short": "Bashkëpunim me partnerë vendas dhe ndërkombëtarë në turizëm dhe teknologji.",
+        "preview": "Shqipëri dhe jashtë",
+        "intro": "Bashkëpunojmë me partnerë vendas dhe ndërkombëtarë në projekte turizmi, teknologjie dhe shërbimesh të lidhura, duke sjellë një ekip operativ gati për të nisur.",
+        "deliverables": [
+          "Mbështetje operative për projekte të përbashkëta",
+          "Një ekip vendas për partnerët e huaj",
+          "Koordinim në disa gjuhë",
+          "Raportim i qartë për çdo partner"
+        ],
+        "steps": [
+          {
+            "title": "Takimi",
+            "text": "Diskutojmë projektin dhe rolin e secilit partner."
+          },
+          {
+            "title": "Marrëveshja",
+            "text": "Qëllimi, përgjegjësitë dhe raportimi hidhen në letër."
+          },
+          {
+            "title": "Realizimi",
+            "text": "Ekipi ynë kryen pjesën e vet dhe i mban të gjithë të informuar."
+          }
+        ]
+      }
+    },
+    "detail": {
+      "label": "Shërbimi",
+      "deliverables": "Çfarë merr",
+      "how": "Si funksionon",
+      "related": "Shpesh bashkë me",
+      "back": "Të gjitha shërbimet",
+      "next": "Shërbimi tjetër"
+    },
+    "models": {
+      "label": "Mënyrat e bashkëpunimit",
+      "title": "Paguaj për atë që përdor, dhe ndryshoje kur të duhet.",
+      "items": [
+        {
+          "tag": "Për detyrë",
+          "title": "Paguaj sa përdor",
+          "text": "Një çmim fiks për faturë, rezervim ose raport. Mirë për të na provuar me një punë të përcaktuar qartë.",
+          "best": "Më i miri për pastrime të njëhershme dhe vëllime të vogla"
+        },
+        {
+          "tag": "Mujor",
+          "title": "Ekip i dedikuar",
+          "text": "Një ekip me emra me orë të rëna dakord çdo muaj, një person kontakti dhe një rishikim mujor të punës.",
+          "best": "Më i miri për kontabilitet dhe back office të vazhdueshëm"
+        },
+        {
+          "tag": "Sezonal",
+          "title": "Sipas sezonit",
+          "text": "Më shumë orë në sezonin e lartë dhe më pak në dimër, të rëna dakord paraprakisht, që të mos paguash kurrë për kohë boshe.",
+          "best": "Më i miri për turizmin dhe mikpritjen"
+        }
+      ]
+    },
+    "faq": {
+      "label": "Pyetje",
+      "title": "Çfarë na pyesin para se të fillojnë.",
+      "body": "Nuk e gjen pyetjen tënde?",
+      "link": "Na shkruaj",
+      "items": [
+        {
+          "q": "A punoni brenda sistemeve tona?",
+          "a": "Po. Përdorim programin tënd të kontabilitetit, sistemin e rezervimeve ose CRM-në, me akses të kufizuar te ajo që duhet për çdo detyrë. Të dhënat e tua mbeten ku janë."
+        },
+        {
+          "q": "Si i mbani konfidenciale të dhënat tona?",
+          "a": "Çdo anëtar i ekipit nënshkruan marrëveshje konfidencialiteti, aksesi është personal dhe regjistrohet, dhe ndjekim rregulla të shkruara për dokumentet dhe të dhënat personale."
+        },
+        {
+          "q": "Në cilat gjuhë punoni?",
+          "a": "Shqip, anglisht dhe italisht, me shkrim dhe me gojë. Procedurat dhe raportet shkruhen në gjuhën që preferon."
+        },
+        {
+          "q": "Sa shpejt mund të fillojmë?",
+          "a": "Zakonisht brenda tre javësh nga telefonata e parë: një javë për të rënë dakord për qëllimin, pastaj një pilot i shkurtër që ta kontrollosh punën tonë."
+        },
+        {
+          "q": "A ka kontratë minimale?",
+          "a": "Pa detyrime të gjata. Planet mujore mund të ndryshohen ose ndërpriten me një muaj njoftim."
+        }
+      ]
+    }
+  },
+  "tourism": {
+    "meta": {
+      "title": "Mbështetje operative për turizmin",
+      "description": "Menaxhim rezervimesh, kontratash, klientësh dhe furnitorësh për operatorë turistikë, agjenci dhe hotele në Shqipëri dhe jashtë."
+    },
+    "hero": {
+      "label": "Për operatorë turistikë, agjenci dhe hotele",
+      "title": "Mysafirët e tu shohin bregdetin. Ne shohim konfirmimet.",
+      "intro": "Kur nis sezoni, rezervimet, ndryshimet dhe mesazhet e furnitorëve vijnë gjithë ditën. Ne merremi me atë pjesë, që ekipi yt të përqendrohet te udhëtimi.",
+      "more": "Punojmë për operatorë turistikë, agjenci udhëtimi, hotele dhe bujtina në bregdet dhe në qytete, në shqip, anglisht dhe italisht, brenda sistemeve të rezervimit që përdor tashmë."
+    },
+    "areas": {
+      "label": "Katër fusha që mbulojmë",
+      "title": "Një ekip pas çdo rezervimi.",
+      "items": [
+        {
+          "title": "Rezervimet",
+          "text": "Rezervime të reja, ndryshime dhe anulime të konfirmuara brenda ditës, në gjuhën e mysafirit."
+        },
+        {
+          "title": "Kontratat",
+          "text": "Kontrata me klientë, hotele, transport dhe guida të përgatitura, të dërguara dhe të ndjekura deri në nënshkrim."
+        },
+        {
+          "title": "Klientët",
+          "text": "Një databazë e pastër klientësh, me historik, preferenca dhe ndjekje pas udhëtimit."
+        },
+        {
+          "title": "Furnitorët",
+          "text": "Kuotat, tarifat dhe pagesat e detyrueshme, të kontrolluara për çdo rezervim."
+        }
+      ]
+    },
+    "day": {
+      "label": "Një ditë shembull në sezonin e lartë",
+      "title": "Ja si duket një ditë pune.",
+      "intro": "Lëviz nëpër një ditë tipike për një operator turistik që mbështesim. Oraret janë ilustruese.",
+      "items": [
+        {
+          "time": "08:00",
+          "title": "Emailet e natës",
+          "text": "Kërkesat nga zona të tjera kohore renditen dhe marrin përgjigje ose drejtohen."
+        },
+        {
+          "time": "09:30",
+          "title": "Konfirmimet e rezervimeve",
+          "text": "Rezervimet e reja hidhen në sistem dhe u konfirmohen mysafirëve."
+        },
+        {
+          "time": "11:00",
+          "title": "Kontratat dalin",
+          "text": "Kontratat e grupeve përgatiten dhe dërgohen për nënshkrim."
+        },
+        {
+          "time": "13:30",
+          "title": "Kontrolli i furnitorëve",
+          "text": "Kuotat e hoteleve dhe oraret e transfertave krahasohen me mbërritjet e nesërme."
+        },
+        {
+          "time": "15:30",
+          "title": "Ndryshimet e mysafirëve",
+          "text": "Ndryshime datash, përmirësime dhomash dhe kërkesa të veçanta."
+        },
+        {
+          "time": "17:30",
+          "title": "Raporti ditor",
+          "text": "Një përmbledhje njëfaqëshe: rezervime, çështje të hapura dhe pagesa në pritje."
+        }
+      ]
+    },
+    "systems": {
+      "label": "Mjetet e tua, jo tonat",
+      "title": "Punojmë brenda sistemeve të rezervimit dhe menaxhimit që përdor tashmë.",
+      "body": "Nëse po kalon në një sistem të ri rezervimesh ose CRM, mund të të ndihmojmë me migrimin e të dhënave dhe ta mbështesim ekipin gjatë ndryshimit."
+    }
+  },
+  "process": {
+    "meta": {
+      "title": "Si punojmë",
+      "description": "Katër hapa nga telefonata e parë te raportimi i rregullt: zbulimi, ngritja, operimi, raportimi."
+    },
+    "hero": {
+      "label": "Nga telefonata e parë te rutina",
+      "title": "Katër hapa, pa surpriza.",
+      "intro": "Çdo bashkëpunim ndjek të njëjtën rrugë. E di gjithmonë çfarë vjen më pas dhe kush është përgjegjës.",
+      "more": "Shumica e klientëve kalojnë nga telefonata e parë te një rutinë javore e qëndrueshme në tre deri katër javë. Ja çfarë ndodh në çdo hap dhe sa zgjat zakonisht."
+    },
+    "panelLabel": "Hapi në detaj",
+    "steps": [
+      {
+        "name": "Zbulimi",
+        "title": "Mësojmë si lëviz puna jote.",
+        "short": "Një telefonatë dhe një vështrim te dokumentet dhe mjetet.",
+        "body": "Pyesim për vëllimet, mjetet, afatet dhe detyrat që e lodhin më shumë ekipin tënd. Merr një propozim të qartë me qëllimin dhe çmimin.",
+        "points": [
+          "Telefonatë njohëse 30 minuta",
+          "Rishikim i dokumenteve shembull",
+          "Propozim me shkrim brenda një jave"
+        ],
+        "duration": "Rreth një javë"
+      },
+      {
+        "name": "Ngritja",
+        "title": "I hedhim në letër dhe lidhemi.",
+        "short": "Akses, procedura dhe një pilot i vogël.",
+        "body": "Bien dakord për aksesin në sistemet e tua, shkruajmë një procedurë për çdo detyrë dhe bëjmë një pilot të vogël, që ta kontrollosh punën tonë para se të zgjerohemi.",
+        "points": [
+          "Akses i sigurt i rënë dakord",
+          "Procedura të miratuara nga ti",
+          "Pilot dyjavor"
+        ],
+        "duration": "Dy deri në tre javë"
+      },
+      {
+        "name": "Operimi",
+        "title": "E kryejmë, çdo ditë.",
+        "short": "Ekipi yt me emra e mban punën.",
+        "body": "Ekipi yt i dedikuar punon sipas një orari të rënë dakord. Pyetjet shkojnë te një person kontakti dhe asgjë nuk pret me ditë në radhë.",
+        "points": [
+          "Një person kontakti",
+          "Kohë përgjigjeje të rëna dakord",
+          "Tabelë e përbashkët detyrash"
+        ],
+        "duration": "E vazhdueshme"
+      },
+      {
+        "name": "Raportimi",
+        "title": "Sheh çfarë është bërë.",
+        "short": "Raporte të rregullta dhe një rishikim mujor.",
+        "body": "Merr raporte të rregullta për çfarë është përpunuar, çfarë kërkon vendimin tënd dhe ku shohim hapësirë për të kursyer edhe më shumë kohë.",
+        "points": [
+          "Raporte javore ose mujore",
+          "Telefonatë mujore rishikimi",
+          "Sugjerime për përmirësim"
+        ],
+        "duration": "Çdo muaj"
+      }
+    ]
+  },
+  "about": {
+    "meta": {
+      "title": "Rreth SAGES",
+      "description": "SAGES do të thotë njerëz të urtë. Jemi një ekip në Shqipëri që sjell rregull dhe ekspertizë të qetë në punën e back office-it."
+    },
+    "hero": {
+      "label": "Rreth nesh",
+      "title": "Sages: ekspertët e qetë pas kompanive të zëna.",
+      "intro": "Jemi një ekip shqiptar që e kthen administratën e rrëmujshme në një rutinë të qetë dhe të parashikueshme.",
+      "more": "E nisëm SAGES sepse shihnim kompani të mira të ngadalësuara nga shkresat. Ekipi ynë bashkon përvojë në kontabilitet, operacione turistike dhe softuer, dhe punon si zgjatim i ekipit tënd."
+    },
+    "wise": {
+      "label": "Emri",
+      "title": "Këtu urtësia do të thotë kujdes, jo zgjuarsi.",
+      "body": [
+        "Të urtët janë ata që vënë re faturën që mungon, e kontrollojnë datën dy herë dhe pyesin në vend që të hamendësojnë. Ky është ekipi që kemi ndërtuar.",
+        "Punojmë për firma vendase dhe për kompani të huaja që punojnë me Shqipërinë, në shqip, anglisht dhe italisht, dhe të dhënat e tua i trajtojmë si të ishin tonat."
+      ]
+    },
+    "story": {
+      "label": "Nga kaosi te qartësia",
+      "steps": [
+        {
+          "title": "Nis si një pirg.",
+          "text": "Kupona në email, rezervime në tabela, kontrata në sirtarin e dikujt."
+        },
+        {
+          "title": "Ne e rendisim.",
+          "text": "Çdo dokument hidhet, kontrollohet dhe merr vendin e vet."
+        },
+        {
+          "title": "Bëhet rutinë.",
+          "text": "Regjistrat rreshtohen, afatet shkojnë në kalendar dhe asgjë nuk humbet."
+        }
+      ],
+      "cards": [
+        "Fatura 0417",
+        "Kontratë hoteli",
+        "Kupon karburanti",
+        "Ndryshim rezervimi",
+        "Ofertë furnitori",
+        "Pasqyrë bankare",
+        "Listëpagesa",
+        "Lista e mysafirëve"
+      ],
+      "ledgerHead": [
+        "Dokumenti",
+        "Statusi",
+        "Shuma"
+      ],
+      "status": "Arkivuar",
+      "calendar": "Afatet e këtij muaji"
+    },
+    "values": {
+      "label": "Çfarë mbrojmë",
+      "title": "Pesë premtime që i mbajmë.",
+      "items": [
+        {
+          "title": "Saktësia",
+          "text": "Gjithçka kontrollohet dy herë, dhe gabimet regjistrohen, nuk fshihen."
+        },
+        {
+          "title": "Konfidencialiteti",
+          "text": "Marrëveshje mosdeklarimi të nënshkruara, akses i kufizuar dhe rregulla të qarta për të dhënat e tua."
+        },
+        {
+          "title": "Digjitali i pari",
+          "text": "Punojmë në sistemet e tua dhe automatizojmë atë që ka kuptim."
+        },
+        {
+          "title": "Mbështetje shumëgjuhëshe",
+          "text": "Shqip, anglisht dhe italisht, me shkrim dhe me gojë."
+        },
+        {
+          "title": "Bashkëpunim fleksibël",
+          "text": "Nis me një detyrë, rritu në sezonin e lartë, zvogëlohu më pas."
+        }
+      ]
+    },
+    "numbers": {
+      "label": "Në shifra",
+      "title": "Një ekip i vogël me ritëm të qëndrueshëm.",
+      "note": "Të gjitha shifrat janë shembuj derisa klienti të konfirmojë numrat e vërtetë.",
+      "items": [
+        {
+          "value": 120000,
+          "suffix": "+",
+          "label": "dokumente të përpunuara"
+        },
+        {
+          "value": 40,
+          "suffix": "",
+          "label": "klientë të shërbyer"
+        },
+        {
+          "value": 3,
+          "suffix": "",
+          "label": "gjuhë pune"
+        },
+        {
+          "value": 99.6,
+          "suffix": "%",
+          "label": "saktësi pas kontrollit",
+          "decimals": 1
+        }
+      ]
+    }
+  },
+  "calculator": {
+    "meta": {
+      "title": "Llogaritësi i orëve të kursyera",
+      "description": "Llogarit sa orë dhe sa para mund të kursejë ekipi yt duke ia besuar punën administrative SAGES."
+    },
+    "hero": {
+      "label": "Vlerësimi",
+      "title": "Vëri një numër shkresave.",
+      "intro": "Tre të dhëna, një vlerësim i ndershëm. Përshtati sipas ekipit tënd.",
+      "more": "Përdore për të marrë një ide për shifrat para një telefonate. Do t'i zëvendësojmë supozimet me shifra reale pasi të shohim një shembull të punës tënde."
+    },
+    "form": {
+      "legend": "Ekipi yt sot",
+      "hours": "Orë administrative në muaj",
+      "hoursHelp": "Të gjitha orët që ekipi yt harxhon për të dhëna, fatura, rezervime dhe arkivim.",
+      "rate": "Kostoja e një ore",
+      "rateHelp": "Kostoja mesatare për orë e njerëzve që e bëjnë këtë punë sot.",
+      "share": "Pjesa që mund të marrim përsipër",
+      "shareHelp": "Shumica e klientëve na besojnë mes 50% dhe 80%."
+    },
+    "results": {
+      "title": "Vlerësimi yt",
+      "hours": "orë të rifituara në vit",
+      "money": "kohë stafi e çliruar në vit",
+      "weeks": "javë pune të kthyera",
+      "live": "Vlerësimi: {{hours}} orë, {{money}} dhe {{weeks}} javë pune në vit."
+    },
+    "assumptions": {
+      "title": "Si e llogarisim",
+      "items": [
+        "Orët e kursyera = orët administrative mujore × 12 × pjesa që marrim përsipër.",
+        "Koha e çliruar = orët e kursyera × kostoja jote për orë. Është vlera e kohës së ekipit tënd, jo një ofertë.",
+        "Një javë pune ka 40 orë.",
+        "Tarifat tona nuk zbriten. Na kërko një ofertë për të parë shifrën neto."
+      ]
+    },
+    "note": "Ky është një vlerësim për planifikim, jo një ofertë.",
+    "cta": "Diskuto vlerësimin tënd"
+  },
+  "work": {
+    "meta": {
+      "title": "Punët dhe klientët",
+      "description": "Raste studimi shembull nga turizmi, tregtia me pakicë, mikpritja dhe kompani të huaja që punojnë me Shqipërinë."
+    },
+    "hero": {
+      "label": "Punë të zgjedhura",
+      "title": "Rezultate të qeta, në katër sektorë.",
+      "intro": "Rastet e studimit më poshtë janë shembuj që tregojnë formatin. Do të zëvendësohen me histori reale pasi klientët t'i miratojnë.",
+      "more": "Çdo histori ndjek të njëjtin model: punë e grumbulluar, një pilot i shkurtër, pastaj një rutinë që funksionon pa pasur nevojë klienti ta ndjekë."
+    },
+    "filters": {
+      "label": "Filtro sipas sektorit",
+      "all": "Të gjitha",
+      "tourism": "Turizëm",
+      "retail": "Pakicë",
+      "hospitality": "Mikpritje",
+      "foreign": "Kompani të huaja"
+    },
+    "cases": [
+      {
+        "tag": "tourism",
+        "client": "Operator turistik, Sarandë",
+        "title": "Një verë rezervimesh pa punë të prapambetur",
+        "summary": "Rezervimet dhe konfirmimet me furnitorët iu besuan ekipit tonë për gjithë sezonin.",
+        "metric": "2 400",
+        "metricLabel": "rezervime të konfirmuara"
+      },
+      {
+        "tag": "retail",
+        "client": "Rrjet dyqanesh, Tiranë",
+        "title": "Faturat hidhen ditën që mbërrijnë",
+        "summary": "Faturat e furnitorëve nga dymbëdhjetë dyqane hidhen dhe rakordohen çdo ditë.",
+        "metric": "−70%",
+        "metricLabel": "vonesa në fund të muajit"
+      },
+      {
+        "tag": "hospitality",
+        "client": "Grup hotelesh butik",
+        "title": "Një databazë klientësh në vend të katër",
+        "summary": "Të dhënat e mysafirëve nga katër sisteme u bashkuan në një CRM të vetëm.",
+        "metric": "18k",
+        "metricLabel": "regjistrime të pastruara"
+      },
+      {
+        "tag": "foreign",
+        "client": "Distributor italian",
+        "title": "Një back office në Shqipëri, në italisht",
+        "summary": "Përpunimi i porosive dhe raportimi për një kompani italiane, i gjithi në italisht.",
+        "metric": "3 javë",
+        "metricLabel": "nga telefonata e parë te nisja"
+      }
+    ],
+    "testimonials": {
+      "label": "Çfarë thonë klientët",
+      "title": "Me fjalët e tyre.",
+      "prev": "Citimi i mëparshëm",
+      "next": "Citimi tjetër",
+      "pause": "Ndalo rrotullimin",
+      "play": "Vazhdo rrotullimin",
+      "position": "Citimi {{current}} nga {{total}}",
+      "drag": "Tërhiq",
+      "items": [
+        {
+          "quote": "Nuk e kemi më frikë javën e parë të çdo muaji. Regjistrat thjesht janë gati.",
+          "name": "Emër Mbiemër",
+          "role": "Menaxher financiar, kompani tregtare"
+        },
+        {
+          "quote": "Në gusht kishim dyfishin e rezervimeve dhe gjysmën e stresit. U përgjigjeshin mysafirëve më shpejt se ne.",
+          "name": "Emër Mbiemër",
+          "role": "Pronar, operator turistik"
+        },
+        {
+          "quote": "Të kesh në Tiranë një ekip që na shkruan në gjuhën tonë e bëri vendimin të lehtë.",
+          "name": "Emër Mbiemër",
+          "role": "Drejtor operacionesh, kompani e huaj"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Kontakti",
+      "description": "Trego SAGES-it çfarë po ia merr kohën ekipit tënd. Përgjigjemi brenda një dite pune."
+    },
+    "hero": {
+      "label": "Kontakti",
+      "title": "Le ta lirojmë tavolinën tënde.",
+      "intro": "Na trego pak për biznesin tënd. Përgjigjemi brenda një dite pune, në gjuhën tënde.",
+      "more": "Preferon të flasësh? Telefono ose shkruaj direkt në zyrë. Të dhënat janë pranë formularit."
+    },
+    "form": {
+      "legend": "Të dhënat e tua",
+      "name": "Emri yt",
+      "company": "Kompania",
+      "email": "Email",
+      "phone": "Telefoni",
+      "service": "Për çfarë të duhet ndihmë?",
+      "servicePlaceholder": "Zgjidh një shërbim",
+      "serviceOther": "Nuk jam i sigurt ende",
+      "message": "Mesazhi",
+      "messageHint": "Vëllime, mjete që përdor, afate. Çdo gjë ndihmon.",
+      "optional": "opsionale",
+      "submit": "Dërgo mesazhin",
+      "sending": "Duke dërguar…",
+      "errorSummary": "Korrigjo {{count}} fushë/a më poshtë.",
+      "errors": {
+        "name": "Shkruaj emrin tënd.",
+        "email": "Shkruaj adresën tënde të emailit.",
+        "emailFormat": "Shkruaj një email si emri@kompania.al.",
+        "phone": "Shkruaj një numër telefoni me shifra, hapësira dhe +.",
+        "message": "Shkruaj një mesazh të shkurtër, të paktën 10 shkronja.",
+        "submit": "Mesazhi nuk u dërgua. Kontrollo lidhjen dhe provo përsëri."
+      },
+      "privacy": "Të dhënat e tua i përdorim vetëm për të të kthyer përgjigje.",
+      "success": {
+        "title": "Mesazhi u dërgua.",
+        "body": "Faleminderit, {{name}}. Të përgjigjemi brenda një dite pune.",
+        "again": "Dërgo një mesazh tjetër"
+      }
+    },
+    "office": {
+      "title": "Zyra",
+      "address": "Adresa",
+      "email": "Email",
+      "phone": "Telefoni",
+      "hours": "Orari",
+      "hoursValue": "E hënë deri të premte, 08:30–17:30"
+    },
+    "map": {
+      "label": "Harta e vendndodhjes së zyrës",
+      "caption": "Hartë shembull. Këtu do të vendoset një hartë e integruar."
+    }
+  },
+  "notFound": {
+    "meta": {
+      "title": "Faqja nuk u gjet",
+      "description": "Kjo faqe nuk ekziston."
+    },
+    "label": "Gabim 404",
+    "title": "Kjo faqe u arkivua gabim.",
+    "body": "Kërkuam në çdo sirtar dhe nuk e gjetëm. Lidhja mund të jetë e vjetër, ose adresa mund të ketë një gabim shtypi.",
+    "home": "Kthehu në kreu",
+    "services": "Shfleto shërbimet"
+  },
+  "images": {
+    "office": "Ilustrim i një tavoline në zyrën e Tiranës me një laptop që tregon një regjistër",
+    "tirana": "Ilustrim i Tiranës me ndërtesa shumëngjyrëshe dhe malet pas tyre",
+    "coast": "Ilustrim i bregdetit shqiptar me një varkë me vela dhe çadra plazhi",
+    "meeting": "Ilustrim i një tavoline takimesh parë nga lart, me laptopë dhe shënime",
+    "documents": "Ilustrim i një pirgu dokumentesh të kontrolluara me një vulë miratimi",
+    "hotel": "Ilustrim i recepsionit të një hoteli me çelësa dhe zile",
+    "planning": "Ilustrim i një kalendari muri me punën e planifikuar dhe shënime ngjitëse",
+    "retail": "Ilustrim i një dyqani me tendë dhe kuti",
+    "portrait": "Portret shembull i një klienti"
+  }
+}

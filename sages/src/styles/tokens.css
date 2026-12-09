@@ -1,0 +1,103 @@
+/* ==========================================================================
+   SAGES design tokens
+   Every colour lives here. Change a value once and both themes follow.
+   The accent (sea-glass teal) is shared by both themes; --accent-text is a
+   per-theme shade of the same hue tuned for WCAG AA on small text.
+   ========================================================================== */
+
+:root {
+  /* Type */
+  --font-display: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid type scale (min at 360px, max at 1440px) */
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.12rem + 0.38vw, 1.45rem);
+  --step-2: clamp(1.5rem, 1.32rem + 0.8vw, 2.05rem);
+  --step-3: clamp(1.9rem, 1.55rem + 1.6vw, 3rem);
+  --step-4: clamp(2.4rem, 1.8rem + 2.8vw, 4.6rem);
+  --step-5: clamp(2.8rem, 1.9rem + 4.4vw, 7rem);
+  --step-hero: clamp(2.9rem, 1.4rem + 7vw, 10.5rem);
+
+  /* Space */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-s: 0.875rem;
+  --space-m: 1.25rem;
+  --space-l: 2rem;
+  --space-xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --space-2xl: clamp(4rem, 3rem + 5vw, 8rem);
+  --space-3xl: clamp(5rem, 3rem + 9vw, 12rem);
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --max: 1440px;
+  --measure: 62ch;
+  --nav-h: 76px;
+
+  /* Shape: sharp for structure, round only for interactive pills */
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 320ms;
+
+  /* Shared accent: sea-glass teal from the Albanian coast */
+  --accent: #4fb3a2;
+  --on-accent: #0c1322;
+}
+
+/* Dark: deep ink navy, warm off-white text */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0c1322;
+  --bg-elev: #131c30;
+  --bg-sunken: #080d18;
+  --text: #f3ede2;
+  --text-muted: #aaa69d;
+  --line: rgba(243, 237, 226, 0.14);
+  --line-strong: rgba(243, 237, 226, 0.32);
+  --accent-text: #86d6c7;
+  --glow: rgba(79, 179, 162, 0.2);
+  --paper: #1a2438;
+  --paper-text: #f3ede2;
+  --grain-opacity: 0.07;
+  /* Illustration surfaces (deep to light) and ink */
+  --ill-1: #141d33;
+  --ill-2: #1d2a45;
+  --ill-3: #2a3a5c;
+  --ill-ink: #0a0f1c;
+  --ill-paper: #e6dfd1;
+  --shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
+}
+
+/* Light: warm paper-white, deep ink text.
+   Tuned separately, not inverted: warmer surfaces, softer lines, deeper accent. */
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f7f3ea;
+  --bg-elev: #fffcf6;
+  --bg-sunken: #ede6d8;
+  --text: #121a2b;
+  --text-muted: #545a66;
+  --line: rgba(18, 26, 43, 0.13);
+  --line-strong: rgba(18, 26, 43, 0.34);
+  --accent-text: #1d6b5e;
+  --glow: rgba(79, 179, 162, 0.22);
+  --paper: #fffcf6;
+  --paper-text: #121a2b;
+  --grain-opacity: 0.05;
+  --ill-1: #ece4d4;
+  --ill-2: #ddd1bb;
+  --ill-3: #c9b99c;
+  --ill-ink: #1b2436;
+  --ill-paper: #fffcf6;
+  --shadow: 0 30px 60px -34px rgba(60, 45, 20, 0.35);
+}

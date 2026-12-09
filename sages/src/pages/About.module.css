@@ -1,0 +1,112 @@
+.wise {
+  padding-block: var(--space-xl) var(--space-2xl);
+}
+
+.wiseBody {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-l);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  line-height: 1.55;
+}
+
+.values {
+  padding-block: var(--space-2xl);
+}
+
+.valueList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--line-strong);
+}
+
+.valueList li {
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  padding: var(--space-l) var(--space-m) var(--space-l) 0;
+  border-right: 1px solid var(--line);
+  margin-right: var(--space-m);
+}
+
+.valueList li:last-child {
+  border-right: 0;
+  margin-right: 0;
+}
+
+.valueTitle {
+  font-size: var(--step-2);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.numbers {
+  padding-block: var(--space-xl);
+}
+
+.note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-muted);
+  font-size: var(--step--1);
+  margin: calc(var(--space-l) * -0.5) 0 var(--space-l);
+}
+
+.counters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin: 0;
+}
+
+.counter {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.4rem;
+  padding-top: var(--space-m);
+  border-top: 1px solid var(--line-strong);
+}
+
+.counter dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 1.7rem + 1.8vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .valueList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .valueList li {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .counters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .wiseBody,
+  .note {
+    margin-left: 0;
+  }
+  .wiseBody {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .valueList,
+  .counters {
+    grid-template-columns: 1fr;
+  }
+}

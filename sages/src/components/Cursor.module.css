@@ -1,0 +1,32 @@
+/* The ledger dot. The native pointer stays visible; this only adds a quiet teal mark. */
+.dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 90;
+  pointer-events: none;
+  background: var(--accent);
+  border-radius: 999px;
+  opacity: 0;
+  transition: opacity 180ms ease, border-radius 220ms ease;
+}
+
+.dot[data-visible='true'] {
+  opacity: 1;
+}
+
+/* Centre the dot on its coordinates; a link line starts at the link's left edge */
+.dot[data-shape='dot'],
+.dot[data-shape='hide'],
+.dot[data-shape='dock'] {
+  translate: -50% -50%;
+}
+
+.dot[data-shape='line'] {
+  border-radius: 1px;
+}
+
+.dot[data-shape='dock'],
+.dot[data-shape='hide'] {
+  opacity: 0;
+}
