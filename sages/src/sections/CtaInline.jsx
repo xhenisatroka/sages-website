@@ -22,7 +22,7 @@ export default function CtaInline({ variant = 'inline', image = 'meeting', flip 
             {t(`${k}.title`)}
           </h2>
           <p className={styles.text}>{t(`${k}.body`)}</p>
-          <div className={styles.actions}>
+          <div className={`${styles.actions} btn-row`}>
             <MagneticButton to="contact" variant="primary">
               {t(`${k}.primary`)}
             </MagneticButton>

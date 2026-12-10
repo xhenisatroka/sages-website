@@ -118,9 +118,11 @@
   pointer-events: auto;
   position: fixed;
   inset: 0;
+  height: 100dvh; /* follows the phone browser's toolbar so the bottom stays reachable */
   z-index: -1;
   background: var(--bg);
-  padding: calc(var(--nav-h) + 1.25rem) var(--gutter) 1.5rem;
+  padding: calc(var(--nav-h) + 1.25rem) var(--gutter) calc(1.5rem + env(safe-area-inset-bottom));
+  overscroll-behavior: contain;
   display: flex;
   flex-direction: column;
   gap: 1.25rem;

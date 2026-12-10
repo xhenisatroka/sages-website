@@ -413,3 +413,18 @@
     grid-column: 1 / -1;
   }
 }
+
+/* Phones: proposal button and "All services" link share one row */
+@media (max-width: 600px) {
+  .heroActions {
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+  }
+  .heroActions > span:first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .back {
+    flex: none;
+  }
+}

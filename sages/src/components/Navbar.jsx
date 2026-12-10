@@ -125,6 +125,8 @@ export default function Navbar() {
             role="dialog"
             aria-modal="true"
             aria-label={t('nav.menu')}
+            // Smooth scrolling is paused while the menu is open; this lets the menu itself scroll on short screens
+            data-lenis-prevent=""
             initial={reduced ? { opacity: 0 } : { clipPath: 'inset(0% 0% 100% 0%)' }}
             animate={reduced ? { opacity: 1 } : { clipPath: 'inset(0% 0% 0% 0%)' }}
             exit={reduced ? { opacity: 0 } : { clipPath: 'inset(0% 0% 100% 0%)' }}

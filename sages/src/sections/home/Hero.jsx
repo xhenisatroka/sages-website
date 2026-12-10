@@ -59,7 +59,7 @@ export default function Hero() {
             </li>
           ))}
         </motion.ul>
-        <motion.div className={styles.ctas} {...fade(0.65)}>
+        <motion.div className={`${styles.ctas} btn-row`} {...fade(0.65)}>
           <MagneticButton to="contact" variant="primary">
             {t('home.hero.primary')}
           </MagneticButton>

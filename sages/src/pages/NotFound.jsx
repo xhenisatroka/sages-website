@@ -22,7 +22,7 @@ export default function NotFound() {
           <p className="mono accent-text">{t('notFound.label')}</p>
           <ScrambleText as="h1" text={t('notFound.title')} className={styles.title} tabIndex={-1} duration={1100} />
           <p className={styles.body}>{t('notFound.body')}</p>
-          <div className={styles.actions}>
+          <div className={`${styles.actions} btn-row`}>
             <MagneticButton to="" variant="primary">
               {t('notFound.home')}
             </MagneticButton>
