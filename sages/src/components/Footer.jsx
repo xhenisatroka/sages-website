@@ -14,7 +14,7 @@ import styles from './Footer.module.css';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SOCIAL_ICON = { linkedin: 'linkedin', instagram: 'instagram', facebook: 'facebook' };
 // The footer lists the core services; the full list of nine is one click away
-const FOOTER_SERVICES = ['data-entry', 'accounting-records', 'back-office', 'reporting', 'digital-systems'];
+const FOOTER_SERVICES = services.map((s) => s.slug);
 
 /**
  * A proposal request card (hands the email and service to /contact), then four columns:
@@ -115,6 +115,7 @@ export default function Footer() {
               <Logo size={26} />
             </LocalLink>
             <p className={styles.blurb}>{t('home.meta.description')}</p>
+            <p className={styles.tagline}>{t('footer.tagline')}</p>
             <ul className={styles.socials} aria-label={t('footer.social')}>
               {socials.map((s) => (
                 <li key={s.key}>

@@ -7,7 +7,7 @@ import TiltCard from '../../components/TiltCard.jsx';
 import LocalLink from '../../components/LocalLink.jsx';
 import MagneticButton from '../../components/MagneticButton.jsx';
 import Icon from '../../components/Icons.jsx';
-import { getService } from '../../data/services.js';
+import { services } from '../../data/services.js';
 import styles from './HomeSections.module.css';
 
 const EASE = [0.22, 1, 0.36, 1];
@@ -48,8 +48,8 @@ export function KeyFigures() {
   );
 }
 
-/** Why Albania, why SAGES: a photo collage and four reasons that reveal in turn. */
-export function WhyAlbania() {
+/** Why choose SAGES: a photo collage and five reasons that reveal in turn. */
+export function WhyChoose() {
   const { t } = useTranslation();
   const reasons = t('home.why.reasons', { returnObjects: true });
   return (
@@ -85,9 +85,9 @@ export function WhyAlbania() {
   );
 }
 
-const SIX = ['data-entry', 'accounting-records', 'back-office', 'reporting', 'digital-systems', 'integrations'];
+const PREVIEW_ITEMS = 4;
 
-/** Six services as tilting cards that rise in with a stagger. */
+/** The services as tilting cards: short text, the first few inclusions and a count of the rest. */
 export function ServicesGrid() {
   const { t } = useTranslation();
   return (
@@ -100,8 +100,10 @@ export function ServicesGrid() {
           intro={t('home.services.body')}
         />
         <ul className={styles.svcGrid}>
-          {SIX.map((slug, i) => {
-            const deliverables = t(`services.items.${slug}.deliverables`, { returnObjects: true }).slice(0, 3);
+          {services.map(({ slug, icon }, i) => {
+            const all = t(`services.items.${slug}.deliverables`, { returnObjects: true });
+            const deliverables = all.slice(0, PREVIEW_ITEMS);
+            const rest = all.length - deliverables.length;
             return (
               <motion.li key={slug} {...reveal((i % 3) * 0.1)}>
                 <TiltCard className={styles.svcCard} max={3}>
@@ -109,7 +111,7 @@ export function ServicesGrid() {
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <span className={styles.svcIcon}>
-                    <Icon name={getService(slug).icon} size={22} />
+                    <Icon name={icon} size={22} />
                   </span>
                   <h3 className={styles.svcTitle}>
                     <LocalLink to={`services/${slug}`} className="stretched">
@@ -121,6 +123,7 @@ export function ServicesGrid() {
                     {deliverables.map((d) => (
                       <li key={d}>{d}</li>
                     ))}
+                    {rest > 0 && <li className={styles.svcRest}>{t('home.services.more', { count: rest })}</li>}
                   </ul>
                   <span className={styles.svcMore} aria-hidden="true">
                     {t('common.details')} →
@@ -178,7 +181,7 @@ export function FeatureBand() {
 export function Industries() {
   const { t } = useTranslation();
   const items = t('home.industries.items', { returnObjects: true });
-  const icons = ['link', 'stack', 'ledger', 'gear', 'compass', 'handshake'];
+  const icons = ['compass', 'globe', 'link', 'calendar', 'ledger', 'stack'];
   return (
     <section className={`container ${styles.section}`} aria-labelledby="ind-title">
       <SectionHead id="ind-title" label={t('home.industries.label')} title={t('home.industries.title')} />

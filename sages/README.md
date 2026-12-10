@@ -35,10 +35,10 @@ Every page exists in three languages under a prefix. Slugs stay in English in ev
 | Path | Page | Signature idea |
 | --- | --- | --- |
 | `/` | Redirects to `/{saved or browser language}` | — |
-| `/:lang` | Home | Split hero with a "Today's ledger" card whose rows settle into place; four promises (reply time, data, languages, start); why Albania; services marquee; services; inline CTA; back-office band; industries; steps; testimonials with photos |
-| `/:lang/services` | Services | Bento grid in two parts with a call to action between them; ways to work together; FAQ |
-| `/:lang/services/:slug` | Service detail (data-driven) | Image per service; deliverables; three-step line that draws itself; inline CTA; related services |
-| `/:lang/tourism` | Redirects to `/:lang/services/tourism-operations` | — |
+| `/:lang` | Home | Split hero with a "Today's ledger" card whose rows settle into place; four promises (reply time, data, languages, start); why choose SAGES; services marquee; the services; inline CTA; industries; steps; testimonials with photos; closing "focus on your business" band |
+| `/:lang/services` | Services | All services as large rows with everything included; call to action; ways to work together; FAQ |
+| `/:lang/services/:slug` | Service detail (data-driven) | Image per service; deliverables; three-step line that draws itself; optional service-specific benefits and FAQ; inline CTA; related services |
+| `/:lang/tourism` | Redirects to `/:lang/services/travel-tourism` | — |
 | `/:lang/process` | Process | Scroll-drawn line, nodes that light up, sticky detail panel |
 | `/:lang/about` | About | Name as a dictionary entry; three-step story with photos; before/after; team roles; five promises; counters |
 | `/:lang/calculator` | Calculator | Three inputs, animated outputs, 52-week strip filling with weeks returned |
@@ -48,7 +48,7 @@ Every page exists in three languages under a prefix. Slugs stay in English in ev
 
 `:lang` is `en`, `it` or `sq`. A path without a language (`/services`) gets the detected prefix added (`/en/services`).
 
-Service slugs: `data-entry`, `accounting-records`, `tourism-operations`, `back-office`, `reporting`, `digital-systems`, `integrations`, `consulting`, `partnerships`.
+Service slugs: `accounting-back-office`, `travel-tourism`, `booking-systems-crm`, `accounting-finance-operations`, `staff-augmentation`. Old slugs (`data-entry`, `tourism-operations`, …) redirect to the service that now covers them (`LEGACY_SERVICES` in `src/data/services.js`).
 
 ---
 
@@ -140,12 +140,11 @@ Notes:
 
 Service pages are generated from data, so there is no new page file to write.
 
-1. `src/data/services.js` → add `{ slug: 'payroll', icon: 'ledger', related: ['accounting-records', 'back-office', 'reporting'] }`.
+1. `src/data/services.js` → add `{ slug: 'payroll', icon: 'ledger', related: ['accounting-back-office', 'travel-tourism'] }`, and a photo for it in `SERVICE_IMAGES`.
 2. In each language file, add `services.items.payroll` with `title`, `short`, `preview`, `intro`, `deliverables` (array) and `steps` (array of `{ title, text }`).
 3. Optional: add a new icon in `src/components/Icons.jsx`.
-4. `src/sections/services/BentoGrid.module.css` → add a `.b_payroll { grid-column: …; grid-row: …; }` placement for the desktop bento. Hyphens in slugs become underscores. Tablet and mobile layouts need no change.
 
-The page appears at `/:lang/services/payroll`, in the footer, in the contact form's service list and in the sitemap.
+The page appears at `/:lang/services/payroll`, on the services page, on the home page, in the footer, in the contact form's service list and in the sitemap.
 
 ---
 

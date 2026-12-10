@@ -31,14 +31,14 @@
     "pause": "Metti in pausa l'elenco in movimento",
     "play": "Riavvia l'elenco in movimento",
     "words": [
-      "Inserimento dati",
       "Contabilità",
-      "Fatturazione",
-      "Report",
+      "Registrazione fatture",
+      "Riconciliazioni",
       "Back office",
-      "ERP e CRM",
-      "Automazione",
-      "Prenotazioni"
+      "Prenotazioni hotel",
+      "Prenotazioni",
+      "CRM",
+      "Flussi XML"
     ]
   },
   "footer": {
@@ -64,9 +64,10 @@
       "note": "Poi aggiungete qualche dettaglio nella pagina contatti. Niente newsletter, niente spam.",
       "sub": "Indicate la vostra email e il servizio che vi serve. Rispondiamo con ambito, tempi e prezzo."
     },
-    "allServices": "Tutti i nove servizi",
+    "allServices": "Tutti i servizi",
     "backToTop": "Torna su",
-    "hours": "Lun–Ven, 08:30–17:30 CET"
+    "hours": "Lun–Ven, 08:30–17:30 CET",
+    "tagline": "SAGES – Il tuo partner di outsourcing di fiducia."
   },
   "cta": {
     "secondary": "Stima le tue ore",
@@ -78,7 +79,7 @@
     },
     "services": {
       "label": "Combina i servizi",
-      "title": "Ti serve più di uno? La maggior parte dei clienti ne combina tre o quattro.",
+      "title": "Ti serve più di un servizio? Molti clienti ne combinano diversi.",
       "body": "Raccontaci cosa hai sulla scrivania. Lo raccogliamo in un unico pacchetto con un solo team, un solo referente e un solo prezzo mensile, da adattare al cambio di stagione.",
       "primary": "Crea il mio pacchetto"
     },
@@ -115,21 +116,21 @@
   },
   "home": {
     "meta": {
-      "title": "Back office, gestito con saggezza",
-      "description": "SAGES si occupa di inserimento dati, registri contabili, operazioni turistiche e back office per aziende in Albania e all'estero, così tu puoi pensare al business."
+      "title": "Il tuo partner di outsourcing di fiducia",
+      "description": "SAGES offre outsourcing, back office e supporto operativo ad aziende internazionali, con un'esperienza specifica nei viaggi e nel turismo."
     },
     "hero": {
-      "label": "Outsourcing di back office e amministrazione da Tirana",
-      "headline": "Noi gestiamo il back office,\ntu fai business.",
-      "sub": "SAGES è un team di contabili, amministrativi e specialisti operativi in Albania. Ci occupiamo del lavoro che rallenta le aziende: registrare fatture, tenere in ordine i registri, confermare prenotazioni e preparare report. Hai un team dedicato, procedure scritte e un report settimanale, in italiano, inglese o albanese.",
+      "label": "Partner per outsourcing e back office",
+      "headline": "La tua azienda. La nostra esperienza.\nOperazioni senza intoppi.",
+      "sub": "SAGES offre servizi professionali di outsourcing, back office e supporto operativo ad aziende internazionali, con un'esperienza specifica nel settore dei viaggi e del turismo.",
       "primary": "Prenota una call gratuita",
       "secondary": "Scopri i servizi",
       "scroll": "Scorri",
       "caption": "Le tue carte, che si mettono in fila",
       "bullets": [
-        "Parti con un'attività, aggiungine altre quando vuoi",
-        "Ogni lotto controllato da una seconda persona",
-        "Gli stessi orari di lavoro dell'Italia"
+        "Si integra nei tuoi flussi di lavoro",
+        "Precisione, coerenza e attenzione ai dettagli",
+        "Servizi scalabili, adattati alle tue esigenze"
       ],
       "ledger": {
         "title": "Il registro di oggi",
@@ -190,73 +191,77 @@
       ]
     },
     "why": {
-      "label": "Perché l'Albania, perché SAGES",
-      "title": "Vicini all'Europa, nella tua lingua, attenti ai tuoi numeri.",
-      "body": "L'Albania è diventata una sede naturale per il back office di aziende italiane ed europee. Molte persone qui parlano italiano e inglese, e la giornata lavorativa coincide con la tua. SAGES parte da qui con un team piccolo ed esperto che tratta i tuoi registri con la cura di un contabile.",
+      "label": "Perché SAGES",
+      "title": "Perché scegliere SAGES?",
+      "body": "Sappiamo che ogni azienda ha esigenze operative diverse. Per questo offriamo soluzioni di outsourcing flessibili, pensate per integrarsi senza intoppi nei flussi di lavoro già esistenti dei nostri clienti.",
       "reasons": [
         {
-          "title": "La stessa giornata di lavoro",
-          "text": "Siamo online quando lo sei tu. Una domanda inviata al mattino riceve risposta prima di pranzo, non il giorno dopo."
+          "title": "Esperienza di settore",
+          "text": "Conoscenza specifica delle operazioni di viaggi e turismo."
         },
         {
-          "title": "La tua lingua, scritta e parlata",
-          "text": "Email, procedure e report in italiano, inglese o albanese, così non si perde nulla nella traduzione."
+          "title": "Efficienza operativa",
+          "text": "Aiutiamo le aziende a risparmiare tempo e a ottimizzare le risorse interne."
         },
         {
-          "title": "Costi che hanno senso",
-          "text": "Paghi le ore che usi, senza costi di selezione, uffici o formazione a tuo carico."
+          "title": "Flessibilità",
+          "text": "Servizi scalabili, adattati alle esigenze di ogni cliente."
         },
         {
-          "title": "I tuoi dati trattati con cura",
-          "text": "Accordi di riservatezza firmati, accesso solo a ciò che serve e lavoro svolto dentro i tuoi sistemi."
+          "title": "Affidabilità",
+          "text": "Precisione, coerenza e attenzione ai dettagli."
+        },
+        {
+          "title": "Approccio internazionale",
+          "text": "Supportiamo aziende sui mercati internazionali."
         }
       ]
     },
     "services": {
-      "label": "Cosa prendiamo in carico",
-      "title": "Il lavoro che manda avanti un'azienda.",
-      "body": "La maggior parte dei clienti parte da uno di questi servizi e ne aggiunge altri entro pochi mesi. Ognuno ha le sue procedure, i suoi controlli e il suo report settimanale.",
-      "all": "Vedi tutti i nove servizi"
+      "label": "I nostri servizi",
+      "title": "Cinque servizi, un partner affidabile.",
+      "body": "Aiutiamo le aziende a ottimizzare le operazioni quotidiane, ridurre il carico amministrativo e migliorare l'efficienza con soluzioni di outsourcing affidabili, flessibili e su misura.",
+      "all": "Vedi tutti i servizi",
+      "more": "+{{count}} altre attività"
     },
     "band": {
-      "label": "Per aziende in Albania e all'estero",
-      "title": "Il vostro back office, gestito.",
-      "body": "Fatture, registrazioni, report e i sistemi che li sostengono seguono un calendario concordato con voi. Un team dedicato a Tirana svolge il lavoro, una seconda persona lo controlla e ricevete un report settimanale nella vostra lingua.",
+      "label": "SAGES – Il tuo partner di outsourcing di fiducia",
+      "title": "Concentrati sulla tua attività. Alle operazioni pensiamo noi.",
+      "body": "In SAGES crediamo che operazioni efficienti siano la base della crescita di un'azienda. Ci occupiamo dei processi amministrativi e operativi essenziali, così i nostri clienti possono concentrarsi sul loro core business, sui clienti e sull'espansione.",
+      "cta": "Scopri i nostri servizi",
       "points": [
-        "Inserimento dati e fatturazione",
-        "Registri contabili",
-        "Report e dashboard",
-        "ERP, CRM e sistemi di prenotazione"
-      ],
-      "cta": "Vedi tutti i servizi"
+        "Back office contabile e amministrativo",
+        "Outsourcing per viaggi e turismo",
+        "Sistemi di prenotazione e gestione CRM"
+      ]
     },
     "industries": {
       "label": "Con chi lavoriamo",
-      "title": "Pensato per aziende con tante carte e team piccoli.",
+      "title": "Pensato per il turismo e per le aziende internazionali.",
       "items": [
         {
-          "name": "Aziende straniere in Albania",
-          "text": "Imprese italiane ed europee che cercano un back office locale nella loro lingua."
+          "name": "Tour operator",
+          "text": "Prenotazioni alberghiere, contratti con i fornitori e operatività quotidiana gestiti da un team che conosce il turismo."
         },
         {
-          "name": "Commercio e distribuzione",
-          "text": "Negozi e distributori con grandi volumi di fatture fornitori e documenti di magazzino."
+          "name": "Agenzie di viaggio",
+          "text": "Prenotazioni, modifiche, cancellazioni e follow-up gestiti con precisione e puntualità."
         },
         {
-          "name": "Servizi professionali",
-          "text": "Agenzie, studi e società di consulenza che preferiscono fatturare ore piuttosto che archiviare carte."
+          "name": "Aziende di travel tech",
+          "text": "Piattaforme di prenotazione, flussi XML e dati di prodotto monitorati e sempre aggiornati."
         },
         {
-          "name": "Startup in crescita",
-          "text": "Team piccoli che vogliono un'amministrazione fatta bene prima di assumere qualcuno."
+          "name": "Hotel e strutture turistiche",
+          "text": "Disponibilità, tariffe, contratti e dati dei fornitori gestiti insieme al tuo team."
         },
         {
-          "name": "Turismo e viaggi",
-          "text": "Tour operator e agenzie con picchi stagionali di prenotazioni e lavoro sui fornitori."
+          "name": "Aziende internazionali",
+          "text": "Back office contabile e amministrativo per aziende che operano su più mercati."
         },
         {
-          "name": "Ospitalità",
-          "text": "Hotel e strutture ricettive che hanno bisogno di anagrafiche pulite e fatture fornitori verificate."
+          "name": "Aziende in crescita",
+          "text": "Team che vogliono un'amministrazione fatta bene senza assumere per ogni attività."
         }
       ]
     },
@@ -269,248 +274,203 @@
   "services": {
     "meta": {
       "title": "Servizi",
-      "description": "Inserimento dati, registri contabili, operazioni turistiche, back office, report, sistemi digitali, integrazioni, consulenza e partnership."
+      "description": "Back office contabile e amministrativo, outsourcing per viaggi e turismo, sistemi di prenotazione e gestione CRM, contabilità, finanza e operations, e staff augmentation."
     },
     "hero": {
-      "title": "Nove modi per liberare la tua scrivania.",
-      "intro": "Affidaci un'attività o l'intero back office. Ogni servizio si basa su procedure scritte, un controllo di una seconda persona e un report regolare, così sai sempre cosa è stato fatto e cosa richiede una tua decisione.",
-      "more": "Di solito si parte dall'inserimento dati o dai registri contabili, per poi aggiungere report o supporto al turismo nei primi tre mesi."
+      "title": "Cinque servizi. Un unico partner di outsourcing.",
+      "intro": "Aiutiamo le aziende a ottimizzare le operazioni quotidiane, ridurre il carico amministrativo e migliorare l'efficienza con soluzioni di outsourcing affidabili, flessibili e su misura.",
+      "more": "I nostri servizi uniscono il supporto di back office amministrativo e contabile a un outsourcing operativo specializzato per tour operator, agenzie di viaggio e aziende del turismo."
     },
-    "featured": "Il più richiesto",
-    "openTourism": "Vai alla pagina turismo",
     "openDetail": "Dettagli del servizio",
     "items": {
-      "data-entry": {
-        "title": "Inserimento ed elaborazione dati",
-        "short": "Dati puliti e verificati nei tuoi sistemi contabili, finanziari e gestionali.",
-        "preview": "Consegna tipica: 24 ore",
-        "intro": "Inseriamo, importiamo e controlliamo i dati su cui si basano i tuoi sistemi: fatture, ricevute, fogli presenze, ordini e inventari. Ogni lotto viene verificato due volte prima di arrivare nei tuoi libri.",
+      "accounting-back-office": {
+        "title": "Back office contabile e amministrativo",
+        "short": "Un supporto di back office affidabile per i tuoi processi amministrativi e finanziari.",
+        "preview": "Amministrazione e finanza",
+        "intro": "Offriamo un supporto di back office affidabile per aiutare le aziende a gestire in modo efficiente i propri processi amministrativi e finanziari.",
         "deliverables": [
-          "Registrazione di fatture e ricevute",
-          "Importazioni massive da fogli di calcolo e scansioni",
-          "Lotti verificati due volte, con registro errori",
-          "I dati restano nel tuo sistema, non nel nostro"
+          "Inserimento dati contabili ed elaborazione documenti",
+          "Registrazione delle fatture di acquisto e di vendita",
+          "Riconciliazione dei conti clienti e fornitori",
+          "Gestione dei dati finanziari e reportistica",
+          "Supporto amministrativo e gestione documentale",
+          "Assistenza di back office operativo e contabile"
         ],
         "steps": [
           {
             "title": "Mappatura",
-            "text": "Concordiamo con te campi, formati e scadenze."
+            "text": "Concordiamo con te documenti, sistemi, formati e scadenze."
           },
           {
             "title": "Elaborazione",
-            "text": "I documenti arrivano via email, upload o cartella condivisa e vengono inseriti ogni giorno."
+            "text": "Fatture, documenti e riconciliazioni vengono gestiti secondo un calendario fisso."
           },
           {
-            "title": "Verifica",
-            "text": "Una seconda persona controlla ogni lotto e segnala ciò che non è chiaro."
+            "title": "Report",
+            "text": "Ricevi registrazioni ordinate e report finanziari regolari."
           }
         ]
       },
-      "accounting-records": {
-        "title": "Registri contabili e fatturazione",
-        "short": "Registri, fatture e documenti finanziari sempre aggiornati e facili da trovare.",
-        "preview": "Pronti per la chiusura del mese",
-        "intro": "Teniamo aggiornati e ordinati i tuoi registri contabili, emettiamo e monitoriamo le fatture e archiviamo i documenti di supporto, così il tuo commercialista ha tutto a fine mese.",
+      "travel-tourism": {
+        "title": "Outsourcing per viaggi e turismo",
+        "short": "Outsourcing operativo specializzato per tour operator, agenzie di viaggio e aziende di travel tech.",
+        "preview": "Specialisti del turismo",
+        "intro": "Offriamo servizi di outsourcing operativo specializzato per tour operator, agenzie di viaggio e aziende di tecnologia per il turismo.",
         "deliverables": [
-          "Emissione e monitoraggio delle fatture",
-          "Riconciliazione dei pagamenti con gli estratti conto",
-          "Archivio digitale ordinato dei documenti",
-          "Pacchetto di fine mese per il commercialista"
-        ],
-        "steps": [
-          {
-            "title": "Analisi",
-            "text": "Esaminiamo i registri attuali e colmiamo le lacune."
-          },
-          {
-            "title": "Gestione",
-            "text": "Registrazioni, fatture e archivio aggiornati ogni settimana."
-          },
-          {
-            "title": "Consegna",
-            "text": "A fine mese il commercialista riceve un pacchetto in ordine."
-          }
-        ]
-      },
-      "tourism-operations": {
-        "title": "Operazioni turistiche",
-        "short": "Prenotazioni, contratti, clienti e fornitori per chi lavora nel turismo e nell'ospitalità.",
-        "preview": "Pensato per l'alta stagione",
-        "intro": "Tour operator, agenzie e hotel ci affidano il carico operativo: conferma delle prenotazioni, preparazione dei contratti, gestione dell'anagrafica clienti e coordinamento dei fornitori.",
-        "deliverables": [
-          "Gestione e conferma delle prenotazioni",
-          "Contratti con clienti e fornitori",
-          "Database clienti e follow-up",
-          "Coordinamento fornitori e controllo dei pagamenti"
+          "Gestione ed elaborazione delle prenotazioni alberghiere",
+          "Inserimento dati delle prenotazioni e aggiornamento dei sistemi",
+          "Monitoraggio e verifica delle prenotazioni",
+          "Gestione dei dati dei contratti con fornitori e hotel",
+          "Supporto operativo a clienti e fornitori",
+          "Modifiche, cancellazioni e follow-up delle prenotazioni",
+          "Assistenza operativa quotidiana per le aziende del turismo"
         ],
         "steps": [
           {
             "title": "Collegamento",
-            "text": "Otteniamo l'accesso al tuo sistema di prenotazione e alle caselle email."
+            "text": "Otteniamo l'accesso ai tuoi sistemi di prenotazione, alle caselle email e ai contatti dei fornitori."
+          },
+          {
+            "title": "Operatività",
+            "text": "Prenotazioni, modifiche, cancellazioni e follow-up vengono gestiti ogni giorno."
+          },
+          {
+            "title": "Revisione",
+            "text": "Un riepilogo regolare di prenotazioni, problemi e attività aperte."
+          }
+        ]
+      },
+      "booking-systems-crm": {
+        "title": "Sistemi di prenotazione e gestione CRM",
+        "short": "Supporto operativo e gestione accurata dei dati su piattaforme turistiche e sistemi digitali.",
+        "preview": "Juniper, CRM e XML",
+        "intro": "Il nostro team lavora con piattaforme di gestione turistica e sistemi digitali, offrendo supporto operativo e una gestione accurata dei dati.",
+        "deliverables": [
+          "Gestione delle prenotazioni tramite Juniper e altre piattaforme di viaggio",
+          "Inserimento dati e manutenzione dei database",
+          "Gestione del CRM e aggiornamento dei dati dei clienti",
+          "Gestione di disponibilità, tariffe e informazioni di prodotto degli hotel",
+          "Monitoraggio dei flussi di prenotazione XML e supporto operativo",
+          "Verifica dei dati e assistenza nell'amministrazione dei sistemi"
+        ],
+        "steps": [
+          {
+            "title": "Accesso",
+            "text": "Lavoriamo direttamente nella tua piattaforma di prenotazione, nel CRM e nei database."
+          },
+          {
+            "title": "Manutenzione",
+            "text": "Tariffe, disponibilità, prodotti e dati dei clienti restano sempre aggiornati."
+          },
+          {
+            "title": "Monitoraggio",
+            "text": "Controlliamo i flussi XML e i dati, e segnaliamo subito eventuali problemi."
+          }
+        ]
+      },
+      "accounting-finance-operations": {
+        "title": "Contabilità, finanza e operations",
+        "short": "Contabilità, finanza e operations quotidiane gestite da un team dedicato, perché numeri e processi restino sempre in ordine.",
+        "preview": "Finanza e operations",
+        "intro": "Gestiamo le attività contabili, finanziarie e operative che fanno funzionare un'azienda: dalla tenuta dei conti e dei debiti verso fornitori alla chiusura mensile, al monitoraggio della liquidità e alla reportistica operativa.",
+        "deliverables": [
+          "Tenuta della contabilità e del libro mastro",
+          "Gestione di contabilità fornitori e clienti",
+          "Supporto alle chiusure mensili e di fine anno",
+          "Preparazione dei dati per le buste paga e gestione delle spese",
+          "Monitoraggio di liquidità, budget e costi",
+          "Reportistica finanziaria e operativa con KPI",
+          "Ordini di acquisto, anagrafiche fornitori e magazzino",
+          "Documentazione dei processi e supporto operativo"
+        ],
+        "steps": [
+          {
+            "title": "Analisi",
+            "text": "Esaminiamo processi, sistemi e scadenze attuali e concordiamo cosa prendiamo in carico."
           },
           {
             "title": "Gestione",
-            "text": "Conferme, modifiche e aggiornamenti ai fornitori, ogni giorno."
+            "text": "Le attività contabili, finanziarie e operative vengono svolte secondo un calendario mensile concordato."
           },
           {
             "title": "Report",
-            "text": "Un riepilogo settimanale di prenotazioni, problemi e incassi attesi."
+            "text": "Ricevi report finanziari e operativi chiari e una revisione periodica delle attività aperte."
           }
         ]
       },
-      "back-office": {
-        "title": "Back office e outsourcing",
-        "short": "Processi amministrativi, finanziari e operativi, gestiti per te.",
-        "preview": "Un team, tante attività",
-        "intro": "Un team dedicato che gestisce l'amministrazione ricorrente: documenti, comunicazioni con i fornitori, archiviazione, agende e tutte quelle piccole attività che si sommano.",
+      "staff-augmentation": {
+        "title": "Staff augmentation",
+        "short": "Amplia il tuo team con professionisti albanesi già selezionati che si integrano nei tuoi processi. Pieno controllo, nessun vincolo a lungo termine e un risparmio del 40–60% rispetto alle assunzioni locali in Europa occidentale.",
+        "preview": "Professionisti dedicati",
+        "intro": "Sviluppatori, designer, ingegneri, analisti e specialisti di supporto qualificati che lavorano come estensione dedicata del tuo team: usano i tuoi strumenti, seguono i tuoi processi e rispondono direttamente ai tuoi manager.",
         "deliverables": [
-          "Un team con nomi e volti che conosce la tua azienda",
-          "Procedure scritte per ogni attività",
-          "Bacheca condivisa delle attività",
-          "Revisione mensile del servizio"
+          "Professionisti già selezionati in IT, ingegneria, design, finanza e supporto",
+          "Integrazione con i tuoi strumenti, flussi di lavoro e canali di comunicazione",
+          "Collaborazione flessibile: settimanale, mensile o a progetto",
+          "Pieno controllo di gestione: il personale risponde direttamente a te",
+          "Avvio rapido: profili dei candidati entro 48 ore dalla richiesta",
+          "Prezzi trasparenti, senza costi di selezione né vincoli a lungo termine"
         ],
         "steps": [
           {
-            "title": "Elenco",
-            "text": "Insieme elenchiamo le attività che ti portano via tempo."
+            "title": "Requisiti",
+            "text": "Definisci ruoli, competenze, livello di esperienza e tempistiche. Li confrontiamo con il nostro bacino di talenti selezionati."
           },
           {
-            "title": "Procedure",
-            "text": "Mettiamo ognuna per iscritto come procedura chiara."
+            "title": "Colloqui",
+            "text": "Ricevi 2–3 profili in linea entro 48 ore. Fai i colloqui direttamente e scegli i membri del tuo team."
           },
           {
-            "title": "Presa in carico",
-            "text": "Le gestiamo noi e tu vedi l'avanzamento su una bacheca condivisa."
+            "title": "Inserimento",
+            "text": "I professionisti scelti vengono inseriti nei tuoi strumenti e processi e lavorano a tempo pieno sui tuoi progetti, con il supporto continuo di SAGES."
           }
-        ]
-      },
-      "reporting": {
-        "title": "Analisi dati e report",
-        "short": "Numeri trasformati in report su cui puoi agire.",
-        "preview": "Settimanali o mensili",
-        "intro": "Estraiamo i dati dai tuoi sistemi, li puliamo e li trasformiamo in report chiari: vendite, costi, prenotazioni, flussi di cassa, tutto ciò che serve per decidere con sicurezza.",
-        "deliverables": [
-          "Report periodici secondo il tuo calendario",
-          "Dashboard negli strumenti che usi già",
-          "Sintesi in linguaggio semplice",
-          "Analisi una tantum su richiesta"
         ],
-        "steps": [
+        "benefits": [
           {
-            "title": "Domande",
-            "text": "Partiamo dalle domande a cui ti serve rispondere."
+            "title": "Risparmio del 40–60%",
+            "text": "I professionisti albanesi costano una frazione rispetto all'Europa occidentale. Uno sviluppatore senior costa 15–20 mila € l'anno, contro 50–70 mila € in Germania o in Italia."
           },
           {
-            "title": "Costruzione",
-            "text": "Impostiamo le fonti dati e il report."
+            "title": "Nessun costo di selezione",
+            "text": "Niente annunci, screening o primi colloqui. Ti presentiamo candidati già selezionati e pronti al colloquio, in linea con i tuoi requisiti."
           },
           {
-            "title": "Consegna",
-            "text": "I report arrivano puntuali, con note su cosa è cambiato."
+            "title": "Più o meno persone, quando serve",
+            "text": "Ti servono cinque sviluppatori per sei mesi, poi due? Nessuna penale, nessuna buonuscita, nessuna complicazione."
+          },
+          {
+            "title": "Fuso orario europeo",
+            "text": "Il fuso GMT+1 dell'Albania offre un'intera giornata lavorativa in comune con i team europei: stand-up, sprint review e pair programming in tempo reale."
+          },
+          {
+            "title": "La tua cultura resta tua",
+            "text": "Il personale usa i tuoi strumenti (Slack, Jira, GitHub) e segue i tuoi processi. Sono membri del tuo team, non collaboratori esterni."
+          },
+          {
+            "title": "Prova prima di impegnarti",
+            "text": "Si parte con un periodo di prova. Se funziona, prosegui. Se no, sostituiamo il professionista senza costi aggiuntivi."
           }
-        ]
-      },
-      "digital-systems": {
-        "title": "Sistemi digitali e automazione",
-        "short": "Il software giusto, configurato bene, con i passaggi noiosi automatizzati.",
-        "preview": "Meno copia e incolla",
-        "intro": "Ti aiutiamo a scegliere, configurare e usare piattaforme software, e automatizziamo i passaggi ripetitivi perché i dati passino da uno strumento all'altro senza doverli riscrivere.",
-        "deliverables": [
-          "Scelta e configurazione degli strumenti",
-          "Flussi automatici tra applicazioni",
-          "Modelli e cartelle condivise",
-          "Formazione per il tuo team"
         ],
-        "steps": [
+        "faq": [
           {
-            "title": "Verifica",
-            "text": "Analizziamo gli strumenti e i passaggi che usi oggi."
+            "q": "Che cos'è la staff augmentation?",
+            "a": "Un modello di assunzione flessibile in cui aggiungi professionisti qualificati al tuo team, per un periodo limitato o a lungo termine. A differenza dell'outsourcing, mantieni il pieno controllo su gestione, attività e processi."
           },
           {
-            "title": "Configurazione",
-            "text": "Configuriamo e colleghiamo ciò che vale la pena tenere."
+            "q": "In quanto tempo può iniziare il personale?",
+            "a": "Di solito entro 1–2 settimane. Presentiamo candidati selezionati entro 48 ore dalla richiesta. Dopo colloqui e scelta, l'inserimento richiede 3–5 giorni lavorativi."
           },
           {
-            "title": "Formazione",
-            "text": "Il tuo team impara il nuovo modo di lavorare."
-          }
-        ]
-      },
-      "integrations": {
-        "title": "Integrazioni ERP, CRM e booking",
-        "short": "Sistemi gestionali che parlano tra loro.",
-        "preview": "ERP · CRM · booking",
-        "intro": "Ti affianchiamo nell'integrazione di sistemi gestionali come ERP, CRM e piattaforme di prenotazione, dalla migrazione dei dati all'uso quotidiano dopo l'avvio.",
-        "deliverables": [
-          "Migrazione e pulizia dei dati",
-          "Mappatura dei campi tra sistemi",
-          "Test prima dell'avvio",
-          "Supporto nei primi mesi"
-        ],
-        "steps": [
-          {
-            "title": "Piano",
-            "text": "Mappiamo dove si trovano i dati e dove devono andare."
+            "q": "Quali ruoli potete fornire?",
+            "a": "Sviluppatori software (React, Node, Python, Java, .NET), designer UI/UX, QA engineer, DevOps, data analyst, project manager, addetti al customer support, contabili, specialisti HR e altro."
           },
           {
-            "title": "Migrazione",
-            "text": "Spostiamo e verifichiamo i dati per fasi."
+            "q": "C'è una durata minima del contratto?",
+            "a": "Nessun minimo rigido, ma consigliamo almeno tre mesi per un'integrazione efficace. Dopo il periodo iniziale sono possibili accordi mese per mese."
           },
           {
-            "title": "Supporto",
-            "text": "Restiamo al tuo fianco mentre il team prende confidenza."
-          }
-        ]
-      },
-      "consulting": {
-        "title": "Consulenza su processi e digitale",
-        "short": "Consigli pratici per organizzare il lavoro e passare al digitale.",
-        "preview": "Piccoli cambiamenti, risultati reali",
-        "intro": "Consulenza di base su come sono organizzati i tuoi processi, dove si perde tempo e quali passi digitali fanno la differenza con il minimo sforzo.",
-        "deliverables": [
-          "Analisi dei processi attuali",
-          "Elenco di interventi rapidi",
-          "Semplice roadmap per la digitalizzazione",
-          "Incontro di verifica dopo tre mesi"
-        ],
-        "steps": [
-          {
-            "title": "Osservazione",
-            "text": "Guardiamo come il lavoro si muove davvero nel tuo team."
-          },
-          {
-            "title": "Proposte",
-            "text": "Ricevi un elenco breve di cambiamenti, in ordine di priorità."
-          },
-          {
-            "title": "Verifica",
-            "text": "Torniamo a controllare e correggiamo ciò che non funziona."
-          }
-        ]
-      },
-      "partnerships": {
-        "title": "Partnership e progetti",
-        "short": "Collaborazioni con partner locali e internazionali nel turismo e nella tecnologia.",
-        "preview": "Albania ed estero",
-        "intro": "Collaboriamo con partner locali e internazionali su progetti nel turismo, nella tecnologia e nei servizi collegati, portando un team operativo pronto a partire.",
-        "deliverables": [
-          "Supporto operativo per progetti comuni",
-          "Un team locale per partner stranieri",
-          "Coordinamento in più lingue",
-          "Report chiari per ogni partner"
-        ],
-        "steps": [
-          {
-            "title": "Incontro",
-            "text": "Parliamo del progetto e del ruolo di ogni partner."
-          },
-          {
-            "title": "Accordo",
-            "text": "Ambito, responsabilità e report vengono messi per iscritto."
-          },
-          {
-            "title": "Realizzazione",
-            "text": "Il nostro team gestisce la sua parte e tiene tutti informati."
+            "q": "Come funzionano i prezzi?",
+            "a": "Paghi una tariffa mensile fissa per professionista che copre stipendio, benefit, postazione se necessaria e il nostro compenso di gestione. Nessun costo di selezione, nessun costo nascosto."
           }
         ]
       }
@@ -533,7 +493,10 @@
       "request": "Richiedi una proposta per questo servizio",
       "requestNote": "Gratuita, con risposta entro un giorno lavorativo.",
       "included": "{{count}} attività incluse",
-      "why": "Perché i team scelgono SAGES"
+      "why": "Perché scegliere SAGES",
+      "benefits": "Vantaggi principali",
+      "faqLabel": "FAQ",
+      "faq": "Domande frequenti"
     },
     "models": {
       "label": "Come collaborare",
@@ -570,6 +533,10 @@
           "a": "Sì. Usiamo il tuo software contabile, il sistema di prenotazione o il CRM, con accessi limitati a ciò che serve per ogni attività. I tuoi dati restano dove sono."
         },
         {
+          "q": "Con quali piattaforme e sistemi lavorate?",
+          "a": "Lavoriamo con Juniper e altre piattaforme di viaggio, con CRM e software di contabilità. Ci adattiamo ai sistemi che usi già, con accessi limitati a ciò che serve per ogni attività."
+        },
+        {
           "q": "Come garantite la riservatezza dei dati?",
           "a": "Ogni persona del team firma un accordo di riservatezza, gli accessi sono personali e tracciati, e seguiamo regole scritte per documenti e dati personali."
         },
@@ -589,7 +556,9 @@
       "cardTitle": "Avete altre domande?",
       "cardText": "Scriveteci: una persona del team risponde entro un giorno lavorativo.",
       "cardCta": "Scriveteci"
-    }
+    },
+    "included": "Cosa include",
+    "request": "Richiedi una proposta"
   },
   "process": {
     "meta": {

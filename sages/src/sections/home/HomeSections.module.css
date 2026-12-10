@@ -207,6 +207,14 @@
   color: var(--accent);
 }
 
+.svcList .svcRest {
+  color: var(--text-muted);
+}
+
+.svcList .svcRest::before {
+  content: '';
+}
+
 .svcMore {
   margin-top: auto;
   padding-top: 0.4rem;

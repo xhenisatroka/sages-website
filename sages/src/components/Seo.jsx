@@ -13,7 +13,7 @@ const OG_LOCALE = { en: 'en_GB', it: 'it_IT', sq: 'sq_AL' };
 export default function Seo({ title, description, jsonLd, noindex = false }) {
   const { code } = useLang();
   const { pathname } = useLocation();
-  // Path without the language prefix, e.g. "/services/data-entry"
+  // Path without the language prefix, e.g. "/services/travel-tourism"
   const rest = pathname.replace(/^\/[a-z]{2}(?=\/|$)/, '');
   const url = (lang) => `${SITE_URL}/${lang}${rest}`;
   const fullTitle = title ? `${title} — SAGES` : 'SAGES';

@@ -9,7 +9,7 @@ import { SITE_URL, contact, socials } from '../data/site.js';
 
 // Below the fold: loaded only when the visitor scrolls near them
 const pick = (name) => lazy(() => import('../sections/home/HomeSections.jsx').then((m) => ({ default: m[name] })));
-const WhyAlbania = pick('WhyAlbania');
+const WhyChoose = pick('WhyChoose');
 const ServicesGrid = pick('ServicesGrid');
 const FeatureBand = pick('FeatureBand');
 const Industries = pick('Industries');
@@ -47,7 +47,7 @@ export default function Home() {
       <Hero />
       <KeyFigures />
       <LazySection minHeight={900}>
-        <WhyAlbania />
+        <WhyChoose />
       </LazySection>
       <Marquee />
       <LazySection minHeight={1000}>
@@ -55,9 +55,6 @@ export default function Home() {
       </LazySection>
       <LazySection minHeight={420}>
         <CtaInline variant="inline" image="meeting" />
-      </LazySection>
-      <LazySection minHeight={560}>
-        <FeatureBand />
       </LazySection>
       <LazySection minHeight={500}>
         <Industries />
@@ -67,6 +64,10 @@ export default function Home() {
       </LazySection>
       <LazySection minHeight={560}>
         <Testimonials />
+      </LazySection>
+      {/* Closing message: focus on your business, we take care of the operations */}
+      <LazySection minHeight={560}>
+        <FeatureBand />
       </LazySection>
     </>
   );

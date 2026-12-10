@@ -31,14 +31,14 @@
     "pause": "Ndalo listën lëvizëse",
     "play": "Rinis listën lëvizëse",
     "words": [
-      "Futja e të dhënave",
-      "Kontabiliteti",
-      "Faturimi",
-      "Raportimi",
+      "Kontabilitet",
+      "Regjistrim faturash",
+      "Rakordime",
       "Back office",
-      "ERP dhe CRM",
-      "Automatizimi",
-      "Rezervimet"
+      "Rezervime hoteliere",
+      "Rezervime",
+      "CRM",
+      "Flukse XML"
     ]
   },
   "footer": {
@@ -64,9 +64,10 @@
       "note": "Më pas shtoni disa detaje në faqen e kontaktit. Pa newsletter, pa spam.",
       "sub": "Na lini email-in dhe shërbimin që ju duhet. Ju përgjigjemi me objektin e punës, afatet dhe çmimin."
     },
-    "allServices": "Të nëntë shërbimet",
+    "allServices": "Të gjitha shërbimet",
     "backToTop": "Kthehu lart",
-    "hours": "Hën–Pre, 08:30–17:30 CET"
+    "hours": "Hën–Pre, 08:30–17:30 CET",
+    "tagline": "SAGES – Partneri yt i besuar për outsourcing."
   },
   "cta": {
     "secondary": "Llogarit orët e tua",
@@ -78,7 +79,7 @@
     },
     "services": {
       "label": "Kombino shërbimet",
-      "title": "Të duhet më shumë se një? Shumica e klientëve kombinojnë tre ose katër.",
+      "title": "Të duhet më shumë se një? Shumë klientë kombinojnë disa prej tyre.",
       "body": "Na trego çfarë ke në tavolinë. E bashkojmë në një paketë me një ekip, një person kontakti dhe një çmim mujor, dhe e përshtatim kur ndryshon sezoni.",
       "primary": "Ndërto paketën time"
     },
@@ -115,21 +116,21 @@
   },
   "home": {
     "meta": {
-      "title": "Back office, i bërë me mençuri",
-      "description": "SAGES kujdeset për futjen e të dhënave, regjistrat kontabël, operacionet turistike dhe punën e back office-it për biznese në Shqipëri dhe jashtë saj, që ti të drejtosh biznesin."
+      "title": "Partneri yt i besuar për outsourcing",
+      "description": "SAGES ofron outsourcing, back office dhe mbështetje operative për kompani ndërkombëtare, me ekspertizë të specializuar në udhëtime dhe turizëm."
     },
     "hero": {
-      "label": "Outsourcing i back office-it dhe administratës nga Tirana",
-      "headline": "Ne e bëjmë punën e prapaskenës,\nti e bën biznesin.",
-      "sub": "SAGES është një ekip kontabilistësh, administratorësh dhe specialistësh operativë në Shqipëri. Marrim përsipër punën që i ngadalëson kompanitë: hedhjen e faturave, rregullimin e regjistrave, konfirmimin e rezervimeve dhe përgatitjen e raporteve. Merr një ekip me emra, procedura të shkruara dhe një raport javor, në shqip, anglisht ose italisht.",
+      "label": "Partner për outsourcing dhe back office",
+      "headline": "Biznesi yt. Ekspertiza jonë.\nOperacione pa ndërprerje.",
+      "sub": "SAGES ofron shërbime profesionale outsourcing, back office dhe mbështetje operative për kompani ndërkombëtare, me ekspertizë të specializuar në industrinë e udhëtimit dhe turizmit.",
       "primary": "Rezervo një telefonatë falas",
       "secondary": "Shiko shërbimet",
       "scroll": "Lëviz poshtë",
       "caption": "Dokumentet e tua, duke zënë rreshtin",
       "bullets": [
-        "Nis me një detyrë, shto të tjera kur të jesh gati",
-        "Çdo grup kontrollohet nga një person i dytë",
-        "I njëjti orar pune si Italia dhe Evropa Qendrore"
+        "Përshtatet me mënyrën si punon tashmë",
+        "Saktësi, qëndrueshmëri dhe vëmendje ndaj detajeve",
+        "Shërbime të shkallëzueshme sipas nevojave të tua"
       ],
       "ledger": {
         "title": "Regjistri i sotëm",
@@ -190,73 +191,77 @@
       ]
     },
     "why": {
-      "label": "Pse Shqipëria, pse SAGES",
-      "title": "Pranë Evropës, në gjuhën tënde, të kujdesshëm me shifrat e tua.",
-      "body": "Shqipëria është bërë një vend i natyrshëm për punën e back office-it të kompanive italiane dhe evropiane. Shumë njerëz këtu flasin italisht dhe anglisht, dhe dita e punës përputhet me tënden. SAGES ndërton mbi këtë me një ekip të vogël dhe me përvojë që i trajton regjistrat e tu me kujdesin e një kontabilisti.",
+      "label": "Pse SAGES",
+      "title": "Pse të zgjedhësh SAGES?",
+      "body": "E dimë që çdo biznes ka nevoja të ndryshme operative. Prandaj ofrojmë zgjidhje fleksibël outsourcing, të ndërtuara për t'u integruar pa probleme në proceset ekzistuese të klientëve tanë.",
       "reasons": [
         {
-          "title": "E njëjta ditë pune",
-          "text": "Jemi online kur je edhe ti. Pyetjet e dërguara në mëngjes marrin përgjigje para drekës, jo të nesërmen."
+          "title": "Ekspertizë në industri",
+          "text": "Njohuri të specializuara për operacionet e udhëtimit dhe turizmit."
         },
         {
-          "title": "Gjuha jote, me shkrim dhe me gojë",
-          "text": "Email-e, procedura dhe raporte në shqip, anglisht ose italisht, që asgjë të mos humbasë në përkthim."
+          "title": "Efikasitet operativ",
+          "text": "I ndihmojmë bizneset të kursejnë kohë dhe të optimizojnë burimet e brendshme."
         },
         {
-          "title": "Kosto që kanë kuptim",
-          "text": "Paguan orët që përdor, pa kosto rekrutimi, zyre apo trajnimi nga ana jote."
+          "title": "Fleksibilitet",
+          "text": "Shërbime të shkallëzueshme, të përshtatura me nevojat e çdo klienti."
         },
         {
-          "title": "Të dhënat e tua trajtohen me kujdes",
-          "text": "Marrëveshje konfidencialiteti të nënshkruara, akses vetëm te ajo që na duhet dhe punë brenda sistemeve të tua."
+          "title": "Besueshmëri",
+          "text": "Saktësi, qëndrueshmëri dhe vëmendje ndaj detajeve."
+        },
+        {
+          "title": "Qasje ndërkombëtare",
+          "text": "Mbështesim kompani në tregje ndërkombëtare."
         }
       ]
     },
     "services": {
-      "label": "Çfarë marrim përsipër",
-      "title": "Puna që e mban një kompani në këmbë.",
-      "body": "Shumica e klientëve nisin me një nga këto dhe shtojnë të tjera brenda pak muajsh. Çdo shërbim ka procedurat, kontrollet dhe raportin e vet javor.",
-      "all": "Shiko të nëntë shërbimet"
+      "label": "Shërbimet tona",
+      "title": "Pesë shërbime, një partner i besuar.",
+      "body": "I ndihmojmë bizneset të optimizojnë operacionet e përditshme, të ulin ngarkesën administrative dhe të rrisin efikasitetin përmes zgjidhjeve outsourcing të besueshme, fleksibël dhe të përshtatura.",
+      "all": "Shiko të gjitha shërbimet",
+      "more": "+{{count}} të tjera"
     },
     "band": {
-      "label": "Për kompani në Shqipëri dhe jashtë saj",
-      "title": "Back office-i juaj, në rregull.",
-      "body": "Faturat, regjistrat, raportet dhe sistemet pas tyre ecin sipas një kalendari që e caktojmë bashkë. Një ekip i dedikuar në Tiranë e kryen punën, një person i dytë e kontrollon dhe ju merrni një raport javor në gjuhën tuaj.",
+      "label": "SAGES – Partneri yt i besuar për outsourcing",
+      "title": "Fokusohu te biznesi yt. Për operacionet kujdesemi ne.",
+      "body": "Në SAGES besojmë se operacionet efikase janë themeli i rritjes së një biznesi. Ne kujdesemi për proceset thelbësore administrative dhe operative, që klientët tanë të fokusohen te biznesi kryesor, te klientët dhe te zgjerimi.",
+      "cta": "Zbulo shërbimet tona",
       "points": [
-        "Futja e të dhënave dhe faturimi",
-        "Regjistrat kontabël",
-        "Raporte dhe panele",
-        "ERP, CRM dhe sisteme rezervimesh"
-      ],
-      "cta": "Shihni të gjitha shërbimet"
+        "Back office kontabël dhe administrativ",
+        "Outsourcing për udhëtime dhe turizëm",
+        "Sisteme rezervimi dhe operacione CRM"
+      ]
     },
     "industries": {
       "label": "Me kë punojmë",
-      "title": "Ndërtuar për kompani me shumë shkresa dhe ekipe të vogla.",
+      "title": "Ndërtuar për bizneset turistike dhe kompanitë ndërkombëtare.",
       "items": [
         {
-          "name": "Kompani të huaja në Shqipëri",
-          "text": "Firma italiane dhe evropiane që duan një back office vendas në gjuhën e tyre."
+          "name": "Tour operatorë",
+          "text": "Rezervime hoteliere, kontrata me furnitorët dhe operacione të përditshme, të trajtuara nga një ekip që e njeh turizmin."
         },
         {
-          "name": "Tregti dhe shpërndarje",
-          "text": "Dyqane dhe distributorë me shumë fatura furnitorësh dhe dokumente magazine."
+          "name": "Agjenci udhëtimi",
+          "text": "Rezervime, ndryshime, anulime dhe ndjekje të përpunuara me saktësi dhe në kohë."
         },
         {
-          "name": "Shërbime profesionale",
-          "text": "Agjenci, studio dhe konsulencë që preferojnë të faturojnë orë sesa të arkivojnë shkresa."
+          "name": "Kompani të teknologjisë së udhëtimit",
+          "text": "Platforma rezervimi, flukse XML dhe të dhëna produktesh të monitoruara dhe të përditësuara."
         },
         {
-          "name": "Startup-e në rritje",
-          "text": "Ekipe të vogla që duan administratë financiare të rregullt para se të punësojnë për të."
+          "name": "Hotele dhe biznese turistike",
+          "text": "Disponueshmëri, çmime, kontrata dhe të dhëna furnitorësh të menaxhuara krah ekipit tënd."
         },
         {
-          "name": "Turizëm dhe udhëtime",
-          "text": "Operatorë turistikë dhe agjenci me kulme sezonale rezervimesh dhe pune me furnitorët."
+          "name": "Kompani ndërkombëtare",
+          "text": "Back office kontabël dhe administrativ për kompani që punojnë në disa tregje."
         },
         {
-          "name": "Mikpritje",
-          "text": "Hotele dhe bujtina që kanë nevojë për të dhëna të pastra mysafirësh dhe fatura të kontrolluara."
+          "name": "Biznese në rritje",
+          "text": "Ekipe që duan administratë të bërë si duhet pa punësuar për çdo detyrë."
         }
       ]
     },
@@ -269,248 +274,203 @@
   "services": {
     "meta": {
       "title": "Shërbimet",
-      "description": "Futja e të dhënave, regjistrat kontabël, operacionet turistike, back office, raportimi, sistemet digjitale, integrimet, konsulenca dhe partneritetet."
+      "description": "Back office kontabël dhe administrativ, outsourcing për udhëtime dhe turizëm, sisteme rezervimi dhe operacione CRM, kontabilitet, financë dhe operacione, dhe staff augmentation."
     },
     "hero": {
-      "title": "Nëntë mënyra për të hequr administratën nga tavolina jote.",
-      "intro": "Na beso një detyrë ose gjithë back office-in. Çdo shërbim funksionon me procedura të shkruara, kontroll nga një person i dytë dhe raport të rregullt, që të dish gjithmonë çfarë u bë dhe çfarë kërkon vendimin tënd.",
-      "more": "Shumica e klientëve nisin me futjen e të dhënave ose regjistrat kontabël, pastaj shtojnë raportimin ose mbështetjen për turizmin brenda tre muajve të parë."
+      "title": "Pesë shërbime. Një partner outsourcing.",
+      "intro": "I ndihmojmë bizneset të optimizojnë operacionet e përditshme, të ulin ngarkesën administrative dhe të rrisin efikasitetin përmes zgjidhjeve outsourcing të besueshme, fleksibël dhe të përshtatura.",
+      "more": "Shërbimet tona bashkojnë mbështetjen administrative dhe kontabël në back office me outsourcing operativ të specializuar për tour operatorë, agjenci udhëtimi dhe biznese turistike."
     },
-    "featured": "Më i kërkuari",
-    "openTourism": "Shko te faqja e turizmit",
     "openDetail": "Detajet e shërbimit",
     "items": {
-      "data-entry": {
-        "title": "Futja dhe përpunimi i të dhënave",
-        "short": "Të dhëna të pastra dhe të kontrolluara në sistemet tuaja kontabël, financiare dhe të menaxhimit.",
-        "preview": "Afati i zakonshëm: 24 orë",
-        "intro": "Hedhim, importojmë dhe kontrollojmë të dhënat nga të cilat varen sistemet e tua: fatura, kupona, fletë prezence, porosi dhe inventarë. Çdo grup kontrollohet dy herë para se të hyjë në librat e tu.",
+      "accounting-back-office": {
+        "title": "Back office kontabël dhe administrativ",
+        "short": "Mbështetje e besueshme back office për proceset e tua administrative dhe financiare.",
+        "preview": "Administratë dhe financë",
+        "intro": "Ofrojmë mbështetje të besueshme back office për t'i ndihmuar bizneset të menaxhojnë me efikasitet proceset e tyre administrative dhe financiare.",
         "deliverables": [
-          "Regjistrimi i faturave dhe kuponave",
-          "Importime masive nga tabela dhe skanime",
-          "Grupe të kontrolluara dy herë, me regjistër gabimesh",
-          "Të dhënat në sistemin tënd, jo në tonin"
+          "Hedhja e të dhënave kontabël dhe përpunimi i dokumenteve",
+          "Regjistrimi i faturave të blerjeve dhe të shitjeve",
+          "Rakordimi i llogarive të klientëve dhe furnitorëve",
+          "Menaxhimi i të dhënave financiare dhe raportimi",
+          "Mbështetje administrative dhe menaxhim dokumentesh",
+          "Asistencë operative dhe kontabël në back office"
         ],
         "steps": [
           {
-            "title": "Përcaktimi",
-            "text": "Bien dakord me ty për fushat, formatet dhe afatet."
+            "title": "Planifikimi",
+            "text": "Përcaktojmë bashkë me ty dokumentet, sistemet, formatet dhe afatet."
           },
           {
             "title": "Përpunimi",
-            "text": "Dokumentet vijnë me email, ngarkim ose dosje të përbashkët dhe hidhen çdo ditë."
+            "text": "Faturat, dokumentet dhe rakordimet trajtohen sipas një kalendari të caktuar."
           },
           {
-            "title": "Kontrolli",
-            "text": "Një person i dytë rishikon çdo grup dhe sinjalizon çdo paqartësi."
+            "title": "Raportimi",
+            "text": "Merr regjistrime të rregullta dhe raporte financiare të vazhdueshme."
           }
         ]
       },
-      "accounting-records": {
-        "title": "Regjistrat kontabël dhe faturimi",
-        "short": "Regjistra, fatura dhe dokumente financiare gjithmonë të përditësuara dhe të lehta për t'u gjetur.",
-        "preview": "Gati për mbylljen e muajit",
-        "intro": "Mbajmë regjistrat e tu kontabël të përditësuar dhe të rregullt, lëshojmë dhe ndjekim faturat dhe arkivojmë dokumentet mbështetëse, që kontabilisti yt të ketë gjithçka në fund të muajit.",
+      "travel-tourism": {
+        "title": "Outsourcing për udhëtime dhe turizëm",
+        "short": "Outsourcing operativ i specializuar për tour operatorë, agjenci udhëtimi dhe kompani të teknologjisë së udhëtimit.",
+        "preview": "Specialistë të turizmit",
+        "intro": "Ofrojmë shërbime të specializuara outsourcing operativ për tour operatorë, agjenci udhëtimi dhe kompani të teknologjisë së udhëtimit.",
         "deliverables": [
-          "Lëshimi dhe ndjekja e faturave",
-          "Rakordimi i pagesave me pasqyrat bankare",
-          "Arkiv digjital i rregullt i dokumenteve",
-          "Paketë fundmuaji për kontabilistin"
-        ],
-        "steps": [
-          {
-            "title": "Rishikimi",
-            "text": "Shohim regjistrat aktualë dhe plotësojmë boshllëqet."
-          },
-          {
-            "title": "Mirëmbajtja",
-            "text": "Regjistrimet, faturat dhe arkivi përditësohen çdo javë."
-          },
-          {
-            "title": "Dorëzimi",
-            "text": "Në fund të muajit kontabilisti merr një paketë të rregullt."
-          }
-        ]
-      },
-      "tourism-operations": {
-        "title": "Operacionet turistike",
-        "short": "Rezervime, kontrata, klientë dhe furnitorë për bizneset e udhëtimit dhe mikpritjes.",
-        "preview": "Ndërtuar për sezonin e lartë",
-        "intro": "Operatorët turistikë, agjencitë dhe hotelet na besojnë ngarkesën operative: konfirmimin e rezervimeve, përgatitjen e kontratave, mbajtjen e të dhënave të klientëve dhe koordinimin e furnitorëve.",
-        "deliverables": [
-          "Menaxhimi dhe konfirmimi i rezervimeve",
-          "Kontrata me klientë dhe furnitorë",
-          "Databazë klientësh dhe ndjekje",
-          "Koordinimi i furnitorëve dhe ndjekja e pagesave"
+          "Menaxhimi i rezervimeve hoteliere dhe përpunimi i rezervimeve",
+          "Hedhja e të dhënave të rezervimeve dhe përditësimi i sistemeve",
+          "Monitorimi dhe verifikimi i rezervimeve",
+          "Menaxhimi i të dhënave të kontratave me furnitorët dhe hotelet",
+          "Mbështetje operative për klientët dhe furnitorët",
+          "Ndryshime, anulime dhe ndjekje të rezervimeve",
+          "Asistencë operative e përditshme për bizneset e udhëtimit"
         ],
         "steps": [
           {
             "title": "Lidhja",
-            "text": "Marrim akses në sistemin tënd të rezervimeve dhe në emailet."
+            "text": "Marrim akses në sistemet e rezervimeve, email-et dhe kontaktet e furnitorëve."
           },
           {
-            "title": "Puna",
-            "text": "Konfirmime, ndryshime dhe përditësime me furnitorët çdo ditë."
+            "title": "Operimi",
+            "text": "Rezervimet, ndryshimet, anulimet dhe ndjekjet trajtohen çdo ditë."
           },
           {
-            "title": "Raporti",
-            "text": "Një përmbledhje javore e rezervimeve, problemeve dhe arkëtimeve."
+            "title": "Rishikimi",
+            "text": "Një përmbledhje e rregullt e rezervimeve, problemeve dhe çështjeve të hapura."
           }
         ]
       },
-      "back-office": {
-        "title": "Back office dhe outsourcing",
-        "short": "Procese administrative, financiare dhe operative, të drejtuara për ty.",
-        "preview": "Një ekip, shumë detyra",
-        "intro": "Një ekip i dedikuar që kryen administratën tënde të përsëritur: dokumentet, komunikimin me furnitorët, arkivimin, oraret dhe gjithë ato punë të vogla që mblidhen.",
+      "booking-systems-crm": {
+        "title": "Sisteme rezervimi dhe operacione CRM",
+        "short": "Mbështetje operative dhe menaxhim i saktë i të dhënave në platformat turistike dhe sistemet dixhitale.",
+        "preview": "Juniper, CRM dhe XML",
+        "intro": "Ekipi ynë punon me platforma të menaxhimit turistik dhe sisteme dixhitale, duke ofruar mbështetje operative dhe menaxhim të saktë të të dhënave.",
         "deliverables": [
-          "Një ekip me emra që e njeh biznesin tënd",
-          "Procedura të shkruara për çdo detyrë",
-          "Tabelë e përbashkët detyrash",
-          "Rishikim mujor i shërbimit"
+          "Menaxhimi i rezervimeve përmes Juniper dhe platformave të tjera të udhëtimit",
+          "Hedhja e të dhënave dhe mirëmbajtja e bazave të të dhënave",
+          "Menaxhimi i CRM dhe përditësimi i të dhënave të klientëve",
+          "Menaxhimi i disponueshmërisë, çmimeve dhe informacionit të produkteve hoteliere",
+          "Monitorimi i flukseve XML të rezervimeve dhe mbështetje operative",
+          "Verifikimi i të dhënave dhe asistencë në administrimin e sistemeve"
         ],
         "steps": [
           {
-            "title": "Lista",
-            "text": "Bashkë listojmë detyrat që të marrin kohë."
+            "title": "Aksesi",
+            "text": "Punojmë direkt në platformën tënde të rezervimeve, në CRM dhe në bazat e të dhënave."
           },
           {
-            "title": "Dokumentimi",
-            "text": "Secilën e shkruajmë si procedurë të qartë."
+            "title": "Mirëmbajtja",
+            "text": "Çmimet, disponueshmëria, produktet dhe të dhënat e klientëve mbahen të përditësuara."
           },
           {
-            "title": "Marrja përsipër",
-            "text": "Ne i kryejmë, dhe ti e sheh ecurinë në një tabelë të përbashkët."
+            "title": "Monitorimi",
+            "text": "Kontrollojmë flukset XML dhe të dhënat, dhe sinjalizojmë problemet herët."
           }
         ]
       },
-      "reporting": {
-        "title": "Analiza e të dhënave dhe raportimi",
-        "short": "Numra të kthyer në raporte mbi të cilat mund të veprosh.",
-        "preview": "Javore ose mujore",
-        "intro": "Nxjerrim të dhënat nga sistemet e tua, i pastrojmë dhe i kthejmë në raporte të qarta: shitje, kosto, rezervime, fluks parash, çdo gjë që të duhet për të vendosur me siguri.",
+      "accounting-finance-operations": {
+        "title": "Kontabilitet, financë dhe operacione",
+        "short": "Kontabiliteti, financa dhe operacionet e përditshme të menaxhuara nga një ekip i dedikuar, që shifrat dhe proceset e tua të jenë gjithmonë në rregull.",
+        "preview": "Financë dhe operacione",
+        "intro": "Kujdesemi për detyrat kontabël, financiare dhe operative që e mbajnë një biznes në lëvizje: nga mbajtja e llogarive dhe detyrimet ndaj furnitorëve te mbyllja mujore, ndjekja e likuiditetit dhe raportimi operativ.",
         "deliverables": [
-          "Raporte të rregullta sipas kalendarit tënd",
-          "Panele në mjetet që përdor tashmë",
-          "Përmbledhje në gjuhë të thjeshtë",
-          "Analiza të veçanta sipas kërkesës"
+          "Mbajtja e kontabilitetit dhe e librit kryesor",
+          "Menaxhimi i llogarive të pagueshme dhe të arkëtueshme",
+          "Mbështetje për mbylljet mujore dhe vjetore",
+          "Përgatitja e të dhënave për pagat dhe menaxhimi i shpenzimeve",
+          "Ndjekja e likuiditetit, buxhetit dhe kostove",
+          "Raportim financiar dhe operativ me KPI",
+          "Porositë e blerjeve, regjistrat e furnitorëve dhe të inventarit",
+          "Dokumentimi i proceseve dhe mbështetje operative"
         ],
         "steps": [
           {
-            "title": "Pyetjet",
-            "text": "Nisemi nga pyetjet për të cilat të duhen përgjigje."
+            "title": "Analiza",
+            "text": "Shqyrtojmë proceset, sistemet dhe afatet aktuale dhe bien dakord se çfarë marrim përsipër."
           },
           {
-            "title": "Ndërtimi",
-            "text": "Ngremë burimet e të dhënave dhe raportin."
+            "title": "Ekzekutimi",
+            "text": "Detyrat kontabël, financiare dhe operative kryhen sipas një kalendari mujor të rënë dakord."
           },
           {
-            "title": "Dorëzimi",
-            "text": "Raportet vijnë në kohë, me shënime për çfarë ka ndryshuar."
+            "title": "Raportimi",
+            "text": "Merr raporte të qarta financiare dhe operative dhe një rishikim të rregullt të çështjeve të hapura."
           }
         ]
       },
-      "digital-systems": {
-        "title": "Sisteme digjitale dhe automatizim",
-        "short": "Programi i duhur, i konfiguruar mirë, me hapat e mërzitshëm të automatizuar.",
-        "preview": "Më pak kopjo-ngjit",
-        "intro": "Të ndihmojmë të zgjedhësh, të konfigurosh dhe të përdorësh platforma softuerike, dhe automatizojmë hapat e përsëritur që të dhënat të kalojnë nga një mjet te tjetri pa i rishkruar dikush.",
+      "staff-augmentation": {
+        "title": "Staff augmentation",
+        "short": "Zgjero ekipin tënd me profesionistë shqiptarë të përzgjedhur paraprakisht, që integrohen në proceset e tua. Kontroll i plotë, pa angazhime afatgjata dhe 40–60% kursim krahasuar me punësimet lokale në Europën Perëndimore.",
+        "preview": "Profesionistë të dedikuar",
+        "intro": "Zhvillues, dizajnerë, inxhinierë, analistë dhe specialistë mbështetjeje të kualifikuar që punojnë si zgjatim i dedikuar i ekipit tënd: përdorin mjetet e tua, ndjekin proceset e tua dhe raportojnë drejtpërdrejt te menaxherët e tu.",
         "deliverables": [
-          "Zgjedhja dhe konfigurimi i mjeteve",
-          "Rrjedha të automatizuara mes aplikacioneve",
-          "Shabllone dhe dosje të përbashkëta",
-          "Trajnim për ekipin tënd"
+          "Profesionistë të përzgjedhur në IT, inxhinieri, dizajn, financë dhe mbështetje",
+          "Integrim me mjetet, proceset dhe kanalet e tua të komunikimit",
+          "Bashkëpunim fleksibël: javor, mujor ose me projekt",
+          "Kontroll i plotë menaxherial: stafi raporton drejtpërdrejt te ty",
+          "Nisje e shpejtë: profilet e kandidatëve brenda 48 orëve nga kërkesa",
+          "Çmime transparente, pa tarifa rekrutimi dhe pa angazhime afatgjata"
         ],
         "steps": [
           {
-            "title": "Auditimi",
-            "text": "Shohim mjetet dhe hapat që përdor sot."
+            "title": "Kërkesat",
+            "text": "Përcakto rolet, aftësitë, nivelin e përvojës dhe afatet. I krahasojmë me grupin tonë të talenteve të përzgjedhura."
           },
           {
-            "title": "Konfigurimi",
-            "text": "Konfigurojmë dhe lidhim atë që ia vlen të mbahet."
+            "title": "Intervistat",
+            "text": "Merr 2–3 profile të përshtatshme brenda 48 orëve. Interviston kandidatët drejtpërdrejt dhe zgjedh anëtarët e ekipit."
           },
           {
-            "title": "Trajnimi",
-            "text": "Ekipi yt mëson mënyrën e re të punës."
+            "title": "Integrimi",
+            "text": "Profesionistët e zgjedhur futen në mjetet dhe proceset e tua dhe punojnë me kohë të plotë në projektet e tua, me mbështetje të vazhdueshme nga SAGES."
           }
-        ]
-      },
-      "integrations": {
-        "title": "Integrime ERP, CRM dhe rezervimesh",
-        "short": "Sisteme menaxhimi që flasin me njëri-tjetrin.",
-        "preview": "ERP · CRM · rezervime",
-        "intro": "Të mbështesim në integrimin e sistemeve të menaxhimit si ERP, CRM dhe platformat e rezervimeve, nga migrimi i të dhënave deri te përdorimi i përditshëm pas nisjes.",
-        "deliverables": [
-          "Migrimi dhe pastrimi i të dhënave",
-          "Përputhja e fushave mes sistemeve",
-          "Testime para nisjes",
-          "Mbështetje në muajt e parë"
         ],
-        "steps": [
+        "benefits": [
           {
-            "title": "Plani",
-            "text": "Hartëzojmë ku ndodhen të dhënat dhe ku duhet të shkojnë."
+            "title": "40–60% kursim",
+            "text": "Profesionistët shqiptarë kushtojnë sa një pjesë e kolegëve në Europën Perëndimore. Një zhvillues senior kushton 15–20 mijë € në vit, kundrejt 50–70 mijë € në Gjermani ose Itali."
           },
           {
-            "title": "Migrimi",
-            "text": "I zhvendosim dhe i kontrollojmë të dhënat me faza."
+            "title": "Pa kosto rekrutimi",
+            "text": "Pa njoftime pune, përzgjedhje apo intervista të para. Të prezantojmë kandidatë të përzgjedhur, gati për intervistë, sipas kërkesave të tua."
           },
           {
-            "title": "Mbështetja",
-            "text": "Qëndrojmë pranë ndërsa ekipi yt mësohet."
+            "title": "Rrit ose ul ekipin kur të duhet",
+            "text": "Të duhen pesë zhvillues për gjashtë muaj, pastaj dy? Pa penalitete, pa kompensime largimi, pa komplikime."
+          },
+          {
+            "title": "Zonë kohore europiane",
+            "text": "Zona GMT+1 e Shqipërisë jep një ditë të plotë pune të përbashkët me ekipet europiane: stand-up, sprint review dhe pair programming në kohë reale."
+          },
+          {
+            "title": "Ruaj kulturën tënde",
+            "text": "Stafi përdor mjetet e tua (Slack, Jira, GitHub) dhe ndjek proceset e tua. Janë anëtarë të ekipit tënd, jo kontraktorë të jashtëm."
+          },
+          {
+            "title": "Provo para se të angazhohesh",
+            "text": "Fillon me një periudhë prove. Nëse përputhet, vazhdon. Nëse jo, e zëvendësojmë profesionistin pa kosto shtesë."
           }
-        ]
-      },
-      "consulting": {
-        "title": "Konsulencë për proceset dhe digjitalizimin",
-        "short": "Këshilla praktike për organizimin e punës dhe kalimin në digjital.",
-        "preview": "Ndryshime të vogla, përfitime reale",
-        "intro": "Konsulencë bazë për mënyrën si janë organizuar proceset e tua, ku humbet koha dhe cilët hapa digjitalë sjellin ndryshimin më të madh me sa më pak mund.",
-        "deliverables": [
-          "Rishikim i proceseve aktuale",
-          "Listë përmirësimesh të shpejta",
-          "Plan i thjeshtë digjitalizimi",
-          "Takim ndjekës pas tre muajsh"
         ],
-        "steps": [
+        "faq": [
           {
-            "title": "Vëzhgimi",
-            "text": "Shohim si lëviz realisht puna në ekipin tënd."
+            "q": "Çfarë është staff augmentation?",
+            "a": "Një model fleksibël punësimi ku shton profesionistë të kualifikuar në ekipin ekzistues, për një periudhë të caktuar ose afatgjatë. Ndryshe nga outsourcing-u, ruan kontrollin e plotë mbi menaxhimin, detyrat dhe proceset."
           },
           {
-            "title": "Rekomandimi",
-            "text": "Merr një listë të shkurtër ndryshimesh sipas prioritetit."
+            "q": "Sa shpejt mund të fillojë stafi?",
+            "a": "Zakonisht brenda 1–2 javëve. Prezantojmë kandidatë të përzgjedhur brenda 48 orëve nga kërkesa. Pas intervistave dhe përzgjedhjes, integrimi zgjat 3–5 ditë pune."
           },
           {
-            "title": "Ndjekja",
-            "text": "Kthehemi të kontrollojmë dhe rregullojmë atë që nuk funksionon."
-          }
-        ]
-      },
-      "partnerships": {
-        "title": "Partneritete dhe projekte",
-        "short": "Bashkëpunim me partnerë vendas dhe ndërkombëtarë në turizëm dhe teknologji.",
-        "preview": "Shqipëri dhe jashtë",
-        "intro": "Bashkëpunojmë me partnerë vendas dhe ndërkombëtarë në projekte turizmi, teknologjie dhe shërbimesh të lidhura, duke sjellë një ekip operativ gati për të nisur.",
-        "deliverables": [
-          "Mbështetje operative për projekte të përbashkëta",
-          "Një ekip vendas për partnerët e huaj",
-          "Koordinim në disa gjuhë",
-          "Raportim i qartë për çdo partner"
-        ],
-        "steps": [
-          {
-            "title": "Takimi",
-            "text": "Diskutojmë projektin dhe rolin e secilit partner."
+            "q": "Cilat role mund të ofroni?",
+            "a": "Zhvillues softuerësh (React, Node, Python, Java, .NET), dizajnerë UI/UX, inxhinierë QA, DevOps, analistë të dhënash, menaxherë projektesh, agjentë të mbështetjes së klientit, kontabilistë, specialistë HR dhe të tjerë."
           },
           {
-            "title": "Marrëveshja",
-            "text": "Qëllimi, përgjegjësitë dhe raportimi hidhen në letër."
+            "q": "A ka kohëzgjatje minimale kontrate?",
+            "a": "Nuk ka minimum të detyrueshëm, por rekomandojmë të paktën tre muaj për një integrim të suksesshëm. Pas periudhës fillestare ofrohen marrëveshje muaj pas muaji."
           },
           {
-            "title": "Realizimi",
-            "text": "Ekipi ynë kryen pjesën e vet dhe i mban të gjithë të informuar."
+            "q": "Si funksionojnë çmimet?",
+            "a": "Paguan një tarifë fikse mujore për çdo profesionist që mbulon pagën, përfitimet, vendin e punës nëse nevojitet dhe tarifën tonë të menaxhimit. Pa tarifa rekrutimi, pa kosto të fshehura."
           }
         ]
       }
@@ -533,7 +493,10 @@
       "request": "Kërkoni ofertë për këtë shërbim",
       "requestNote": "Falas, me përgjigje brenda një dite pune.",
       "included": "{{count}} gjëra të përfshira",
-      "why": "Pse ekipet zgjedhin SAGES"
+      "why": "Pse të zgjedhësh SAGES",
+      "benefits": "Përfitimet kryesore",
+      "faqLabel": "Pyetje",
+      "faq": "Pyetje të shpeshta"
     },
     "models": {
       "label": "Mënyrat e bashkëpunimit",
@@ -570,6 +533,10 @@
           "a": "Po. Përdorim programin tënd të kontabilitetit, sistemin e rezervimeve ose CRM-në, me akses të kufizuar te ajo që duhet për çdo detyrë. Të dhënat e tua mbeten ku janë."
         },
         {
+          "q": "Me cilat platforma dhe sisteme punoni?",
+          "a": "Punojmë me Juniper dhe platforma të tjera udhëtimi, me CRM dhe programe kontabiliteti. Përshtatemi me sistemet që përdor tashmë, me akses të kufizuar vetëm në atë që i duhet çdo detyre."
+        },
+        {
           "q": "Si i mbani konfidenciale të dhënat tona?",
           "a": "Çdo anëtar i ekipit nënshkruan marrëveshje konfidencialiteti, aksesi është personal dhe regjistrohet, dhe ndjekim rregulla të shkruara për dokumentet dhe të dhënat personale."
         },
@@ -589,7 +556,9 @@
       "cardTitle": "Keni ende pyetje?",
       "cardText": "Na shkruani dhe një anëtar i ekipit ju përgjigjet brenda një dite pune.",
       "cardCta": "Na shkruani"
-    }
+    },
+    "included": "Çfarë përfshin",
+    "request": "Kërko një ofertë"
   },
   "process": {
     "meta": {

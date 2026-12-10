@@ -32,13 +32,14 @@ export function Models() {
 
 /** Frequently asked questions, as native disclosure widgets. */
 /** FAQ: questions as numbered cards (one open at a time) beside a help card with a photo. */
-export function Faq() {
+/** FAQ with a help card. Defaults to the general services FAQ; a service page passes its own items and heading. */
+export function Faq({ items: own, label, title }) {
   const { t } = useTranslation();
-  const items = t('services.faq.items', { returnObjects: true });
+  const items = own || t('services.faq.items', { returnObjects: true });
   return (
     <section className={`container ${styles.faq}`} aria-labelledby="faq-title">
       <div className={styles.faqIntro}>
-        <SectionHead id="faq-title" label={t('services.faq.label')} title={t('services.faq.title')} />
+        <SectionHead id="faq-title" label={label || t('services.faq.label')} title={title || t('services.faq.title')} />
         <div className={styles.help}>
           <div className={styles.helpMedia}>
             <Photo name="meeting" fill round="none" sizes="(max-width: 960px) 100vw, 30vw" />

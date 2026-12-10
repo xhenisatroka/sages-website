@@ -5,7 +5,7 @@ import { prefetchRoute } from '../routes/pageLoaders.js';
 
 /**
  * A router link that adds the current language prefix and warms the target page's chunk
- * on hover or focus. `to` is the app path without the language, e.g. "services/data-entry".
+ * on hover or focus. `to` is the app path without the language, e.g. "services/travel-tourism".
  */
 const LocalLink = forwardRef(function LocalLink({ to = '', onMouseEnter, onFocus, ...rest }, ref) {
   const lp = useLocalizedPath();

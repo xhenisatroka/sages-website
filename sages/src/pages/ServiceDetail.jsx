@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { useParams } from 'react-router-dom';
+import { Navigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import Seo from '../components/Seo.jsx';
@@ -10,27 +10,20 @@ import Photo from '../components/Photo.jsx';
 import Icon from '../components/Icons.jsx';
 import SectionHead from '../sections/SectionHead.jsx';
 import CtaInline from '../sections/CtaInline.jsx';
+import { Faq } from '../sections/services/Engagement.jsx';
 import NotFound from './NotFound.jsx';
-import { getService, serviceIndex, services } from '../data/services.js';
+import { getService, serviceIndex, services, SERVICE_IMAGES, LEGACY_SERVICES } from '../data/services.js';
+import { useLocalizedPath } from '../hooks/useLang.js';
 import styles from './ServiceDetail.module.css';
 
 /**
  * /services/:slug: one data-driven template for every service.
  * Header with photo and a proposal button; what you get as cards beside a sticky "at a glance" panel;
- * three steps on a line that draws itself; the four promises; related services with photos.
+ * three steps on a line that draws itself; why choose SAGES; related services with photos.
+ * Old service slugs redirect to the service that now covers them.
  */
-// Which photo heads each service page (also used on its related-service card)
-const DETAIL_IMAGES = {
-  'data-entry': 'documents',
-  'accounting-records': 'accounting',
-  'tourism-operations': 'coast',
-  'back-office': 'team',
-  reporting: 'reporting',
-  'digital-systems': 'systems',
-  integrations: 'integrations',
-  consulting: 'workshop',
-  partnerships: 'partnership',
-};
+// Icons for the five "Why choose SAGES" reasons
+const WHY_ICONS = ['compass', 'gear', 'stack', 'check', 'globe'];
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -38,14 +31,20 @@ export default function ServiceDetail() {
   const { slug } = useParams();
   const { t } = useTranslation();
   const reduced = useReducedMotion();
+  const lp = useLocalizedPath();
   const service = getService(slug);
+  if (!service && LEGACY_SERVICES[slug]) return <Navigate to={lp(`services/${LEGACY_SERVICES[slug]}`)} replace />;
   if (!service) return <NotFound />;
 
   const k = `services.items.${slug}`;
   const d = 'services.detail';
   const deliverables = t(`${k}.deliverables`, { returnObjects: true });
   const steps = t(`${k}.steps`, { returnObjects: true });
-  const promises = t('home.figures.items', { returnObjects: true });
+  // A service can list its own benefits and FAQ; otherwise the page shows the general reasons and no FAQ
+  const own = t(`${k}.benefits`, { returnObjects: true, defaultValue: null });
+  const benefits = Array.isArray(own) ? own : null;
+  const reasons = benefits || t('home.why.reasons', { returnObjects: true });
+  const faqItems = t(`${k}.faq`, { returnObjects: true, defaultValue: null });
   const idx = services.indexOf(service);
   const next = services[(idx + 1) % services.length];
   const request = `contact?service=${slug}`;
@@ -73,7 +72,7 @@ export default function ServiceDetail() {
         title={t(`${k}.title`)}
         intro={t(`${k}.intro`)}
         effect="split"
-        image={DETAIL_IMAGES[slug] || 'documents'}
+        image={SERVICE_IMAGES[slug] || 'documents'}
       >
         <div className={styles.heroActions}>
           <MagneticButton to={request} variant="primary">
@@ -138,16 +137,16 @@ export default function ServiceDetail() {
         <MiniTimeline steps={steps} stepLabel={t('common.step')} />
       </section>
 
-      {/* Why SAGES: the four promises */}
+      {/* Why choose SAGES: the service's own benefits, or the five general reasons */}
       <section className={styles.why} aria-labelledby="why">
         <div className="container">
           <h2 id="why" className={styles.whyTitle}>
-            {t(`${d}.why`)}
+            {benefits ? t(`${d}.benefits`) : t(`${d}.why`)}
           </h2>
-          <ul className={styles.whyGrid}>
-            {promises.map((p, i) => (
+          <ul className={`${styles.whyGrid} ${benefits ? styles.benefits : ''}`}>
+            {reasons.map((p, i) => (
               <motion.li key={p.title} {...rise(i)}>
-                <Icon name={p.icon} size={22} className={styles.whyIcon} />
+                <Icon name={benefits ? 'check' : WHY_ICONS[i] || 'check'} size={22} className={styles.whyIcon} />
                 <h3 className={styles.whyItemTitle}>{p.title}</h3>
                 <p>{p.text}</p>
               </motion.li>
@@ -155,6 +154,8 @@ export default function ServiceDetail() {
           </ul>
         </div>
       </section>
+
+      {Array.isArray(faqItems) && <Faq items={faqItems} label={t(`${d}.faqLabel`)} title={t(`${d}.faq`)} />}
 
       <CtaInline variant="detail" image="meeting" />
 
@@ -167,7 +168,7 @@ export default function ServiceDetail() {
             return (
               <motion.li key={r} className={styles.relCard} {...rise(i)}>
                 <div className={styles.relMedia}>
-                  <Photo name={DETAIL_IMAGES[r] || 'documents'} fill round="none" sizes="(max-width: 860px) 100vw, 33vw" />
+                  <Photo name={SERVICE_IMAGES[r] || 'documents'} fill round="none" sizes="(max-width: 860px) 100vw, 33vw" />
                   <span className={styles.relBadge}>
                     <Icon name={rs.icon} size={18} />
                   </span>

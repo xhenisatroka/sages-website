@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo.jsx';
 import PageHeader from '../components/PageHeader.jsx';
-import BentoGrid from '../sections/services/BentoGrid.jsx';
+import ServiceList from '../sections/services/ServiceList.jsx';
 import CtaInline from '../sections/CtaInline.jsx';
 import { Models, Faq } from '../sections/services/Engagement.jsx';
 
-/** /services: bento grid in two parts with a call to action between, then models and FAQ. */
+/** /services: every service as large rows, a call to action, then models and FAQ. */
 export default function Services() {
   const { t } = useTranslation();
   return (
@@ -16,13 +16,11 @@ export default function Services() {
         title={t('services.hero.title')}
         intro={t('services.hero.intro')}
         more={t('services.hero.more')}
-        image="documents"
+        image="office"
         effect="split"
       />
-      <BentoGrid part={1} />
+      <ServiceList />
       <CtaInline variant="services" image="planning" flip secondary={false} />
-      <BentoGrid part={2} />
-      <div style={{ height: 'var(--space-xl)' }} />
       <Models />
       <Faq />
     </>

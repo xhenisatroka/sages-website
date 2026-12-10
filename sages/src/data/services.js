@@ -5,20 +5,38 @@
  * To add a service detail page:
  * 1. Add an object here with a unique slug.
  * 2. Add `services.items.<slug>` to en.json, it.json and sq.json
- *    (title, short, preview, intro, deliverables[], steps[]).
- * 3. Optionally add an icon in src/components/Icons.jsx and a bento placement in BentoGrid.module.css.
+ *    (title, short, preview, intro, deliverables[], steps[]; optional benefits[{title,text}] and faq[{q,a}]).
+ * 3. Pick a photo for it in SERVICE_IMAGES below (names from src/data/images.js).
  */
 export const services = [
-  { slug: 'data-entry', icon: 'data', related: ['accounting-records', 'reporting', 'digital-systems'] },
-  { slug: 'accounting-records', icon: 'ledger', related: ['data-entry', 'back-office', 'reporting'] },
-  { slug: 'tourism-operations', icon: 'compass', related: ['integrations', 'back-office', 'partnerships'] },
-  { slug: 'back-office', icon: 'stack', featured: true, related: ['accounting-records', 'data-entry', 'consulting'] },
-  { slug: 'reporting', icon: 'chart', related: ['data-entry', 'accounting-records', 'digital-systems'] },
-  { slug: 'digital-systems', icon: 'gear', related: ['integrations', 'consulting', 'reporting'] },
-  { slug: 'integrations', icon: 'link', related: ['digital-systems', 'tourism-operations', 'data-entry'] },
-  { slug: 'consulting', icon: 'compassRose', related: ['digital-systems', 'back-office', 'integrations'] },
-  { slug: 'partnerships', icon: 'handshake', related: ['tourism-operations', 'consulting', 'integrations'] },
+  { slug: 'accounting-back-office', icon: 'ledger', related: ['travel-tourism', 'booking-systems-crm'] },
+  { slug: 'travel-tourism', icon: 'compass', related: ['booking-systems-crm', 'accounting-back-office'] },
+  { slug: 'booking-systems-crm', icon: 'link', related: ['travel-tourism', 'accounting-back-office'] },
+  { slug: 'accounting-finance-operations', icon: 'chart', related: ['accounting-back-office', 'staff-augmentation'] },
+  { slug: 'staff-augmentation', icon: 'people', related: ['accounting-finance-operations', 'booking-systems-crm'] },
 ];
+
+/** Photo shown for each service on the services page, its detail page and related cards. */
+export const SERVICE_IMAGES = {
+  'accounting-back-office': 'accounting',
+  'travel-tourism': 'coast',
+  'booking-systems-crm': 'systems',
+  'accounting-finance-operations': 'reporting',
+  'staff-augmentation': 'team',
+};
+
+/** Old service pages (before the three-service structure) and where they now live. */
+export const LEGACY_SERVICES = {
+  'data-entry': 'accounting-back-office',
+  'accounting-records': 'accounting-back-office',
+  'back-office': 'accounting-back-office',
+  reporting: 'accounting-back-office',
+  'tourism-operations': 'travel-tourism',
+  partnerships: 'travel-tourism',
+  'digital-systems': 'booking-systems-crm',
+  integrations: 'booking-systems-crm',
+  consulting: 'accounting-back-office',
+};
 
 export const serviceSlugs = services.map((s) => s.slug);
 

@@ -200,6 +200,14 @@
   justify-self: start;
 }
 
+.tagline {
+  margin-top: -0.4rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--accent-text);
+}
+
 .blurb {
   max-width: 34ch;
   font-size: 0.95rem;

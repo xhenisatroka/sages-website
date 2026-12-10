@@ -37,7 +37,7 @@ export default function AppRoutes() {
         <Route path="services" element={<Services />} />
         <Route path="services/:slug" element={<ServiceDetail />} />
         {/* The old tourism page now lives on its service page */}
-        <Route path="tourism" element={<Navigate to="../services/tourism-operations" replace />} />
+        <Route path="tourism" element={<Navigate to="../services/travel-tourism" replace />} />
         <Route path="process" element={<Process />} />
         <Route path="about" element={<About />} />
         <Route path="calculator" element={<Calculator />} />

@@ -67,6 +67,14 @@ const paths = {
       <path d="m12 6 2 6-2 6-2-6 2-6Z" />
     </>
   ),
+  people: (
+    <>
+      <circle cx="9" cy="8.5" r="3" />
+      <path d="M3.5 19.5a5.5 5.5 0 0 1 11 0" />
+      <circle cx="16.5" cy="9.5" r="2.5" />
+      <path d="M16 14.6a4.5 4.5 0 0 1 4.5 4.9" />
+    </>
+  ),
   handshake: (
     <>
       <path d="M3 9.5 7 6l4 2.5L15 6l6 3.5" />
