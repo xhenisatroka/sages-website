@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // Sub-folder the site is served from. "/" for a normal domain; the GitHub Pages workflow sets VITE_BASE=/sages-website/
+  base: process.env.VITE_BASE || '/',
   plugins: [react()],
   css: {
     modules: {

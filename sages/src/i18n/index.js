@@ -12,7 +12,9 @@ const loaders = {
 };
 
 // The URL is the source of truth; fall back to saved/browser language for "/".
-const initial = (typeof window !== 'undefined' && langFromPath(window.location.pathname)) || detectLanguage();
+// The base path (e.g. /sages-website on GitHub Pages) is removed before reading the language.
+const appPath = typeof window !== 'undefined' ? window.location.pathname.slice(import.meta.env.BASE_URL.length - 1) : '/';
+const initial = langFromPath(appPath) || detectLanguage();
 
 i18n
   .use(initReactI18next)

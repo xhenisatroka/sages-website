@@ -16,7 +16,8 @@ import PageLoader from './components/PageLoader.jsx';
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <HelmetProvider>
-      <BrowserRouter>
+      {/* basename is "" on a normal domain and "/sages-website" on GitHub Pages */}
+      <BrowserRouter basename={import.meta.env.BASE_URL.slice(0, -1)}>
         <ThemeProvider>
           {/* "user" makes every Framer animation honour prefers-reduced-motion */}
           <MotionConfig reducedMotion="user">
