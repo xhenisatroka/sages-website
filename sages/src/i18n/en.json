@@ -6,7 +6,6 @@
   "nav": {
     "home": "Home",
     "services": "Services",
-    "tourism": "Tourism",
     "process": "Process",
     "about": "About",
     "calculator": "Calculator",
@@ -34,11 +33,12 @@
     "words": [
       "Data entry",
       "Accounting",
-      "ERP",
-      "CRM",
-      "Bookings",
+      "Invoicing",
+      "Reporting",
       "Back office",
-      "Reporting"
+      "ERP and CRM",
+      "Automation",
+      "Bookings"
     ]
   },
   "footer": {
@@ -54,14 +54,19 @@
     "pitchBody": "Tell us where to reach you and what's piling up. We'll reply within one working day with a time for a free call.",
     "follow": "Follow",
     "form": {
-      "title": "Get a free proposal",
+      "kicker": "Free, no commitment",
+      "title": "Get a free proposal in one working day",
       "email": "Your email",
       "emailPlaceholder": "Your work email",
       "service": "What do you need help with?",
-      "servicePlaceholder": "What's piling up?",
-      "submit": "Continue",
-      "note": "Next you can add details. No newsletter, no spam."
-    }
+      "servicePlaceholder": "Choose a service",
+      "submit": "Request proposal",
+      "note": "Next you add a few details on the contact page. No newsletter, no spam.",
+      "sub": "Tell us your email and the service you need. We reply with a scope, a timeline and a price."
+    },
+    "allServices": "All nine services",
+    "backToTop": "Back to top",
+    "hours": "Mon–Fri, 08:30–17:30 CET"
   },
   "cta": {
     "secondary": "Estimate your hours",
@@ -76,12 +81,6 @@
       "title": "Need more than one? Most clients combine three or four.",
       "body": "Tell us what's on your desk. We'll group it into one package with one team, one contact person and one monthly price, and adjust it as your season changes.",
       "primary": "Build my package"
-    },
-    "tourism": {
-      "label": "Before the season starts",
-      "title": "Get your booking back office ready before summer.",
-      "body": "The best time to hand over reservations and supplier work is in spring, when there's time for a pilot. Book a call and we'll plan the handover around your season.",
-      "primary": "Plan my season"
     },
     "process": {
       "label": "Step one takes 30 minutes",
@@ -166,23 +165,27 @@
       "cta": "Open the full calculator"
     },
     "figures": {
-      "label": "Key figures",
+      "label": "Working with SAGES",
       "items": [
         {
-          "value": "24 h",
-          "text": "Typical turnaround for data entry batches"
+          "icon": "clock",
+          "title": "Answers within one working day",
+          "text": "Every request gets a reply, and every batch comes back on the agreed date."
         },
         {
-          "value": "3",
-          "text": "Working languages: English, Italian, Albanian"
+          "icon": "shield",
+          "title": "Your data stays in your systems",
+          "text": "We work inside your software, with personal, logged access and signed NDAs."
         },
         {
-          "value": "CET",
-          "text": "Same time zone as Rome, Vienna and Berlin"
+          "icon": "globe",
+          "title": "English, Italian and Albanian",
+          "text": "Procedures, emails and reports in the language your team uses."
         },
         {
-          "value": "2×",
-          "text": "Every batch reviewed by a second person"
+          "icon": "calendar",
+          "title": "Live in about three weeks",
+          "text": "A short pilot first, then a monthly plan you can stop with one month's notice."
         }
       ]
     },
@@ -215,37 +218,29 @@
       "body": "Most clients start with one of these and add more within a few months. Each service has its own procedures, its own checks and its own weekly report.",
       "all": "See all nine services"
     },
-    "tourism": {
-      "label": "For tour operators, agencies and hotels",
-      "title": "High season, handled.",
-      "body": "In summer, reservations, contracts, guests and suppliers all move at once. We confirm every booking the same day, chase every unsigned contract and check every supplier invoice against what was booked. Your team can spend the season with travellers instead of inboxes.",
+    "band": {
+      "label": "For companies in Albania and abroad",
+      "title": "Your back office, handled.",
+      "body": "Invoices, records, reports and the systems behind them run on a schedule you agree with us. A named team in Tirana does the work, a second person checks it, and you get a weekly report in your language.",
       "points": [
-        "Reservations and changes",
-        "Client and supplier contracts",
-        "Guest records and follow-ups",
-        "Season-end reconciliation"
+        "Data entry and invoicing",
+        "Accounting records",
+        "Reports and dashboards",
+        "ERP, CRM and booking systems"
       ],
-      "cta": "See tourism support"
+      "cta": "See all services"
     },
     "industries": {
       "label": "Who we work with",
       "title": "Built for companies with lots of paperwork and small teams.",
       "items": [
         {
-          "name": "Tourism and travel",
-          "text": "Tour operators and agencies with seasonal peaks in bookings and supplier work."
-        },
-        {
-          "name": "Hospitality",
-          "text": "Hotels and guesthouses that need clean guest records and supplier invoices checked."
+          "name": "Foreign companies in Albania",
+          "text": "Italian and European firms that need a local back office working in their language."
         },
         {
           "name": "Retail and distribution",
           "text": "Shops and distributors with high volumes of supplier invoices and stock documents."
-        },
-        {
-          "name": "Foreign companies in Albania",
-          "text": "Italian and European firms that need a local back office working in their language."
         },
         {
           "name": "Professional services",
@@ -254,6 +249,14 @@
         {
           "name": "Growing startups",
           "text": "Small teams that need finance admin done properly before they hire for it."
+        },
+        {
+          "name": "Tourism and travel",
+          "text": "Tour operators and agencies with seasonal peaks in bookings and supplier work."
+        },
+        {
+          "name": "Hospitality",
+          "text": "Hotels and guesthouses that need clean guest records and supplier invoices checked."
         }
       ]
     },
@@ -518,7 +521,19 @@
       "how": "How it works",
       "related": "Often paired with",
       "back": "All services",
-      "next": "Next service"
+      "next": "Next service",
+      "glance": "At a glance",
+      "focus": "Focus",
+      "languages": "Languages",
+      "languagesValue": "English, Italian, Albanian",
+      "start": "Start",
+      "startValue": "In about three weeks",
+      "quality": "Quality",
+      "qualityValue": "Every batch checked by a second person",
+      "request": "Get a proposal for this service",
+      "requestNote": "Free, with a reply within one working day.",
+      "included": "{{count}} things included",
+      "why": "Why teams choose SAGES"
     },
     "models": {
       "label": "Ways to work together",
@@ -570,83 +585,10 @@
           "q": "Is there a minimum contract?",
           "a": "No long lock-in. Monthly plans can be changed or stopped with one month's notice."
         }
-      ]
-    }
-  },
-  "tourism": {
-    "meta": {
-      "title": "Tourism operations support",
-      "description": "Reservations, contracts, client and supplier management for tour operators, agencies and hotels in Albania and abroad."
-    },
-    "hero": {
-      "label": "For tour operators, agencies and hotels",
-      "title": "Your guests see the coast. We see the confirmations.",
-      "intro": "When the season starts, bookings, changes and supplier messages arrive all day. We run that part so your team can focus on the trip.",
-      "more": "We work for tour operators, travel agencies, hotels and guesthouses along the coast and in the cities, in Albanian, English and Italian, and inside the booking systems you already use."
-    },
-    "areas": {
-      "label": "Four areas we cover",
-      "title": "One team behind every booking.",
-      "items": [
-        {
-          "title": "Reservations",
-          "text": "New bookings, changes and cancellations confirmed the same day, in the guest's language."
-        },
-        {
-          "title": "Contracts",
-          "text": "Contracts with clients, hotels, transport and guides prepared, sent and tracked until signed."
-        },
-        {
-          "title": "Clients",
-          "text": "A clean client database with history, preferences and follow-ups after the trip."
-        },
-        {
-          "title": "Suppliers",
-          "text": "Allotments, rates and payments due, checked against every booking."
-        }
-      ]
-    },
-    "day": {
-      "label": "A sample day in high season",
-      "title": "Here's what a working day looks like.",
-      "intro": "Scroll through a typical day for a tour operator we support. Times are illustrative.",
-      "items": [
-        {
-          "time": "08:00",
-          "title": "Overnight inbox",
-          "text": "Requests from other time zones sorted and answered or routed."
-        },
-        {
-          "time": "09:30",
-          "title": "Booking confirmations",
-          "text": "New reservations entered in the booking system and confirmed to guests."
-        },
-        {
-          "time": "11:00",
-          "title": "Contracts out",
-          "text": "Group contracts prepared and sent for signature."
-        },
-        {
-          "time": "13:30",
-          "title": "Supplier check",
-          "text": "Hotel allotments and transfer times matched against tomorrow's arrivals."
-        },
-        {
-          "time": "15:30",
-          "title": "Guest changes",
-          "text": "Date changes, room upgrades and special requests handled."
-        },
-        {
-          "time": "17:30",
-          "title": "Daily report",
-          "text": "A one-page summary: bookings, open issues and payments due."
-        }
-      ]
-    },
-    "systems": {
-      "label": "Your tools, not ours",
-      "title": "We work inside the booking and management systems you already use.",
-      "body": "If you're moving to a new booking system or CRM, we can help migrate the data and support your team through the switch."
+      ],
+      "cardTitle": "Still have a question?",
+      "cardText": "Write to us and a member of the team replies within one working day.",
+      "cardCta": "Write to us"
     }
   },
   "process": {
@@ -729,6 +671,15 @@
       "body": [
         "Sages are the people who notice the missing invoice, double-check the date and ask before guessing. That's the kind of team we built.",
         "We work for local firms and for foreign companies working with Albania, in English, Italian and Albanian, and we treat your data as if it were our own."
+      ],
+      "word": "sage",
+      "phonetic": "/seɪdʒ/",
+      "pos": "noun",
+      "meaning": "A person who is careful with what matters.",
+      "traits": [
+        "Notices",
+        "Double-checks",
+        "Asks first"
       ]
     },
     "story": {
@@ -747,23 +698,53 @@
           "text": "Records line up, deadlines go on the calendar and nothing gets lost."
         }
       ],
-      "cards": [
-        "Invoice 0417",
-        "Hotel contract",
-        "Receipt, fuel",
-        "Booking change",
-        "Supplier quote",
-        "Bank statement",
-        "Payroll sheet",
-        "Guest list"
+      "title": "How the paperwork changes.",
+      "chips": [
+        "38 documents unsorted",
+        "Entered and checked",
+        "Filed on time, every week"
+      ]
+    },
+    "compare": {
+      "label": "Before and after",
+      "title": "What changes when SAGES joins.",
+      "before": "Before",
+      "after": "With SAGES",
+      "beforeItems": [
+        "Receipts and invoices spread across inboxes",
+        "Month-end takes a week of chasing",
+        "Only one person knows where everything is",
+        "Errors found by the accountant, too late"
       ],
-      "ledgerHead": [
-        "Document",
-        "Status",
-        "Amount"
-      ],
-      "status": "Filed",
-      "calendar": "Deadlines this month"
+      "afterItems": [
+        "Every document entered and filed the same week",
+        "A tidy month-end pack, on the agreed date",
+        "Written procedures anyone can follow",
+        "Every batch checked by a second person"
+      ]
+    },
+    "team": {
+      "label": "The team",
+      "title": "Four skill sets, one team.",
+      "intro": "Every client gets a named lead and the specialists their work needs.",
+      "roles": [
+        {
+          "title": "Accountants",
+          "text": "Keep records, invoices and reconciliations in order."
+        },
+        {
+          "title": "Administrators",
+          "text": "Handle documents, data entry and daily back-office tasks."
+        },
+        {
+          "title": "Operations specialists",
+          "text": "Run bookings, contracts and supplier follow-ups for travel and hospitality."
+        },
+        {
+          "title": "Systems specialists",
+          "text": "Set up tools, automations and integrations between your systems."
+        }
+      ]
     },
     "values": {
       "label": "What we hold to",
@@ -914,7 +895,7 @@
     ],
     "testimonials": {
       "label": "What clients say",
-      "title": "In their words.",
+      "title": "In their words, with their results.",
       "prev": "Previous quote",
       "next": "Next quote",
       "pause": "Pause rotation",
@@ -925,17 +906,23 @@
         {
           "quote": "We stopped dreading the first week of every month. The records are simply ready.",
           "name": "Name Surname",
-          "role": "Finance manager, retail company"
+          "role": "Finance manager, retail company",
+          "result": "−70%",
+          "resultLabel": "month-end delays"
         },
         {
           "quote": "In August we had twice the bookings and half the stress. They answered guests faster than we could.",
           "name": "Name Surname",
-          "role": "Owner, tour operator"
+          "role": "Owner, tour operator",
+          "result": "2×",
+          "resultLabel": "bookings handled in August"
         },
         {
           "quote": "Having a team in Tirana that writes to us in our own language made the decision easy.",
           "name": "Name Surname",
-          "role": "Operations director, foreign company"
+          "role": "Operations director, foreign company",
+          "result": "100%",
+          "resultLabel": "reports written in Italian"
         }
       ]
     }
@@ -991,8 +978,45 @@
     },
     "map": {
       "label": "Map of our office location",
-      "caption": "Map placeholder. An embedded map will go here."
-    }
+      "title": "Find the office",
+      "load": "Show interactive map",
+      "note": "Opens Google Maps inside the page.",
+      "frameTitle": "Google Maps: SAGES office in Tirana"
+    },
+    "quick": {
+      "title": "Reach us directly",
+      "call": "Call us",
+      "email": "Email us",
+      "visit": "Visit us",
+      "callAction": "Call now",
+      "emailAction": "Write to us",
+      "visitAction": "Get directions"
+    },
+    "status": {
+      "open": "Office open now",
+      "closed": "Office closed now",
+      "reply": "Reply within one working day"
+    },
+    "next": {
+      "title": "What happens next",
+      "steps": [
+        {
+          "title": "We reply within one working day",
+          "text": "A real person reads your message and answers in your language."
+        },
+        {
+          "title": "A 30-minute call",
+          "text": "We ask about volumes, tools and deadlines. No sales script."
+        },
+        {
+          "title": "A written proposal",
+          "text": "Scope, timeline and price within a week. Then you decide."
+        }
+      ],
+      "languages": "We work in"
+    },
+    "formTitle": "Tell us about your work",
+    "formSub": "Takes about two minutes. Only name, email and message are required."
   },
   "notFound": {
     "meta": {
@@ -1006,14 +1030,22 @@
     "services": "Browse services"
   },
   "images": {
-    "office": "Illustration of a desk in the Tirana office with a laptop showing a ledger",
-    "tirana": "Illustration of Tirana with colourful buildings and the mountains behind",
-    "coast": "Illustration of the Albanian coast with a sailing boat and beach umbrellas",
-    "meeting": "Illustration of a meeting table seen from above, with laptops and notes",
-    "documents": "Illustration of a stack of checked documents with an approval stamp",
-    "hotel": "Illustration of a hotel reception desk with a key rack and a bell",
-    "planning": "Illustration of a wall calendar with scheduled work and sticky notes",
-    "retail": "Illustration of a shop front with an awning and boxes",
+    "office": "A small team working together on laptops at a shared table",
+    "tirana": "Skanderbeg Square in central Tirana on a sunny day",
+    "coast": "The islands of Ksamil and the turquoise sea of the Albanian Riviera, seen from above",
+    "boat": "A boat on clear turquoise water along the Albanian coast",
+    "meeting": "Colleagues in a meeting, talking over a laptop",
+    "documents": "Paperwork on a desk with a pen and a calculator",
+    "accounting": "Financial documents in a folder next to a pen and a phone",
+    "hotel": "A hotel lobby with a reception desk and lounge seating",
+    "planning": "A team planning work with sticky notes on a table",
+    "workshop": "A person mapping a process on a board covered in notes",
+    "retail": "Stock boxes stored on warehouse shelves",
+    "reporting": "Charts and figures on a laptop dashboard",
+    "systems": "A laptop showing business dashboards on a desk",
+    "integrations": "A specialist working across several screens at a desk",
+    "team": "A team at work around an office table",
+    "partnership": "Two people shaking hands at the start of a partnership",
     "portrait": "Placeholder portrait of a client"
   }
 }

@@ -1,8 +1,7 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import LocalLink from './LocalLink.jsx';
-import LangSwitcher from './LangSwitcher.jsx';
 import ThemeToggle from './ThemeToggle.jsx';
 import Logo from './Logo.jsx';
 import Icon from './Icons.jsx';
@@ -14,15 +13,18 @@ import styles from './Footer.module.css';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SOCIAL_ICON = { linkedin: 'linkedin', instagram: 'instagram', facebook: 'facebook' };
+// The footer lists the core services; the full list of nine is one click away
+const FOOTER_SERVICES = ['data-entry', 'accounting-records', 'back-office', 'reporting', 'digital-systems'];
 
 /**
- * Four columns: brand and socials, quick links, services, contact with icons.
- * A slim quick-request band sits above them; it hands the email and service to /contact.
- * A copyright bar with language and theme controls closes the footer.
+ * A proposal request card (hands the email and service to /contact), then four columns:
+ * brand and socials, pages, core services, office. A copyright bar closes it.
  */
 export default function Footer() {
   const { t } = useTranslation();
   const lp = useLocalizedPath();
+  // The contact page has the full form, so the quick request card is hidden there
+  const onContact = useLocation().pathname.split('/').filter(Boolean).pop() === 'contact';
   const navigate = useNavigate();
   const year = new Date().getFullYear();
   const [email, setEmail] = useState('');
@@ -40,56 +42,72 @@ export default function Footer() {
     navigate(`${lp('contact')}?${q.toString()}`);
   };
 
+  const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
   return (
     <footer className={styles.footer}>
       <div className="container">
-        <form className={styles.request} onSubmit={submit} noValidate aria-labelledby="quick-title">
-          <div className={styles.requestText}>
-            <h2 id="quick-title" className={styles.requestTitle}>
-              {t('footer.form.title')}
-            </h2>
-            <p className={styles.requestSub}>{t('footer.pitchLine1')}</p>
-          </div>
-          <div className={styles.requestFields}>
-            <label className="visually-hidden" htmlFor="quick-email">
-              {t('footer.form.email')}
-            </label>
-            <input
-              id="quick-email"
-              type="email"
-              autoComplete="email"
-              placeholder={t('footer.form.emailPlaceholder')}
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              aria-invalid={Boolean(error)}
-              aria-describedby={error ? 'quick-error' : 'quick-note'}
-            />
-            <label className="visually-hidden" htmlFor="quick-service">
-              {t('footer.form.service')}
-            </label>
-            <select id="quick-service" value={service} onChange={(e) => setService(e.target.value)}>
-              <option value="">{t('footer.form.servicePlaceholder')}</option>
-              {services.map((s) => (
-                <option key={s.slug} value={s.slug}>
-                  {t(`services.items.${s.slug}.title`)}
-                </option>
-              ))}
-            </select>
-            <button type="submit" className={styles.requestBtn} data-btn="true">
-              <span>{t('footer.form.submit')}</span>
-              <Icon name="arrow" size={16} />
-            </button>
-          </div>
-          {error ? (
-            <p id="quick-error" className={styles.error} role="alert">
-              {error}
-            </p>
-          ) : (
-            <p id="quick-note" className={styles.note}>
-              {t('footer.form.note')}
-            </p>
-          )}
-        </form>
+        {!onContact && (
+          <form className={styles.request} onSubmit={submit} noValidate aria-labelledby="quick-title">
+            <div className={styles.requestText}>
+              <p className={styles.requestKicker}>
+                <Icon name="clock" size={16} />
+                {t('footer.form.kicker')}
+              </p>
+              <h2 id="quick-title" className={styles.requestTitle}>
+                {t('footer.form.title')}
+              </h2>
+              <p className={styles.requestSub}>{t('footer.form.sub')}</p>
+            </div>
+            <div className={styles.requestForm}>
+              <div className={styles.requestFields}>
+                <div className={styles.field}>
+                  <label className={styles.fieldLabel} htmlFor="quick-email">
+                    {t('footer.form.email')}
+                  </label>
+                  <input
+                    id="quick-email"
+                    type="email"
+                    autoComplete="email"
+                    placeholder={t('footer.form.emailPlaceholder')}
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    aria-invalid={Boolean(error)}
+                    aria-describedby={error ? 'quick-error' : 'quick-note'}
+                  />
+                </div>
+                <div className={styles.field}>
+                  <label className={styles.fieldLabel} htmlFor="quick-service">
+                    {t('footer.form.service')}
+                  </label>
+                  <select id="quick-service" value={service} onChange={(e) => setService(e.target.value)}>
+                    <option value="">{t('footer.form.servicePlaceholder')}</option>
+                    {services.map((s) => (
+                      <option key={s.slug} value={s.slug}>
+                        {t(`services.items.${s.slug}.title`)}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <button type="submit" className={styles.requestBtn} data-btn="true">
+                  <span>{t('footer.form.submit')}</span>
+                  <span className={styles.requestBtnIcon}>
+                    <Icon name="arrow" size={16} />
+                  </span>
+                </button>
+              </div>
+              {error ? (
+                <p id="quick-error" className={styles.error} role="alert">
+                  {error}
+                </p>
+              ) : (
+                <p id="quick-note" className={styles.note}>
+                  {t('footer.form.note')}
+                </p>
+              )}
+            </div>
+          </form>
+        )}
 
         <div className={styles.grid}>
           <div className={styles.brand}>
@@ -113,7 +131,7 @@ export default function Footer() {
               {t('footer.pages')}
             </h2>
             <ul className={styles.links}>
-              {ROUTES.filter((r) => r.path).map((r) => (
+              {ROUTES.filter((r) => r.path && r.key !== 'calculator').map((r) => (
                 <li key={r.key}>
                   <LocalLink to={r.path}>{t(`nav.${r.key}`)}</LocalLink>
                 </li>
@@ -126,15 +144,20 @@ export default function Footer() {
               {t('footer.services')}
             </h2>
             <ul className={styles.links}>
-              {services.map((s) => (
-                <li key={s.slug}>
-                  <LocalLink to={`services/${s.slug}`}>{t(`services.items.${s.slug}.title`)}</LocalLink>
+              {FOOTER_SERVICES.map((slug) => (
+                <li key={slug}>
+                  <LocalLink to={`services/${slug}`}>{t(`services.items.${slug}.title`)}</LocalLink>
                 </li>
               ))}
+              <li>
+                <LocalLink to="services" className={styles.allLink}>
+                  {t('footer.allServices')} <Icon name="arrowUpRight" size={14} />
+                </LocalLink>
+              </li>
             </ul>
           </nav>
 
-          <div>
+          <div className={styles.officeCard}>
             <h2 className={styles.colTitle}>{t('footer.office')}</h2>
             <ul className={styles.contact}>
               <li>
@@ -147,22 +170,33 @@ export default function Footer() {
               </li>
               <li>
                 <Icon name="pin" size={18} />
-                <span>
-                  {contact.street}
-                  <br />
-                  {contact.city}
+                <span className={styles.addr}>
+                  {contact.addressLines.map((line) => (
+                    <span key={line} className={styles.addrLine}>
+                      {line}
+                    </span>
+                  ))}
                 </span>
               </li>
+              <li>
+                <Icon name="clock" size={18} />
+                <span>{t('footer.hours')}</span>
+              </li>
             </ul>
-            <p className={styles.sample}>{t('common.placeholderNote')}</p>
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <p className={styles.legal}>{t('footer.legal', { year })}</p>
+          <div className={styles.legalWrap}>
+            <p className={styles.legal}>{t('footer.legal', { year })}</p>
+            <p className={styles.legal}>{t('footer.made')}</p>
+          </div>
           <div className={styles.prefs}>
-            <LangSwitcher />
             <ThemeToggle />
+            <button type="button" className={styles.top} onClick={toTop}>
+              <Icon name="arrow" size={16} />
+              <span className="visually-hidden">{t('footer.backToTop')}</span>
+            </button>
           </div>
         </div>
       </div>

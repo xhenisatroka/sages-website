@@ -4,8 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import Seo from '../components/Seo.jsx';
 import PageHeader from '../components/PageHeader.jsx';
-import TiltCard from '../components/TiltCard.jsx';
 import LocalLink from '../components/LocalLink.jsx';
+import MagneticButton from '../components/MagneticButton.jsx';
+import Photo from '../components/Photo.jsx';
 import Icon from '../components/Icons.jsx';
 import SectionHead from '../sections/SectionHead.jsx';
 import CtaInline from '../sections/CtaInline.jsx';
@@ -15,141 +16,223 @@ import styles from './ServiceDetail.module.css';
 
 /**
  * /services/:slug: one data-driven template for every service.
- * Signature idea: the large service number, and a three-step line that draws itself.
+ * Header with photo and a proposal button; what you get as cards beside a sticky "at a glance" panel;
+ * three steps on a line that draws itself; the four promises; related services with photos.
  */
-// Which illustration (or photo) heads each service page
+// Which photo heads each service page (also used on its related-service card)
 const DETAIL_IMAGES = {
   'data-entry': 'documents',
-  'accounting-records': 'documents',
+  'accounting-records': 'accounting',
   'tourism-operations': 'coast',
-  'back-office': 'office',
-  reporting: 'planning',
-  'digital-systems': 'office',
-  integrations: 'meeting',
-  consulting: 'planning',
-  partnerships: 'tirana',
+  'back-office': 'team',
+  reporting: 'reporting',
+  'digital-systems': 'systems',
+  integrations: 'integrations',
+  consulting: 'workshop',
+  partnerships: 'partnership',
 };
+
+const EASE = [0.22, 1, 0.36, 1];
 
 export default function ServiceDetail() {
   const { slug } = useParams();
   const { t } = useTranslation();
+  const reduced = useReducedMotion();
   const service = getService(slug);
   if (!service) return <NotFound />;
 
   const k = `services.items.${slug}`;
+  const d = 'services.detail';
   const deliverables = t(`${k}.deliverables`, { returnObjects: true });
   const steps = t(`${k}.steps`, { returnObjects: true });
+  const promises = t('home.figures.items', { returnObjects: true });
   const idx = services.indexOf(service);
   const next = services[(idx + 1) % services.length];
+  const request = `contact?service=${slug}`;
+
+  const glance = [
+    { icon: service.icon, label: t(`${d}.focus`), value: t(`${k}.preview`) },
+    { icon: 'globe', label: t(`${d}.languages`), value: t(`${d}.languagesValue`) },
+    { icon: 'calendar', label: t(`${d}.start`), value: t(`${d}.startValue`) },
+    { icon: 'shield', label: t(`${d}.quality`), value: t(`${d}.qualityValue`) },
+  ];
+
+  const rise = (i) => ({
+    initial: reduced ? false : { opacity: 0, y: 18 },
+    whileInView: { opacity: 1, y: 0 },
+    viewport: { once: true, margin: '-40px' },
+    transition: { duration: 0.6, delay: i * 0.06, ease: EASE },
+  });
 
   return (
     <>
       <Seo title={t(`${k}.title`)} description={t(`${k}.short`)} />
       <PageHeader
         index={serviceIndex(slug)}
-        label={t('services.detail.label')}
+        label={t(`${d}.label`)}
         title={t(`${k}.title`)}
         intro={t(`${k}.intro`)}
         effect="split"
         image={DETAIL_IMAGES[slug] || 'documents'}
-        aside={
+      >
+        <div className={styles.heroActions}>
+          <MagneticButton to={request} variant="primary">
+            {t(`${d}.request`)}
+          </MagneticButton>
           <LocalLink to="services" className={styles.back}>
             <Icon name="arrowLeft" size={16} />
-            {t('services.detail.back')}
+            {t(`${d}.back`)}
           </LocalLink>
-        }
-      />
+        </div>
+      </PageHeader>
 
+      {/* What you get + at a glance */}
+      <section className={`container ${styles.section} ${styles.split}`} aria-labelledby="deliverables">
+        <div>
+          <SectionHead
+            id="deliverables"
+            label={t(`${d}.included`, { count: deliverables.length })}
+            title={t(`${d}.deliverables`)}
+            className={styles.head}
+          />
+          <ul className={styles.deliverables}>
+            {deliverables.map((item, i) => (
+              <motion.li key={item} className={styles.deliv} {...rise(i)}>
+                <span className={styles.delivIcon}>
+                  <Icon name="check" size={18} />
+                </span>
+                <span className={styles.delivNum}>{String(i + 1).padStart(2, '0')}</span>
+                <span className={styles.delivText}>{item}</span>
+              </motion.li>
+            ))}
+          </ul>
+        </div>
 
-      <section className={`container ${styles.section}`} aria-labelledby="deliverables">
-        <SectionHead id="deliverables" label={t('services.detail.label')} title={t('services.detail.deliverables')} />
-        <ul className={styles.deliverables}>
-          {deliverables.map((d, i) => (
-            <li key={d}>
-              <span className="mono muted">{String.fromCharCode(97 + i)}.</span>
-              <span>{d}</span>
-              <Icon name="check" size={20} className={styles.check} />
-            </li>
-          ))}
-        </ul>
+        <aside className={styles.glance} aria-labelledby="glance-title">
+          <h2 id="glance-title" className={styles.glanceTitle}>
+            {t(`${d}.glance`)}
+          </h2>
+          <dl className={styles.glanceList}>
+            {glance.map((g) => (
+              <div key={g.label}>
+                <dt>
+                  <Icon name={g.icon} size={16} />
+                  {g.label}
+                </dt>
+                <dd>{g.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className={styles.glanceCta}>
+            <MagneticButton to={request} variant="primary" size="small" className={styles.glanceBtn}>
+              {t('footer.form.submit')}
+            </MagneticButton>
+          </div>
+          <p className={styles.glanceNote}>{t(`${d}.requestNote`)}</p>
+        </aside>
       </section>
 
+      {/* How it works */}
       <section className={`container ${styles.section}`} aria-labelledby="how">
-        <SectionHead id="how" label={t(`${k}.title`)} title={t('services.detail.how')} />
+        <SectionHead id="how" label={t(`${k}.title`)} title={t(`${d}.how`)} className={styles.head} />
         <MiniTimeline steps={steps} stepLabel={t('common.step')} />
+      </section>
+
+      {/* Why SAGES: the four promises */}
+      <section className={styles.why} aria-labelledby="why">
+        <div className="container">
+          <h2 id="why" className={styles.whyTitle}>
+            {t(`${d}.why`)}
+          </h2>
+          <ul className={styles.whyGrid}>
+            {promises.map((p, i) => (
+              <motion.li key={p.title} {...rise(i)}>
+                <Icon name={p.icon} size={22} className={styles.whyIcon} />
+                <h3 className={styles.whyItemTitle}>{p.title}</h3>
+                <p>{p.text}</p>
+              </motion.li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <CtaInline variant="detail" image="meeting" />
 
+      {/* Related services */}
       <section className={`container ${styles.section}`} aria-labelledby="related">
-        <SectionHead id="related" label={t('services.detail.label')} title={t('services.detail.related')} />
+        <SectionHead id="related" label={t(`${d}.label`)} title={t(`${d}.related`)} className={styles.head} />
         <ul className={styles.related}>
-          {service.related.map((r) => {
+          {service.related.map((r, i) => {
             const rs = getService(r);
             return (
-              <li key={r}>
-                <TiltCard className={styles.relCard}>
+              <motion.li key={r} className={styles.relCard} {...rise(i)}>
+                <div className={styles.relMedia}>
+                  <Photo name={DETAIL_IMAGES[r] || 'documents'} fill round="none" sizes="(max-width: 860px) 100vw, 33vw" />
+                  <span className={styles.relBadge}>
+                    <Icon name={rs.icon} size={18} />
+                  </span>
+                </div>
+                <div className={styles.relBody}>
                   <span className="mono muted">{serviceIndex(r)}</span>
-                  <Icon name={rs.icon} size={26} className={styles.relIcon} />
                   <h3 className={styles.relTitle}>
                     <LocalLink to={`services/${r}`} className="stretched" data-cursor="card">
                       {t(`services.items.${r}.title`)}
                     </LocalLink>
                   </h3>
-                  <p className="muted">{t(`services.items.${r}.short`)}</p>
-                </TiltCard>
-              </li>
+                  <p className={styles.relText}>{t(`services.items.${r}.short`)}</p>
+                  <span className={styles.relMore} aria-hidden="true">
+                    {t('common.details')} <Icon name="arrow" size={14} />
+                  </span>
+                </div>
+              </motion.li>
             );
           })}
         </ul>
         <LocalLink to={`services/${next.slug}`} className={styles.next} data-cursor="card">
-          <span className="mono muted">{t('services.detail.next')}</span>
+          <span className="mono muted">{t(`${d}.next`)}</span>
           <span className={styles.nextTitle}>{t(`services.items.${next.slug}.title`)}</span>
-          <Icon name="arrow" size={28} />
+          <span className={styles.nextArrow}>
+            <Icon name="arrow" size={22} />
+          </span>
         </LocalLink>
       </section>
-
     </>
   );
 }
 
-/** Three steps on a line that draws itself when it scrolls into view. */
+/** Three steps as cards on a line that draws itself when it scrolls into view. */
 function MiniTimeline({ steps, stepLabel }) {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: '0px 0px -25% 0px' });
+  const inView = useInView(ref, { once: true, margin: '0px 0px -20% 0px' });
   const reduced = useReducedMotion();
   const show = inView || reduced;
 
   return (
     <div ref={ref} className={styles.timeline}>
-      <svg className={styles.track} viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true">
-        <motion.line
-          x1="0"
-          y1="1"
-          x2="100"
-          y2="1"
-          stroke="var(--accent)"
-          strokeWidth="2"
-          vectorEffect="non-scaling-stroke"
-          initial={reduced ? false : { pathLength: 0 }}
-          animate={show ? { pathLength: 1 } : undefined}
-          transition={{ duration: 1.4, ease: [0.65, 0, 0.35, 1] }}
-        />
-      </svg>
+      <motion.span
+        className={styles.track}
+        aria-hidden="true"
+        initial={reduced ? false : { scaleX: 0 }}
+        animate={show ? { scaleX: 1 } : undefined}
+        transition={{ duration: 1.2, ease: [0.65, 0, 0.35, 1] }}
+      />
       <ol className={styles.steps}>
         {steps.map((s, i) => (
           <motion.li
             key={s.title}
+            className={styles.step}
             initial={reduced ? false : { opacity: 0, y: 14 }}
             animate={show ? { opacity: 1, y: 0 } : undefined}
-            transition={{ delay: 0.3 + i * 0.4, duration: 0.6 }}
+            transition={{ delay: 0.2 + i * 0.25, duration: 0.6, ease: EASE }}
           >
-            <span className={styles.node} aria-hidden="true" />
-            <span className="mono accent-text">
+            <span className={styles.node} aria-hidden="true">
+              {i + 1}
+            </span>
+            <span className={styles.stepLabel}>
               {stepLabel} {i + 1}
             </span>
             <h3 className={styles.stepTitle}>{s.title}</h3>
-            <p className="muted">{s.text}</p>
+            <p className={styles.stepText}>{s.text}</p>
           </motion.li>
         ))}
       </ol>

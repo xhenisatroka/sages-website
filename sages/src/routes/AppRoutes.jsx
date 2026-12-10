@@ -8,7 +8,6 @@ import { pageLoaders } from './pageLoaders.js';
 const Home = lazy(pageLoaders.home);
 const Services = lazy(pageLoaders.services);
 const ServiceDetail = lazy(pageLoaders.serviceDetail);
-const Tourism = lazy(pageLoaders.tourism);
 const Process = lazy(pageLoaders.process);
 const About = lazy(pageLoaders.about);
 const Calculator = lazy(pageLoaders.calculator);
@@ -37,7 +36,8 @@ export default function AppRoutes() {
         <Route index element={<Home />} />
         <Route path="services" element={<Services />} />
         <Route path="services/:slug" element={<ServiceDetail />} />
-        <Route path="tourism" element={<Tourism />} />
+        {/* The old tourism page now lives on its service page */}
+        <Route path="tourism" element={<Navigate to="../services/tourism-operations" replace />} />
         <Route path="process" element={<Process />} />
         <Route path="about" element={<About />} />
         <Route path="calculator" element={<Calculator />} />

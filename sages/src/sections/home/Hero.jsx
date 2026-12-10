@@ -78,7 +78,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
         >
           <motion.div className={styles.parallax} style={reduced ? undefined : { y: imgY }}>
-            <Photo name="office" ratio="1 / 1" priority />
+            <Photo name="office" ratio="1 / 1" priority shade />
           </motion.div>
         </motion.div>
 

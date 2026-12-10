@@ -115,7 +115,7 @@ export default function Calculator() {
         </div>
       </section>
 
-      <CtaInline variant="calculator" image="documents" secondary={false} />
+      <CtaInline variant="calculator" image="accounting" secondary={false} />
 
       <section className={`container ${styles.assumptions}`} aria-labelledby="assumptions-title">
         <h2 id="assumptions-title" className={styles.aTitle}>

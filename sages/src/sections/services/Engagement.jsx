@@ -1,6 +1,10 @@
 import { useTranslation } from 'react-i18next';
 import SectionHead from '../SectionHead.jsx';
 import LocalLink from '../../components/LocalLink.jsx';
+import Photo from '../../components/Photo.jsx';
+import Icon from '../../components/Icons.jsx';
+import MagneticButton from '../../components/MagneticButton.jsx';
+import { contact } from '../../data/site.js';
 import styles from './Engagement.module.css';
 
 /** Ways to work together: three engagement models. */
@@ -27,6 +31,7 @@ export function Models() {
 }
 
 /** Frequently asked questions, as native disclosure widgets. */
+/** FAQ: questions as numbered cards (one open at a time) beside a help card with a photo. */
 export function Faq() {
   const { t } = useTranslation();
   const items = t('services.faq.items', { returnObjects: true });
@@ -34,15 +39,34 @@ export function Faq() {
     <section className={`container ${styles.faq}`} aria-labelledby="faq-title">
       <div className={styles.faqIntro}>
         <SectionHead id="faq-title" label={t('services.faq.label')} title={t('services.faq.title')} />
-        <p className={styles.text}>
-          {t('services.faq.body')} <LocalLink to="contact">{t('services.faq.link')}</LocalLink>
-        </p>
+        <div className={styles.help}>
+          <div className={styles.helpMedia}>
+            <Photo name="meeting" fill round="none" sizes="(max-width: 960px) 100vw, 30vw" />
+          </div>
+          <div className={styles.helpBody}>
+            <h3 className={styles.helpTitle}>{t('services.faq.cardTitle')}</h3>
+            <p className={styles.text}>{t('services.faq.cardText')}</p>
+            <div className={styles.helpActions}>
+              <MagneticButton to="contact" variant="primary">
+                {t('services.faq.cardCta')}
+              </MagneticButton>
+              <a className={styles.helpMail} href={`mailto:${contact.email}`}>
+                <Icon name="mail" size={16} />
+                {contact.email}
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
       <div className={styles.faqList}>
         {items.map((f, i) => (
-          <details key={f.q} open={i === 0}>
-            <summary>{f.q}</summary>
-            <p className={styles.text}>{f.a}</p>
+          <details key={f.q} name="faq" open={i === 0} className={styles.faqItem}>
+            <summary>
+              <span className={styles.faqNum}>{String(i + 1).padStart(2, '0')}</span>
+              <span className={styles.faqQ}>{f.q}</span>
+              <span className={styles.faqToggle} aria-hidden="true" />
+            </summary>
+            <p className={styles.faqA}>{f.a}</p>
           </details>
         ))}
       </div>

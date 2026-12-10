@@ -9,7 +9,7 @@ import CtaInline from '../sections/CtaInline.jsx';
 import Photo from '../components/Photo.jsx';
 import styles from './Work.module.css';
 
-const CASE_IMAGES = { tourism: 'coast', retail: 'retail', hospitality: 'hotel', foreign: 'tirana' };
+const CASE_IMAGES = { tourism: 'boat', retail: 'retail', hospitality: 'hotel', foreign: 'tirana' };
 const TAGS = ['all', 'tourism', 'retail', 'hospitality', 'foreign'];
 
 /** /work: PLACEHOLDER case studies with industry filters, then the testimonials carousel. */

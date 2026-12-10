@@ -11,8 +11,8 @@
 export const services = [
   { slug: 'data-entry', icon: 'data', related: ['accounting-records', 'reporting', 'digital-systems'] },
   { slug: 'accounting-records', icon: 'ledger', related: ['data-entry', 'back-office', 'reporting'] },
-  { slug: 'tourism-operations', icon: 'compass', featured: true, related: ['integrations', 'back-office', 'partnerships'] },
-  { slug: 'back-office', icon: 'stack', related: ['accounting-records', 'data-entry', 'consulting'] },
+  { slug: 'tourism-operations', icon: 'compass', related: ['integrations', 'back-office', 'partnerships'] },
+  { slug: 'back-office', icon: 'stack', featured: true, related: ['accounting-records', 'data-entry', 'consulting'] },
   { slug: 'reporting', icon: 'chart', related: ['data-entry', 'accounting-records', 'digital-systems'] },
   { slug: 'digital-systems', icon: 'gear', related: ['integrations', 'consulting', 'reporting'] },
   { slug: 'integrations', icon: 'link', related: ['digital-systems', 'tourism-operations', 'data-entry'] },

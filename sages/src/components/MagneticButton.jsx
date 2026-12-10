@@ -1,13 +1,11 @@
-import { useRef } from 'react';
-import { motion, useMotionValue, useSpring } from 'framer-motion';
 import LocalLink from './LocalLink.jsx';
 import Icon from './Icons.jsx';
-import { usePointerEffects } from '../hooks/usePointer.js';
 import styles from './MagneticButton.module.css';
 
 /**
- * Pill button that leans toward the pointer. Renders a LocalLink when `to` is set,
- * an <a> when `href` is set, otherwise a <button>. Static on touch and reduced motion.
+ * Pill button. Renders a LocalLink when `to` is set, an <a> when `href` is set,
+ * otherwise a <button>. It stays in place on hover; only its colours change.
+ * (The file keeps its old name so imports across the site stay the same.)
  */
 export default function MagneticButton({
   to,
@@ -16,27 +14,11 @@ export default function MagneticButton({
   variant = 'primary',
   size,
   icon = 'arrow',
-  strength = 0.3,
+  strength, // eslint-disable-line no-unused-vars
   className = '',
   cursorLabel, // eslint-disable-line no-unused-vars
   ...rest
 }) {
-  const active = usePointerEffects();
-  const ref = useRef(null);
-  const x = useSpring(useMotionValue(0), { stiffness: 220, damping: 16, mass: 0.4 });
-  const y = useSpring(useMotionValue(0), { stiffness: 220, damping: 16, mass: 0.4 });
-
-  const onMove = (e) => {
-    if (!active || !ref.current) return;
-    const r = ref.current.getBoundingClientRect();
-    x.set((e.clientX - (r.left + r.width / 2)) * strength);
-    y.set((e.clientY - (r.top + r.height / 2)) * strength);
-  };
-  const reset = () => {
-    x.set(0);
-    y.set(0);
-  };
-
   const cls = `${styles.btn} ${styles[variant] || ''} ${size === 'small' ? styles.small : ''} ${!icon ? styles.noIcon : ''} ${className}`;
   const content = (
     <>
@@ -57,8 +39,6 @@ export default function MagneticButton({
   else el = <button type="button" className={cls} {...cursorProps} {...rest}>{content}</button>;
 
   return (
-    <motion.span ref={ref} className={styles.wrap} style={{ x, y }} onMouseMove={onMove} onMouseLeave={reset}>
-      {el}
-    </motion.span>
+    <span className={styles.wrap}>{el}</span>
   );
 }

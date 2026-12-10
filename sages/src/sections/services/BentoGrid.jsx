@@ -9,11 +9,11 @@ import styles from './BentoGrid.module.css';
 
 /**
  * Services bento in two parts, so a call to action can sit between them.
- * Part 1: featured tourism card (with image) + four core services.
+ * Part 1: featured back-office card (with image) + four core services.
  * Part 2: systems and advice. Placement per slug lives in the CSS module.
  */
 const PARTS = {
-  1: ['tourism-operations', 'data-entry', 'accounting-records', 'back-office', 'reporting'],
+  1: ['back-office', 'data-entry', 'accounting-records', 'reporting', 'tourism-operations'],
   2: ['digital-systems', 'integrations', 'consulting', 'partnerships'],
 };
 
@@ -38,7 +38,7 @@ export default function BentoGrid({ part = 1 }) {
             <TiltCard className={featured ? `${styles.card} ${styles.featured}` : styles.card} max={featured ? 2 : 4}>
               {featured && (
                 <div className={styles.featuredMedia}>
-                  <Photo name="hotel" fill round="none" />
+                  <Photo name="team" fill round="none" sizes="(max-width: 900px) 100vw, 66vw" />
                 </div>
               )}
               <div className={styles.inner}>
@@ -48,7 +48,7 @@ export default function BentoGrid({ part = 1 }) {
                   <Icon name={s.icon} size={24} className={styles.icon} />
                 </div>
                 <h2 className={styles.title}>
-                  <LocalLink to={featured ? 'tourism' : `services/${slug}`} className="stretched">
+                  <LocalLink to={`services/${slug}`} className="stretched">
                     {t(`services.items.${slug}.title`)}
                   </LocalLink>
                 </h2>

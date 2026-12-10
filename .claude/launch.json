@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "sages-dev", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "sages", "run", "dev"], "port": 5173 }
+  ]
+}

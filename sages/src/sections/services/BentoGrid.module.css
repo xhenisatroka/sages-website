@@ -1,4 +1,4 @@
-/* Part 1: 3 columns. Tourism takes 2×2, reporting spans 2. */
+/* Part 1: 3 columns. Back office takes 2×2, reporting spans 2. */
 .grid {
   list-style: none;
   display: grid;
@@ -15,11 +15,11 @@
   min-width: 0;
 }
 
-.b_tourism_operations { grid-column: 1 / 3; grid-row: 1 / 3; }
+.b_back_office { grid-column: 1 / 3; grid-row: 1 / 3; }
 .b_data_entry { grid-column: 3; grid-row: 1; }
 .b_accounting_records { grid-column: 3; grid-row: 2; }
-.b_back_office { grid-column: 1; grid-row: 3; }
-.b_reporting { grid-column: 2 / 4; grid-row: 3; }
+.b_reporting { grid-column: 1 / 3; grid-row: 3; }
+.b_tourism_operations { grid-column: 3; grid-row: 3; }
 
 .card {
   flex: 1;
@@ -92,7 +92,7 @@
   color: var(--accent);
 }
 
-/* Featured tourism card: image on top */
+/* Featured card: image on top */
 .featuredMedia {
   position: relative;
   flex: none;

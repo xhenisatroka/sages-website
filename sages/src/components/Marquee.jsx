@@ -52,8 +52,8 @@ export default function Marquee({ speed = 2.2, className = '' }) {
       {words.map((w) => (
         <li key={w} className={styles.item}>
           <span>{w}</span>
-          <svg className={styles.sep} viewBox="0 0 24 8" aria-hidden="true">
-            <path d="M1 4h22" />
+          <svg className={styles.sep} viewBox="0 0 10 10" aria-hidden="true">
+            <path d="M5 0 10 5 5 10 0 5Z" />
           </svg>
         </li>
       ))}

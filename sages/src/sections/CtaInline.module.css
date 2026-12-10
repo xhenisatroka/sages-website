@@ -1,7 +1,7 @@
 .card {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  margin-block: var(--space-2xl);
+  margin-block: var(--space-xl);
   border-radius: 16px;
   overflow: hidden;
   background: var(--bg-elev);

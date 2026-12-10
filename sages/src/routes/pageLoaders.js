@@ -6,7 +6,6 @@ export const pageLoaders = {
   home: () => import('../pages/Home.jsx'),
   services: () => import('../pages/Services.jsx'),
   serviceDetail: () => import('../pages/ServiceDetail.jsx'),
-  tourism: () => import('../pages/Tourism.jsx'),
   process: () => import('../pages/Process.jsx'),
   about: () => import('../pages/About.jsx'),
   calculator: () => import('../pages/Calculator.jsx'),
@@ -16,7 +15,7 @@ export const pageLoaders = {
 };
 
 export function prefetchRoute(path = '') {
-  const [first, second] = String(path).replace(/^\//, '').split('/');
+  const [first, second] = String(path).split('?')[0].replace(/^\//, '').split('/');
   const key = !first ? 'home' : first === 'services' && second ? 'serviceDetail' : first;
   pageLoaders[key]?.().catch(() => {});
 }

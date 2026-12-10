@@ -6,7 +6,6 @@ import Photo from '../../components/Photo.jsx';
 import TiltCard from '../../components/TiltCard.jsx';
 import LocalLink from '../../components/LocalLink.jsx';
 import MagneticButton from '../../components/MagneticButton.jsx';
-import AnimatedNumber from '../../components/AnimatedNumber.jsx';
 import Icon from '../../components/Icons.jsx';
 import { getService } from '../../data/services.js';
 import styles from './HomeSections.module.css';
@@ -21,40 +20,30 @@ const reveal = (delay = 0) => ({
   transition: { duration: 0.85, delay, ease: EASE },
 });
 
-/** Splits "24 h" into a counted number and its suffix. Non-numeric values stay as text. */
-function splitFigure(value) {
-  const m = /^(\d+(?:\.\d+)?)(.*)$/.exec(value);
-  return m ? { n: parseFloat(m[1]), suffix: m[2] } : null;
-}
-
-/** Four key figures: numbers count up when the strip scrolls into view. */
+/** Working with SAGES: four concrete promises, each with an icon, a short title and the detail. */
 export function KeyFigures() {
   const { t } = useTranslation();
   const items = t('home.figures.items', { returnObjects: true });
   return (
-    <section className={styles.figures} aria-label={t('home.figures.label')}>
-      <dl className={`container ${styles.figGrid}`}>
-        {items.map((f, i) => {
-          const parsed = splitFigure(f.value);
-          return (
-            <motion.div key={f.text} className={styles.figCell} {...reveal(i * 0.1)}>
-              <dt className={styles.figText}>{f.text}</dt>
-              <dd className={styles.figValue}>
-                {parsed ? (
-                  <AnimatedNumber
-                    value={parsed.n}
-                    mode="view"
-                    duration={1.4}
-                    format={(n) => `${Math.round(n)}${parsed.suffix}`}
-                  />
-                ) : (
-                  f.value
-                )}
-              </dd>
-            </motion.div>
-          );
-        })}
-      </dl>
+    <section className={styles.figures} aria-labelledby="promise-title">
+      <div className="container">
+        <h2 id="promise-title" className="visually-hidden">
+          {t('home.figures.label')}
+        </h2>
+        <ul className={styles.figGrid}>
+          {items.map((f, i) => (
+            <motion.li key={f.title} className={styles.figCell} {...reveal(i * 0.08)}>
+              <span className={styles.figIcon}>
+                <Icon name={f.icon} size={22} />
+              </span>
+              <div>
+                <h3 className={styles.figTitle}>{f.title}</h3>
+                <p className={styles.figText}>{f.text}</p>
+              </div>
+            </motion.li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }
@@ -71,10 +60,10 @@ export function WhyAlbania() {
         </motion.div>
         <div className={styles.collageRow}>
           <motion.div {...reveal(0.12)}>
-            <Photo name="meeting" ratio="1 / 1" />
+            <Photo name="team" ratio="1 / 1" sizes="(max-width: 900px) 50vw, 22vw" />
           </motion.div>
           <motion.div {...reveal(0.24)}>
-            <Photo name="documents" ratio="1 / 1" />
+            <Photo name="documents" ratio="1 / 1" sizes="(max-width: 900px) 50vw, 22vw" />
           </motion.div>
         </div>
       </div>
@@ -96,7 +85,7 @@ export function WhyAlbania() {
   );
 }
 
-const SIX = ['data-entry', 'accounting-records', 'tourism-operations', 'back-office', 'reporting', 'integrations'];
+const SIX = ['data-entry', 'accounting-records', 'back-office', 'reporting', 'digital-systems', 'integrations'];
 
 /** Six services as tilting cards that rise in with a stagger. */
 export function ServicesGrid() {
@@ -147,27 +136,27 @@ export function ServicesGrid() {
   );
 }
 
-/** Tourism: a full-width image that drifts on scroll, with a text card that slides in. */
-export function TourismBand() {
+/** Back-office band: a full-width image that drifts on scroll, with a text card that slides in. */
+export function FeatureBand() {
   const { t } = useTranslation();
   const reduced = useReducedMotion();
   const ref = useRef(null);
-  const points = t('home.tourism.points', { returnObjects: true });
+  const points = t('home.band.points', { returnObjects: true });
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const y = useTransform(scrollYProgress, [0, 1], ['-10%', '10%']);
 
   return (
-    <section ref={ref} className={styles.tourism} aria-labelledby="tour-title">
-      <motion.div className={styles.tourismBg} style={reduced ? undefined : { y }}>
-        <Photo name="coast" fill round="none" />
+    <section ref={ref} className={styles.feature} aria-labelledby="band-title">
+      <motion.div className={styles.featureBg} style={reduced ? undefined : { y }}>
+        <Photo name="integrations" fill round="none" sizes="100vw" />
       </motion.div>
-      <div className={`container ${styles.tourismInner}`}>
-        <motion.div className={styles.tourismCard} initial={reduced ? false : { opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9, ease: EASE }}>
-          <p className={styles.kicker}>{t('home.tourism.label')}</p>
-          <h2 id="tour-title" className={styles.cardTitle}>
-            {t('home.tourism.title')}
+      <div className={`container ${styles.featureInner}`}>
+        <motion.div className={styles.featureCard} initial={reduced ? false : { opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9, ease: EASE }}>
+          <p className={styles.kicker}>{t('home.band.label')}</p>
+          <h2 id="band-title" className={styles.cardTitle}>
+            {t('home.band.title')}
           </h2>
-          <p className={styles.cardText}>{t('home.tourism.body')}</p>
+          <p className={styles.cardText}>{t('home.band.body')}</p>
           <ul className={styles.points}>
             {points.map((p, i) => (
               <motion.li key={p} initial={reduced ? false : { opacity: 0, x: -10 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.3 + i * 0.08 }}>
@@ -176,8 +165,8 @@ export function TourismBand() {
             ))}
           </ul>
           <div>
-            <MagneticButton to="tourism" variant="primary">
-              {t('home.tourism.cta')}
+            <MagneticButton to="services" variant="primary">
+              {t('home.band.cta')}
             </MagneticButton>
           </div>
         </motion.div>
@@ -190,7 +179,7 @@ export function TourismBand() {
 export function Industries() {
   const { t } = useTranslation();
   const items = t('home.industries.items', { returnObjects: true });
-  const icons = ['compass', 'handshake', 'stack', 'link', 'ledger', 'gear'];
+  const icons = ['link', 'stack', 'ledger', 'gear', 'compass', 'handshake'];
   return (
     <section className={`container ${styles.section}`} aria-labelledby="ind-title">
       <SectionHead id="ind-title" label={t('home.industries.label')} title={t('home.industries.title')} />
@@ -254,32 +243,6 @@ export function HowItWorks() {
             </motion.li>
           ))}
         </ol>
-      </div>
-    </section>
-  );
-}
-
-/** One client quote with a portrait card. */
-export function Testimonial() {
-  const { t } = useTranslation();
-  const q = t('work.testimonials.items', { returnObjects: true })[1];
-  return (
-    <section className={styles.band} aria-label={t('work.testimonials.label')}>
-      <div className={`container ${styles.quote}`}>
-        <motion.div className={styles.portrait} {...reveal(0)}>
-          <Photo name="portrait" ratio="4 / 5" round="m" />
-        </motion.div>
-        <motion.figure className={styles.quoteBody} {...reveal(0.15)}>
-          <span className={styles.rule} aria-hidden="true" />
-          <blockquote>
-            <p>“{q.quote}”</p>
-          </blockquote>
-          <figcaption>
-            <span>{q.name}</span>
-            <span className="muted">{q.role}</span>
-            <span className="placeholder">{t('common.placeholder')}</span>
-          </figcaption>
-        </motion.figure>
       </div>
     </section>
   );

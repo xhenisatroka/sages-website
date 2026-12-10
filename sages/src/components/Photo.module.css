@@ -7,11 +7,53 @@
   isolation: isolate;
 }
 
+/* Soft shimmer while a photo loads */
+.hasImg {
+  background: linear-gradient(110deg, var(--bg-elev) 30%, var(--ill-2) 50%, var(--bg-elev) 70%) 0 0 / 300% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+.loaded {
+  animation: none;
+  background: var(--bg-elev);
+}
+
 .photo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0;
+  transform: scale(1.03);
+  transition:
+    opacity 0.6s var(--ease-out, ease),
+    transform 1.2s var(--ease-out, ease);
+}
+
+.loaded img {
+  opacity: 1;
+  transform: none;
+}
+
+/* Keeps photos calm next to the dark UI: a light tint and a bottom shade */
+.photo.hasImg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 55%, rgb(8 13 24 / 0.28));
+  mix-blend-mode: multiply;
+}
+
+:global([data-theme='light']) .photo.hasImg::after {
+  background: linear-gradient(180deg, transparent 60%, rgb(8 13 24 / 0.14));
+}
+
+/* Stronger shade when text or chips sit on top of the photo */
+.shade.hasImg::after {
+  background:
+    linear-gradient(180deg, rgb(8 13 24 / 0.1), transparent 30%, transparent 55%, rgb(8 13 24 / 0.55)),
+    rgb(8 13 24 / 0.08);
 }
 
 .fill {
@@ -30,4 +72,20 @@
 
 .r_full {
   border-radius: 50%;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -300% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hasImg {
+    animation: none;
+  }
+  .photo img {
+    transform: none;
+    transition: opacity 0.2s linear;
+  }
 }

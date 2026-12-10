@@ -32,8 +32,8 @@
 
 .step {
   position: relative;
-  min-height: 72vh;
-  padding-bottom: var(--space-xl);
+  min-height: clamp(200px, 30vh, 280px);
+  padding-bottom: var(--space-l);
   display: grid;
   align-content: start;
   gap: 0.6rem;
@@ -73,9 +73,9 @@
 }
 
 .title {
-  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem);
+  font-size: clamp(1.6rem, 1.25rem + 1.2vw, 2.2rem);
   font-weight: 300;
-  max-width: 14ch;
+  max-width: 18ch;
   transition: opacity 400ms;
 }
 

@@ -11,10 +11,10 @@ import { SITE_URL, contact, socials } from '../data/site.js';
 const pick = (name) => lazy(() => import('../sections/home/HomeSections.jsx').then((m) => ({ default: m[name] })));
 const WhyAlbania = pick('WhyAlbania');
 const ServicesGrid = pick('ServicesGrid');
-const TourismBand = pick('TourismBand');
+const FeatureBand = pick('FeatureBand');
 const Industries = pick('Industries');
 const HowItWorks = pick('HowItWorks');
-const Testimonial = pick('Testimonial');
+const Testimonials = lazy(() => import('../sections/work/Testimonials.jsx'));
 const CtaInline = lazy(() => import('../sections/CtaInline.jsx'));
 
 
@@ -28,11 +28,11 @@ export default function Home() {
     url: SITE_URL,
     logo: `${SITE_URL}/favicon.svg`,
     description: t('home.meta.description'),
-    email: contact.email, // PLACEHOLDER
-    telephone: contact.phone, // PLACEHOLDER
+    email: contact.email,
+    telephone: contact.phone,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: contact.street, // PLACEHOLDER
+      streetAddress: contact.street,
       addressLocality: 'Tirana',
       addressCountry: 'AL',
     },
@@ -57,7 +57,7 @@ export default function Home() {
         <CtaInline variant="inline" image="meeting" />
       </LazySection>
       <LazySection minHeight={560}>
-        <TourismBand />
+        <FeatureBand />
       </LazySection>
       <LazySection minHeight={500}>
         <Industries />
@@ -65,8 +65,8 @@ export default function Home() {
       <LazySection minHeight={420}>
         <HowItWorks />
       </LazySection>
-      <LazySection minHeight={380}>
-        <Testimonial />
+      <LazySection minHeight={560}>
+        <Testimonials />
       </LazySection>
     </>
   );

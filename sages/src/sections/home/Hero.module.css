@@ -204,6 +204,24 @@
   }
 }
 
+/* Phones: shorter hero so the main button is reached sooner */
+@media (max-width: 600px) {
+  .hero {
+    padding-top: calc(var(--nav-h) + 1.25rem);
+  }
+  .copy {
+    gap: 1.1rem;
+  }
+  .sub {
+    font-size: 1.02rem;
+    line-height: 1.55;
+  }
+  .bullets {
+    gap: 0.45rem;
+    font-size: 0.94rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .glow {
     animation: none;

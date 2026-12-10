@@ -13,7 +13,7 @@ export default function Process() {
       <Seo title={t('process.meta.title')} description={t('process.meta.description')} />
       <PageHeader label={t('process.hero.label')} title={t('process.hero.title')} intro={t('process.hero.intro')} more={t('process.hero.more')} image="planning" effect="scramble" />
       <ProcessTimeline />
-      <CtaInline variant="process" image="meeting" />
+      <CtaInline variant="process" image="workshop" />
       <Faq />
     </>
   );

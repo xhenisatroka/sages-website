@@ -1,45 +1,448 @@
 .wise {
-  padding-block: var(--space-xl) var(--space-2xl);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--space-xl) clamp(2rem, 1rem + 4vw, 5rem);
+  align-items: center;
+  padding-block: var(--space-xl) var(--space-l);
+}
+
+/* Dictionary entry card */
+.entry {
+  position: relative;
+  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%),
+    var(--bg-elev);
+  overflow: hidden;
+}
+
+.entry::after {
+  content: 'S';
+  position: absolute;
+  right: -0.08em;
+  bottom: -0.32em;
+  font-family: var(--font-display);
+  font-size: 13rem;
+  line-height: 1;
+  color: color-mix(in srgb, var(--accent) 10%, transparent);
+  pointer-events: none;
+}
+
+.word {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(3.2rem, 2.2rem + 4vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.phon {
+  display: flex;
+  gap: 0.8rem;
+  align-items: baseline;
+  margin-top: 0.6rem;
+  color: var(--text-muted);
+}
+
+.phon em {
+  font-family: var(--font-display);
+}
+
+.meaning {
+  position: relative;
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  line-height: 1.4;
+  max-width: 26ch;
+}
+
+.traits {
+  position: relative;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.traits li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  font-size: 0.85rem;
+  color: var(--accent-text);
+}
+
+.wiseHead {
+  margin-bottom: var(--space-l);
 }
 
 .wiseBody {
+  list-style: none;
+  counter-reset: def;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-l);
+  gap: var(--space-m);
   font-family: var(--font-display);
   font-size: var(--step-1);
+  line-height: 1.5;
+}
+
+.wiseBody li {
+  counter-increment: def;
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  padding-top: var(--space-s);
+  border-top: 1px solid var(--line);
+}
+
+.wiseBody li::before {
+  content: counter(def, decimal-leading-zero);
+  padding-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-text);
+}
+
+/* How the paperwork changes */
+.story {
+  padding-block: var(--space-xl);
+}
+
+.storyList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 0.6rem + 1.6vw, 2rem);
+}
+
+.storyCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg-elev);
+}
+
+.storyMedia {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px 18px 0 0;
+  overflow: hidden;
+}
+
+/* Step 1 photo starts slightly greyed; it gains colour as the story moves on */
+.storyCard:first-child .storyMedia :global(img) {
+  filter: grayscale(0.6) brightness(0.85);
+}
+
+.storyChip {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #f3ede2;
+  background: rgba(12, 19, 34, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.storyChip svg {
+  color: #f0b45a;
+}
+
+.storyChip[data-step='1'] svg,
+.storyChip[data-step='2'] svg {
+  color: #86d6c7;
+}
+
+.storyBody {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.25rem 1.4rem 1.5rem;
+}
+
+.storyNum {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-text);
+}
+
+.storyTitle {
+  font-size: clamp(1.35rem, 1.15rem + 0.6vw, 1.7rem);
+  line-height: 1.15;
+}
+
+.storyText {
+  color: var(--text-muted);
   line-height: 1.55;
 }
 
+/* Arrow sitting on the gap between cards */
+.storyArrow {
+  position: absolute;
+  z-index: 3;
+  top: calc(37.5% - 20px);
+  right: calc(-20px - clamp(0.5rem, 0.3rem + 0.8vw, 1rem));
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: 0 0 0 6px var(--bg);
+}
+
+/* Before / after */
+.compareBand {
+  padding-block: var(--space-xl);
+  border-block: 1px solid var(--line);
+  background: var(--bg-sunken);
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.75rem, 0.4rem + 1.4vw, 1.75rem);
+}
+
+.before,
+.after {
+  height: 100%;
+  padding: clamp(1.4rem, 1rem + 1.4vw, 2.25rem);
+  border-radius: 18px;
+}
+
+.before {
+  border: 1px dashed var(--line-strong);
+}
+
+.after {
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, var(--line));
+  background:
+    radial-gradient(100% 90% at 100% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%),
+    var(--bg-elev);
+}
+
+.compareHead {
+  margin-bottom: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.after .compareHead {
+  color: var(--accent-text);
+}
+
+.compare ul {
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.compare li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  line-height: 1.45;
+}
+
+.before li {
+  color: var(--text-muted);
+}
+
+.cross,
+.tick {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+
+.cross {
+  color: #e8877c;
+  background: color-mix(in srgb, #e8877c 14%, transparent);
+}
+
+.tick {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
+.compareArrow {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: var(--accent-text);
+  background: var(--bg);
+}
+
+/* The team */
+.team {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 4rem);
+  align-items: stretch;
+  padding-block: var(--space-xl);
+}
+
+.teamMedia {
+  position: relative;
+  min-height: 420px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.teamText {
+  display: grid;
+  align-content: center;
+}
+
+.teamIntro {
+  margin: calc(var(--space-l) * -0.4) 0 var(--space-l);
+  max-width: 48ch;
+  color: var(--text-muted);
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+
+.roles {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.role {
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-elev);
+  transition: border-color var(--dur);
+}
+
+.role:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+}
+
+.roleIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.3rem;
+  border-radius: 11px;
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.roleTitle {
+  font-size: 1.2rem;
+}
+
+.roleText {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* Five promises */
 .values {
-  padding-block: var(--space-2xl);
+  padding-block: var(--space-xl);
 }
 
 .valueList {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  border-top: 1px solid var(--line-strong);
+  gap: 12px;
 }
 
-.valueList li {
+.value {
+  position: relative;
   display: grid;
-  align-content: start;
   gap: 0.6rem;
-  padding: var(--space-l) var(--space-m) var(--space-l) 0;
-  border-right: 1px solid var(--line);
-  margin-right: var(--space-m);
+  align-content: start;
+  padding: 1.4rem 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg-elev);
+  overflow: hidden;
+  transition: border-color var(--dur), transform var(--dur) var(--ease-out);
 }
 
-.valueList li:last-child {
-  border-right: 0;
-  margin-right: 0;
+.value::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.value:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+}
+
+.value:hover::before {
+  transform: scaleX(1);
+}
+
+.valueNum {
+  position: absolute;
+  top: 1rem;
+  right: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.valueIcon {
+  color: var(--accent-text);
 }
 
 .valueTitle {
-  font-size: var(--step-2);
+  font-size: 1.3rem;
+  line-height: 1.2;
   overflow-wrap: break-word;
   hyphens: auto;
+}
+
+.valueText {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text-muted);
 }
 
 .numbers {
@@ -83,13 +486,40 @@
 
 @media (max-width: 1100px) {
   .valueList {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .valueList li {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .counters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .storyList {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+  .storyArrow {
+    top: auto;
+    right: auto;
+    left: calc(50% - 20px);
+    bottom: calc(-20px - clamp(0.5rem, 0.3rem + 0.8vw, 1rem));
+    transform: rotate(90deg);
+  }
+  .compare {
+    grid-template-columns: 1fr;
+  }
+  .compareArrow {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+  .team {
+    grid-template-columns: 1fr;
+  }
+  .teamMedia {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+  .valueList {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -99,7 +529,13 @@
   .note {
     margin-left: 0;
   }
-  .wiseBody {
+  .wise {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .roles {
     grid-template-columns: 1fr;
   }
 }

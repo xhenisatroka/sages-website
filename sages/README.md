@@ -4,7 +4,7 @@ A multi-page, multilingual (EN / IT / SQ) marketing site for **SAGES**, an Alban
 
 Built with React 18, Vite, React Router, Framer Motion, Lenis and react-i18next. Styling uses CSS Modules plus global CSS variables for the theme.
 
-> **Placeholders:** every contact detail, number, client name, case study and testimonial is a placeholder, and images are illustrations until photos are added (see [Images and photos](#images-and-photos)). Each one is marked in the UI with a dashed **Placeholder** badge and in code with a `PLACEHOLDER` comment. Replace them before launch (see [Placeholders to replace](#placeholders-to-replace)).
+> **Placeholders:** every contact detail, number, client name, case study and testimonial is a placeholder, and photos are stock images until your own are added (see [Images and photos](#images-and-photos)). Each one is marked in the UI with a dashed **Placeholder** badge and in code with a `PLACEHOLDER` comment. Replace them before launch (see [Placeholders to replace](#placeholders-to-replace)).
 
 ---
 
@@ -35,12 +35,12 @@ Every page exists in three languages under a prefix. Slugs stay in English in ev
 | Path | Page | Signature idea |
 | --- | --- | --- |
 | `/` | Redirects to `/{saved or browser language}` | — |
-| `/:lang` | Home | Split hero with a "Today's ledger" card whose rows settle into place; key figures; why Albania; services; inline CTA; tourism band; industries; steps; testimonial; calculator teaser |
+| `/:lang` | Home | Split hero with a "Today's ledger" card whose rows settle into place; four promises (reply time, data, languages, start); why Albania; services marquee; services; inline CTA; back-office band; industries; steps; testimonials with photos |
 | `/:lang/services` | Services | Bento grid in two parts with a call to action between them; ways to work together; FAQ |
 | `/:lang/services/:slug` | Service detail (data-driven) | Image per service; deliverables; three-step line that draws itself; inline CTA; related services |
-| `/:lang/tourism` | Tourism | Pinned, horizontally scrolling "day in high season" timeline |
+| `/:lang/tourism` | Redirects to `/:lang/services/tourism-operations` | — |
 | `/:lang/process` | Process | Scroll-drawn line, nodes that light up, sticky detail panel |
-| `/:lang/about` | About | "From chaos to clarity": paper slips snap into a ledger and calendar on scroll; counters |
+| `/:lang/about` | About | Name as a dictionary entry; three-step story with photos; before/after; team roles; five promises; counters |
 | `/:lang/calculator` | Calculator | Three inputs, animated outputs, 52-week strip filling with weeks returned |
 | `/:lang/work` | Work | Filterable placeholder case studies; draggable, auto-advancing testimonials |
 | `/:lang/contact` | Contact | Validated form, drawn checkmark success state, map placeholder |
@@ -68,7 +68,7 @@ Service slugs: `data-entry`, `accounting-records`, `tourism-operations`, `back-o
     │   ├── pageLoaders.js   # page chunk loaders + hover/focus prefetch
     │   └── routeMap.js      # route list shared by nav, footer and sitemap
     ├── pages/               # one file per route (+ CSS module)
-    ├── sections/            # page sections (home/, services/, tourism/, process/, about/, work/, calculator/)
+    ├── sections/            # page sections (home/, services/, process/, work/, calculator/)
     ├── components/          # shared UI: Navbar, Footer, AnimatedOutlet (page transitions), Cursor,
     │                        # Marquee, MagneticButton, TiltCard, ScrambleText, SplitHeadline,
     │                        # AnimatedNumber, Seo, LazySection, PageHeader, Icons, Logo …
@@ -151,15 +151,19 @@ The page appears at `/:lang/services/payroll`, in the footer, in the contact for
 
 ## Images and photos
 
-Every image slot on the site has a name (`office`, `tirana`, `coast`, `meeting`, `documents`, `hotel`, `planning`, `retail`, `portrait`). Until a photo is supplied, each slot shows a brand illustration from `src/components/Illustration.jsx`. These are drawn in the theme colours, so they work in light and dark mode.
+Every image slot has a name (`office`, `tirana`, `coast`, `boat`, `meeting`, `documents`, `accounting`, `hotel`, `planning`, `workshop`, `retail`, `reporting`, `systems`, `integrations`, `team`, `partnership`, `portrait`), mapped in `src/data/images.js`.
 
-To use real photos:
+- Slots currently use free stock photos from Unsplash (Unsplash License, no attribution required), served from Unsplash's CDN with a responsive `srcset`.
+- `portrait` (testimonial) is left as an illustration: don't pair a stock face with a client quote. Use a real client photo.
+- If a photo fails to load, the slot falls back to the brand illustration in `src/components/Illustration.jsx`.
 
-1. Put the file in `public/images/`, for example `public/images/coast.jpg`. Use about 1600 px wide, under 250 KB, WebP or JPEG.
-2. Set its path in `src/data/images.js`: `coast: '/images/coast.jpg'`.
-3. Update the alt text under `images.coast` in `en.json`, `it.json` and `sq.json` to describe the actual photo.
+To swap in your own photo:
 
-The `Photo` component (`src/components/Photo.jsx`) crops photos to the slot with `object-fit: cover`.
+1. Put the file in `public/images/`, for example `public/images/office.jpg` (about 1600 px wide, under 250 KB, WebP or JPEG).
+2. Set it in `src/data/images.js`: `office: '/images/office.jpg'`, or `unsplash('photo-…')` for another Unsplash photo.
+3. Update the alt text under `images.<name>` in `en.json`, `it.json` and `sq.json`.
+
+The `Photo` component (`src/components/Photo.jsx`) crops with `object-fit: cover`, fades the photo in once it loads, and adds a light bottom shade so photos sit well in both themes (`shade` makes it stronger where chips sit on top).
 
 ## Footer quick request
 
@@ -202,7 +206,7 @@ Both config files also set long-lived caching for hashed files in `/assets/`.
 
 ## Performance notes and simplified effects
 
-- Every page is a `React.lazy` chunk, prefetched when a link is hovered or focused. Home's tourism spotlight and calculator teaser are lazy below-the-fold sections (`LazySection`).
+- Every page is a `React.lazy` chunk, prefetched when a link is hovered or focused. Home's lower sections are lazy below-the-fold sections (`LazySection`).
 - Each language file is its own chunk. Only the active language downloads.
 - Vendor code is split into stable chunks (react, motion, i18n). Lenis is loaded dynamically and never loaded under reduced motion.
 - Animations use transforms and opacity. Scroll effects use Framer's `useScroll`, which works with Lenis.
@@ -212,7 +216,7 @@ Decisions made to keep it fast:
 | Effect | Decision |
 | --- | --- |
 | 3D hero (React Three Fiber) | **Not included.** The Home hero uses an image and a small DOM "ledger settling" animation instead, so mid-range phones are not loaded with three.js. R3F can be added later on Home only if wanted. |
-| Images | Inline SVG illustrations (a few KB each) until real photos arrive. Photos load lazily, except in page headers. |
+| Images | Responsive photos via `srcset` from the Unsplash CDN; lazy-loaded except in page headers and the hero. SVG illustrations remain as fallback. |
 | Grain texture | A single fixed, tiled SVG noise background, rather than an animated canvas. |
 | Page transitions | One clip-path panel (0.25 s cover + 0.32 s reveal). No per-element exit choreography. |
 | About sticky story | Transforms only, on 8 elements. On mobile the calendar is hidden and only the active caption shows. |
@@ -231,5 +235,5 @@ For Lighthouse, run `npm run build && npm run preview` and test `/en` and `/en/s
 - `src/data/site.js`: email, phone, address, opening hours, social profile URLs, production domain.
 - `src/i18n/*.json`: `about.numbers` (counters), `work.cases` (case studies), `work.testimonials.items` (quotes and names), `footer.legal` (company registration).
 - `public/og-image.png`: regenerate with the final logo.
-- `src/data/images.js` and `public/images/`: add real photos.
+- `src/data/images.js` and `public/images/`: replace stock photos with your own (office, team), and add a real client portrait.
 - `src/pages/Contact.jsx` → `MapPlaceholder`: replace with a real map embed.

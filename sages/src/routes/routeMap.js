@@ -6,7 +6,6 @@
 export const ROUTES = [
   { key: 'home', path: '', nav: false },
   { key: 'services', path: 'services', nav: true },
-  { key: 'tourism', path: 'tourism', nav: true },
   { key: 'process', path: 'process', nav: true },
   { key: 'about', path: 'about', nav: true },
   { key: 'calculator', path: 'calculator', nav: false },

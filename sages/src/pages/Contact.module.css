@@ -1,52 +1,354 @@
-.layout {
-  display: grid;
-  grid-template-columns: 7fr 5fr;
-  gap: var(--space-2xl);
-  align-items: start;
+/* Header status pills */
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
 }
 
-.form fieldset {
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  background: var(--bg-elev);
+}
+
+.statusPill svg {
+  color: var(--accent-text);
+}
+
+.statusDot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+
+.statusPill[data-open='true'] {
+  color: var(--text);
+}
+
+.statusPill[data-open='true'] .statusDot {
+  background: #3ecf8e;
+}
+
+.statusPill[data-open='true'] .statusDot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid #3ecf8e;
+  animation: ping 2s var(--ease-out) infinite;
+}
+
+@keyframes ping {
+  from {
+    transform: scale(0.6);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+/* Direct contact cards, stacked beside the headline */
+.quick {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.quickCard {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  column-gap: 1rem;
+  row-gap: 0.2rem;
+  padding: 1.35rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg-elev);
+  transition: border-color var(--dur), background-color var(--dur);
+}
+
+.quickCard:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg-elev));
+}
+
+.quickIcon {
+  grid-row: 1 / 4;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
+.quickLabel {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.quickValue {
+  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: var(--text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.quickAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.quickAction svg {
+  transition: transform var(--dur) var(--ease-out);
+}
+
+.quickCard:hover .quickAction svg {
+  transform: rotate(-45deg);
+}
+
+/* Main card: next steps + form */
+.main {
+  padding-bottom: var(--space-xl);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--bg-elev);
+}
+
+.next {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-l);
+  padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
+  color: #f3ede2;
+  background:
+    radial-gradient(120% 70% at 0% 0%, color-mix(in srgb, var(--accent) 35%, transparent), transparent 60%),
+    radial-gradient(90% 60% at 100% 100%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%),
+    #0e1728;
+}
+
+.nextTitle {
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.nextSteps {
+  position: relative;
+  list-style: none;
+  display: grid;
+  gap: 1.6rem;
+}
+
+/* Line joining the numbers */
+.nextSteps::before {
+  content: '';
+  position: absolute;
+  left: 17px;
+  top: 18px;
+  bottom: 18px;
+  width: 2px;
+  background: linear-gradient(var(--accent), color-mix(in srgb, var(--accent) 20%, transparent));
+}
+
+.nextSteps li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.nextNum {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #0e1728;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px #0e1728;
+}
+
+.nextStepTitle {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-top: 0.4rem;
+}
+
+.nextStepText {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #b4bccb;
+}
+
+.langs {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(243, 237, 226, 0.12);
+}
+
+.langsLabel {
+  font-size: 0.85rem;
+  color: #b4bccb;
+}
+
+.langChips {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.langChips span {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(243, 237, 226, 0.22);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+/* Form */
+.formWrap {
+  padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
+}
+
+.form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.formHead {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.formTitle {
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.chipsField {
   border: 0;
   margin: 0;
   padding: 0;
-  display: grid;
-  gap: var(--space-l);
+  min-width: 0;
 }
 
-.form legend {
-  width: 100%;
-  padding: 0.6rem 0 0;
-  margin-bottom: var(--space-m);
-  border-top: 1px solid var(--line-strong);
+.chipsField legend {
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip {
+  position: relative;
+  cursor: pointer;
+}
+
+.chip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chip span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  font-size: 0.88rem;
+  line-height: 1.25;
+  color: var(--text-muted);
+  transition: border-color var(--dur-fast), background-color var(--dur-fast), color var(--dur-fast);
+}
+
+.chip:hover span {
+  border-color: var(--text-muted);
+  color: var(--text);
+}
+
+.chip input:checked + span {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.chip input:focus-visible + span {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
 }
 
 .row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-l);
+  gap: 1.25rem 1rem;
 }
 
 .field {
   display: grid;
-  gap: 0.45rem;
+  gap: 0.4rem;
   align-content: start;
+  min-width: 0;
 }
 
 .field label {
   font-weight: 500;
+  font-size: 0.95rem;
 }
 
 .field input,
-.field textarea,
-.field select {
+.field textarea {
   width: 100%;
-  padding: 0.85rem 0.1rem;
-  border: 0;
-  border-bottom: 1px solid var(--line-strong);
-  border-radius: 0;
-  background: transparent;
-  font-size: var(--step-1);
-  transition: border-color var(--dur-fast);
+  min-height: 50px;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1rem;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
 }
 
 .field textarea {
@@ -56,54 +358,32 @@
 }
 
 .field input:hover,
-.field textarea:hover,
-.field select:hover {
-  border-bottom-color: var(--text);
+.field textarea:hover {
+  border-color: var(--text-muted);
 }
 
 .field input:focus-visible,
-.field textarea:focus-visible,
-.field select:focus-visible {
+.field textarea:focus-visible {
   outline: none;
-  border-bottom: 2px solid var(--accent);
-  margin-bottom: -1px;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
 }
 
 .field[data-invalid='true'] input,
 .field[data-invalid='true'] textarea {
-  border-bottom-color: #d9534f;
-}
-
-.selectWrap {
-  position: relative;
-}
-
-.selectWrap select {
-  appearance: none;
-  padding-right: 2rem;
-}
-
-.selectWrap::after {
-  content: '';
-  position: absolute;
-  right: 0.6rem;
-  top: 50%;
-  width: 8px;
-  height: 8px;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  transform: translateY(-70%) rotate(45deg);
-  pointer-events: none;
-}
-
-.selectWrap option {
-  background: var(--bg);
-  color: var(--text);
+  border-color: #d9534f;
 }
 
 .hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-size: var(--step--1);
   color: var(--text-muted);
+}
+
+.hint svg {
+  color: var(--accent-text);
 }
 
 /* Error red tuned per theme for AA contrast */
@@ -119,7 +399,8 @@
 .summary {
   padding: 0.8rem 1rem;
   border-left: 3px solid #d9534f;
-  background: var(--bg-elev);
+  border-radius: 0 8px 8px 0;
+  background: var(--bg);
 }
 
 .submit {
@@ -127,7 +408,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-m);
-  margin-top: var(--space-l);
+  margin-top: 0.25rem;
 }
 
 .submit button:disabled {
@@ -139,9 +420,9 @@
 .success {
   display: grid;
   justify-items: start;
+  align-content: center;
   gap: var(--space-m);
-  padding: var(--space-xl) 0;
-  border-top: 1px solid var(--line-strong);
+  min-height: 420px;
 }
 
 .tick {
@@ -154,72 +435,179 @@
   font-weight: 300;
 }
 
-/* Side column */
-.side {
+/* Map with office card */
+.mapSection {
+  padding-bottom: var(--space-xl);
+}
+
+.mapBox {
+  position: relative;
+  min-height: 420px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--bg-sunken);
+}
+
+.mapArt,
+.mapFrame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mapCard {
+  position: relative;
+  z-index: 1;
   display: grid;
-  gap: var(--space-l);
-  position: sticky;
-  top: calc(var(--nav-h) + 1.5rem);
+  gap: 0.7rem;
+  width: min(380px, calc(100% - 2rem));
+  margin: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--bg-elev) 92%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.5);
 }
 
-.office {
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--line-strong);
+/* With the live map, the card moves to the bottom-left so Google's own controls stay visible */
+.mapBox[data-live='true'] .mapCard {
+  position: absolute;
+  left: 0;
+  bottom: 0;
 }
 
-.officeHead {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: var(--space-m);
+.mapTitle {
+  font-size: 1.5rem;
+  font-weight: 400;
 }
 
-.officeTitle {
-  font-size: var(--step-2);
+.mapAddr {
+  line-height: 1.5;
 }
 
-.office dl {
-  margin: 0;
-  display: grid;
-  gap: var(--space-m);
+.addrLine {
+  display: block;
 }
 
-.office dt {
-  display: flex;
+.mapHours {
+  display: inline-flex;
   align-items: center;
   gap: 0.4rem;
+  font-size: var(--step--1);
+  color: var(--text-muted);
 }
 
-.office dd {
-  margin: 0.2rem 0 0;
+.mapHours svg {
+  color: var(--accent-text);
 }
 
-.map {
-  margin: 0;
+.mapActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 0.3rem;
 }
 
-.map svg {
-  width: 100%;
-  height: auto;
-  border-radius: var(--radius-m);
-  border: 1px solid var(--line);
+.mapLoad {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: var(--step--1);
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
-.map figcaption {
-  margin-top: 0.6rem;
+.mapLoad:hover {
+  color: var(--accent-text);
 }
 
-@media (max-width: 960px) {
-  .layout {
+.mapNote {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1020px) {
+  .card {
     grid-template-columns: 1fr;
   }
-  .side {
-    position: static;
+  .nextSteps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .nextSteps::before {
+    display: none;
+  }
+  .nextSteps li {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 680px) {
+  .nextSteps {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .nextSteps::before {
+    display: block;
+  }
+  .nextSteps li {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 1rem;
+  }
   .row {
     grid-template-columns: 1fr;
   }
+  /* Map on top, card below */
+  .mapBox {
+    display: grid;
+    min-height: 0;
+  }
+  .mapArt,
+  .mapFrame {
+    position: relative;
+    height: 240px;
+  }
+  .mapCard,
+  .mapBox[data-live='true'] .mapCard {
+    position: relative;
+    width: auto;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+    background: var(--bg-elev);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statusPill[data-open='true'] .statusDot::after {
+    animation: none;
+  }
+}
+
+/* Whole contact card is clickable */
+.quickValue::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.quickValue:focus-visible {
+  outline: none;
+}
+
+.quickCard:has(.quickValue:focus-visible) {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
 }

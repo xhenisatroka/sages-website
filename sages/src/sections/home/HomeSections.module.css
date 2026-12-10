@@ -2,7 +2,7 @@
 .section,
 .band,
 .why {
-  padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+  padding-block: var(--space-2xl);
 }
 
 .band {
@@ -16,7 +16,7 @@
   color: var(--accent-text);
 }
 
-/* Key figures: four cells with an accent sweep on top */
+/* Working with SAGES: four promise cells, icon + title + detail */
 .figures {
   position: relative;
   border-block: 1px solid var(--line);
@@ -24,49 +24,54 @@
 }
 
 .figGrid {
+  list-style: none;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0 auto;
-  padding-block: var(--space-m);
+  padding-block: clamp(1.25rem, 0.8rem + 1.4vw, 2rem);
 }
 
 .figCell {
   position: relative;
   display: flex;
-  flex-direction: column-reverse;
-  gap: 0.35rem;
-  padding: clamp(1rem, 0.6rem + 1.2vw, 1.75rem) clamp(0.75rem, 0.5rem + 1vw, 1.5rem);
+  gap: 0.9rem;
+  align-items: flex-start;
+  padding: clamp(0.9rem, 0.6rem + 0.8vw, 1.35rem) clamp(0.9rem, 0.5rem + 1.2vw, 1.75rem);
 }
 
 .figCell + .figCell {
   border-left: 1px solid var(--line);
 }
 
-.figCell::before {
-  content: '';
-  position: absolute;
-  top: -1px;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent), transparent 80%);
-  transform: scaleX(0.2);
-  transform-origin: left;
-  opacity: 0.5;
+.figIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  transition: transform var(--dur) var(--ease-out), background var(--dur);
 }
 
-.figValue {
-  margin: 0;
+.figCell:hover .figIcon {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.figTitle {
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 1.5rem + 2vw, 3.4rem);
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+  font-size: 1.22rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
 }
 
 .figText {
   font-size: var(--step--1);
   color: var(--text-muted);
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 /* Why Albania */
@@ -210,7 +215,7 @@
 }
 
 /* Tourism band: full-bleed image that drifts on scroll */
-.tourism {
+.feature {
   position: relative;
   min-height: 640px;
   display: flex;
@@ -219,18 +224,18 @@
   isolation: isolate;
 }
 
-.tourismBg {
+.featureBg {
   position: absolute;
   inset: -12% 0;
   z-index: -1;
 }
 
-.tourismInner {
+.featureInner {
   position: relative;
   padding-block: var(--space-xl);
 }
 
-.tourismCard {
+.featureCard {
   max-width: 34rem;
   display: grid;
   gap: 1rem;
@@ -406,50 +411,6 @@
   color: var(--accent-text);
 }
 
-/* Testimonial */
-.quote {
-  display: grid;
-  grid-template-columns: minmax(160px, 240px) minmax(0, 1fr);
-  gap: var(--space-xl);
-  align-items: center;
-}
-
-.portrait {
-  max-width: 240px;
-}
-
-.rule {
-  display: block;
-  width: 64px;
-  height: 2px;
-  background: var(--accent);
-}
-
-.quoteBody {
-  margin: 0;
-  display: grid;
-  gap: 1.25rem;
-}
-
-.quoteBody blockquote {
-  margin: 0;
-}
-
-.quoteBody blockquote p {
-  font-family: var(--font-display);
-  font-weight: 300;
-  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2.1rem);
-  line-height: 1.28;
-  max-width: 36ch;
-}
-
-.quoteBody figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-}
-
 @media (max-width: 1020px) {
   .figGrid,
   .steps {
@@ -492,11 +453,5 @@
   .figCell:nth-child(n + 2) {
     border-top: 1px solid var(--line);
     margin-top: 0.5rem;
-  }
-  .quote {
-    grid-template-columns: 1fr;
-  }
-  .portrait {
-    max-width: 160px;
   }
 }

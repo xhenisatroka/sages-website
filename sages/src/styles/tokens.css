@@ -27,9 +27,9 @@
   --space-s: 0.875rem;
   --space-m: 1.25rem;
   --space-l: 2rem;
-  --space-xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
-  --space-2xl: clamp(4rem, 3rem + 5vw, 8rem);
-  --space-3xl: clamp(5rem, 3rem + 9vw, 12rem);
+  --space-xl: clamp(2rem, 1.6rem + 1.6vw, 3rem);
+  --space-2xl: clamp(3rem, 2.2rem + 2.8vw, 5rem);
+  --space-3xl: clamp(4rem, 2.6rem + 4.5vw, 7rem);
 
   /* Layout */
   --gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);

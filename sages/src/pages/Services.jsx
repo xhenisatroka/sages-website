@@ -22,7 +22,7 @@ export default function Services() {
       <BentoGrid part={1} />
       <CtaInline variant="services" image="planning" flip secondary={false} />
       <BentoGrid part={2} />
-      <div style={{ height: 'var(--space-2xl)' }} />
+      <div style={{ height: 'var(--space-xl)' }} />
       <Models />
       <Faq />
     </>

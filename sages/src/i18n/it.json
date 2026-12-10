@@ -6,7 +6,6 @@
   "nav": {
     "home": "Home",
     "services": "Servizi",
-    "tourism": "Turismo",
     "process": "Metodo",
     "about": "Chi siamo",
     "calculator": "Calcolatore",
@@ -34,11 +33,12 @@
     "words": [
       "Inserimento dati",
       "Contabilità",
-      "ERP",
-      "CRM",
-      "Prenotazioni",
+      "Fatturazione",
+      "Report",
       "Back office",
-      "Report"
+      "ERP e CRM",
+      "Automazione",
+      "Prenotazioni"
     ]
   },
   "footer": {
@@ -54,14 +54,19 @@
     "pitchBody": "Dicci dove trovarti e cosa si sta accumulando. Ti rispondiamo entro un giorno lavorativo con un orario per una call gratuita.",
     "follow": "Seguici",
     "form": {
-      "title": "Ricevi una proposta gratuita",
+      "kicker": "Gratuita, senza impegno",
+      "title": "Proposta gratuita in un giorno lavorativo",
       "email": "La tua email",
       "emailPlaceholder": "La tua email di lavoro",
       "service": "Di cosa hai bisogno?",
-      "servicePlaceholder": "Cosa si accumula?",
-      "submit": "Continua",
-      "note": "Poi potrai aggiungere i dettagli. Niente newsletter, niente spam."
-    }
+      "servicePlaceholder": "Scegliete un servizio",
+      "submit": "Richiedi proposta",
+      "note": "Poi aggiungete qualche dettaglio nella pagina contatti. Niente newsletter, niente spam.",
+      "sub": "Indicate la vostra email e il servizio che vi serve. Rispondiamo con ambito, tempi e prezzo."
+    },
+    "allServices": "Tutti i nove servizi",
+    "backToTop": "Torna su",
+    "hours": "Lun–Ven, 08:30–17:30 CET"
   },
   "cta": {
     "secondary": "Stima le tue ore",
@@ -76,12 +81,6 @@
       "title": "Ti serve più di uno? La maggior parte dei clienti ne combina tre o quattro.",
       "body": "Raccontaci cosa hai sulla scrivania. Lo raccogliamo in un unico pacchetto con un solo team, un solo referente e un solo prezzo mensile, da adattare al cambio di stagione.",
       "primary": "Crea il mio pacchetto"
-    },
-    "tourism": {
-      "label": "Prima che inizi la stagione",
-      "title": "Prepara il back office delle prenotazioni prima dell'estate.",
-      "body": "Il momento migliore per affidarci prenotazioni e fornitori è la primavera, quando c'è tempo per un pilota. Prenota una call e pianifichiamo il passaggio intorno alla tua stagione.",
-      "primary": "Pianifica la mia stagione"
     },
     "process": {
       "label": "Il primo passo dura 30 minuti",
@@ -166,23 +165,27 @@
       "cta": "Apri il calcolatore completo"
     },
     "figures": {
-      "label": "Numeri chiave",
+      "label": "Lavorare con SAGES",
       "items": [
         {
-          "value": "24 h",
-          "text": "Tempi tipici per i lotti di inserimento dati"
+          "icon": "clock",
+          "title": "Risposta entro un giorno lavorativo",
+          "text": "Ogni richiesta riceve risposta e ogni lotto torna nella data concordata."
         },
         {
-          "value": "3",
-          "text": "Lingue di lavoro: italiano, inglese, albanese"
+          "icon": "shield",
+          "title": "I vostri dati restano nei vostri sistemi",
+          "text": "Lavoriamo nel vostro software, con accessi personali e tracciati e accordi di riservatezza firmati."
         },
         {
-          "value": "CET",
-          "text": "Lo stesso fuso orario di Roma e Milano"
+          "icon": "globe",
+          "title": "Inglese, italiano e albanese",
+          "text": "Procedure, email e report nella lingua del vostro team."
         },
         {
-          "value": "2×",
-          "text": "Ogni lotto rivisto da una seconda persona"
+          "icon": "calendar",
+          "title": "Operativi in circa tre settimane",
+          "text": "Prima un breve pilota, poi un piano mensile che potete interrompere con un mese di preavviso."
         }
       ]
     },
@@ -215,37 +218,29 @@
       "body": "La maggior parte dei clienti parte da uno di questi servizi e ne aggiunge altri entro pochi mesi. Ognuno ha le sue procedure, i suoi controlli e il suo report settimanale.",
       "all": "Vedi tutti i nove servizi"
     },
-    "tourism": {
-      "label": "Per tour operator, agenzie e hotel",
-      "title": "Alta stagione, sotto controllo.",
-      "body": "In estate prenotazioni, contratti, ospiti e fornitori si muovono tutti insieme. Confermiamo ogni prenotazione in giornata, sollecitiamo ogni contratto non firmato e verifichiamo ogni fattura dei fornitori rispetto a quanto prenotato. Il tuo team passa la stagione con i viaggiatori, non nelle caselle email.",
+    "band": {
+      "label": "Per aziende in Albania e all'estero",
+      "title": "Il vostro back office, gestito.",
+      "body": "Fatture, registrazioni, report e i sistemi che li sostengono seguono un calendario concordato con voi. Un team dedicato a Tirana svolge il lavoro, una seconda persona lo controlla e ricevete un report settimanale nella vostra lingua.",
       "points": [
-        "Prenotazioni e modifiche",
-        "Contratti con clienti e fornitori",
-        "Anagrafica ospiti e follow-up",
-        "Riconciliazione di fine stagione"
+        "Inserimento dati e fatturazione",
+        "Registri contabili",
+        "Report e dashboard",
+        "ERP, CRM e sistemi di prenotazione"
       ],
-      "cta": "Scopri il supporto al turismo"
+      "cta": "Vedi tutti i servizi"
     },
     "industries": {
       "label": "Con chi lavoriamo",
       "title": "Pensato per aziende con tante carte e team piccoli.",
       "items": [
         {
-          "name": "Turismo e viaggi",
-          "text": "Tour operator e agenzie con picchi stagionali di prenotazioni e lavoro sui fornitori."
-        },
-        {
-          "name": "Ospitalità",
-          "text": "Hotel e strutture ricettive che hanno bisogno di anagrafiche pulite e fatture fornitori verificate."
+          "name": "Aziende straniere in Albania",
+          "text": "Imprese italiane ed europee che cercano un back office locale nella loro lingua."
         },
         {
           "name": "Commercio e distribuzione",
           "text": "Negozi e distributori con grandi volumi di fatture fornitori e documenti di magazzino."
-        },
-        {
-          "name": "Aziende straniere in Albania",
-          "text": "Imprese italiane ed europee che cercano un back office locale nella loro lingua."
         },
         {
           "name": "Servizi professionali",
@@ -254,6 +249,14 @@
         {
           "name": "Startup in crescita",
           "text": "Team piccoli che vogliono un'amministrazione fatta bene prima di assumere qualcuno."
+        },
+        {
+          "name": "Turismo e viaggi",
+          "text": "Tour operator e agenzie con picchi stagionali di prenotazioni e lavoro sui fornitori."
+        },
+        {
+          "name": "Ospitalità",
+          "text": "Hotel e strutture ricettive che hanno bisogno di anagrafiche pulite e fatture fornitori verificate."
         }
       ]
     },
@@ -518,7 +521,19 @@
       "how": "Come funziona",
       "related": "Spesso abbinato a",
       "back": "Tutti i servizi",
-      "next": "Servizio successivo"
+      "next": "Servizio successivo",
+      "glance": "In breve",
+      "focus": "Punto chiave",
+      "languages": "Lingue",
+      "languagesValue": "Inglese, italiano, albanese",
+      "start": "Avvio",
+      "startValue": "In circa tre settimane",
+      "quality": "Qualità",
+      "qualityValue": "Ogni lotto controllato da una seconda persona",
+      "request": "Richiedi una proposta per questo servizio",
+      "requestNote": "Gratuita, con risposta entro un giorno lavorativo.",
+      "included": "{{count}} attività incluse",
+      "why": "Perché i team scelgono SAGES"
     },
     "models": {
       "label": "Come collaborare",
@@ -570,83 +585,10 @@
           "q": "C'è un contratto minimo?",
           "a": "Nessun vincolo lungo. I piani mensili si possono modificare o interrompere con un mese di preavviso."
         }
-      ]
-    }
-  },
-  "tourism": {
-    "meta": {
-      "title": "Supporto operativo per il turismo",
-      "description": "Gestione di prenotazioni, contratti, clienti e fornitori per tour operator, agenzie e hotel in Albania e all'estero."
-    },
-    "hero": {
-      "label": "Per tour operator, agenzie e hotel",
-      "title": "I tuoi ospiti vedono il mare. Noi vediamo le conferme.",
-      "intro": "Quando parte la stagione, prenotazioni, modifiche e messaggi dei fornitori arrivano tutto il giorno. Noi gestiamo quella parte, così il tuo team pensa al viaggio.",
-      "more": "Lavoriamo per tour operator, agenzie di viaggio, hotel e strutture ricettive sulla costa e nelle città, in italiano, inglese e albanese, dentro i sistemi di prenotazione che usi già."
-    },
-    "areas": {
-      "label": "Quattro ambiti che seguiamo",
-      "title": "Un team dietro ogni prenotazione.",
-      "items": [
-        {
-          "title": "Prenotazioni",
-          "text": "Nuove prenotazioni, modifiche e cancellazioni confermate in giornata, nella lingua dell'ospite."
-        },
-        {
-          "title": "Contratti",
-          "text": "Contratti con clienti, hotel, trasporti e guide preparati, inviati e seguiti fino alla firma."
-        },
-        {
-          "title": "Clienti",
-          "text": "Un database clienti pulito, con storico, preferenze e follow-up dopo il viaggio."
-        },
-        {
-          "title": "Fornitori",
-          "text": "Allotment, tariffe e pagamenti dovuti, verificati su ogni prenotazione."
-        }
-      ]
-    },
-    "day": {
-      "label": "Una giornata tipo in alta stagione",
-      "title": "Ecco com'è una giornata di lavoro.",
-      "intro": "Scorri una giornata tipo per un tour operator che seguiamo. Gli orari sono indicativi.",
-      "items": [
-        {
-          "time": "08:00",
-          "title": "Posta della notte",
-          "text": "Richieste da altri fusi orari smistate, con risposta o inoltro."
-        },
-        {
-          "time": "09:30",
-          "title": "Conferme di prenotazione",
-          "text": "Nuove prenotazioni inserite nel sistema e confermate agli ospiti."
-        },
-        {
-          "time": "11:00",
-          "title": "Contratti in uscita",
-          "text": "Contratti di gruppo preparati e inviati per la firma."
-        },
-        {
-          "time": "13:30",
-          "title": "Controllo fornitori",
-          "text": "Allotment degli hotel e orari dei transfer confrontati con gli arrivi di domani."
-        },
-        {
-          "time": "15:30",
-          "title": "Modifiche degli ospiti",
-          "text": "Cambi di data, upgrade di camera e richieste speciali gestiti."
-        },
-        {
-          "time": "17:30",
-          "title": "Report giornaliero",
-          "text": "Una pagina di sintesi: prenotazioni, questioni aperte e pagamenti dovuti."
-        }
-      ]
-    },
-    "systems": {
-      "label": "I tuoi strumenti, non i nostri",
-      "title": "Lavoriamo dentro i sistemi di prenotazione e gestione che usi già.",
-      "body": "Se stai passando a un nuovo sistema di booking o CRM, possiamo migrare i dati e affiancare il tuo team durante il cambio."
+      ],
+      "cardTitle": "Avete altre domande?",
+      "cardText": "Scriveteci: una persona del team risponde entro un giorno lavorativo.",
+      "cardCta": "Scriveteci"
     }
   },
   "process": {
@@ -729,6 +671,15 @@
       "body": [
         "I saggi sono quelli che notano la fattura mancante, ricontrollano la data e chiedono invece di tirare a indovinare. È il tipo di team che abbiamo costruito.",
         "Lavoriamo per aziende locali e per aziende straniere che operano con l'Albania, in italiano, inglese e albanese, e trattiamo i tuoi dati come se fossero nostri."
+      ],
+      "word": "saggio",
+      "phonetic": "/ˈsad.dʒo/",
+      "pos": "sostantivo",
+      "meaning": "Una persona attenta a ciò che conta.",
+      "traits": [
+        "Nota",
+        "Ricontrolla",
+        "Chiede prima"
       ]
     },
     "story": {
@@ -747,23 +698,53 @@
           "text": "I registri si allineano, le scadenze finiscono in calendario e non si perde più nulla."
         }
       ],
-      "cards": [
-        "Fattura 0417",
-        "Contratto hotel",
-        "Ricevuta carburante",
-        "Modifica prenotazione",
-        "Preventivo fornitore",
-        "Estratto conto",
-        "Foglio paghe",
-        "Lista ospiti"
+      "title": "Come cambiano le pratiche.",
+      "chips": [
+        "38 documenti da ordinare",
+        "Registrati e controllati",
+        "Archiviati in tempo, ogni settimana"
+      ]
+    },
+    "compare": {
+      "label": "Prima e dopo",
+      "title": "Cosa cambia quando arriva SAGES.",
+      "before": "Prima",
+      "after": "Con SAGES",
+      "beforeItems": [
+        "Ricevute e fatture sparse tra le caselle email",
+        "La chiusura del mese richiede una settimana di solleciti",
+        "Solo una persona sa dove si trova tutto",
+        "Errori scoperti dal commercialista, troppo tardi"
       ],
-      "ledgerHead": [
-        "Documento",
-        "Stato",
-        "Importo"
-      ],
-      "status": "Archiviato",
-      "calendar": "Scadenze del mese"
+      "afterItems": [
+        "Ogni documento registrato e archiviato nella stessa settimana",
+        "Un pacchetto di fine mese ordinato, alla data concordata",
+        "Procedure scritte che chiunque può seguire",
+        "Ogni lotto controllato da una seconda persona"
+      ]
+    },
+    "team": {
+      "label": "Il team",
+      "title": "Quattro competenze, un solo team.",
+      "intro": "Ogni cliente ha un referente dedicato e gli specialisti di cui il suo lavoro ha bisogno.",
+      "roles": [
+        {
+          "title": "Contabili",
+          "text": "Tengono in ordine registrazioni, fatture e riconciliazioni."
+        },
+        {
+          "title": "Amministrativi",
+          "text": "Gestiscono documenti, inserimento dati e attività quotidiane di back office."
+        },
+        {
+          "title": "Specialisti operativi",
+          "text": "Seguono prenotazioni, contratti e fornitori per viaggi e ospitalità."
+        },
+        {
+          "title": "Specialisti di sistemi",
+          "text": "Configurano strumenti, automazioni e integrazioni tra i tuoi sistemi."
+        }
+      ]
     },
     "values": {
       "label": "In cosa crediamo",
@@ -914,7 +895,7 @@
     ],
     "testimonials": {
       "label": "Cosa dicono i clienti",
-      "title": "Con le loro parole.",
+      "title": "Le loro parole, i loro risultati.",
       "prev": "Citazione precedente",
       "next": "Citazione successiva",
       "pause": "Metti in pausa la rotazione",
@@ -925,17 +906,23 @@
         {
           "quote": "Abbiamo smesso di temere la prima settimana di ogni mese. I registri sono semplicemente pronti.",
           "name": "Nome Cognome",
-          "role": "Responsabile finanziario, azienda retail"
+          "role": "Responsabile finanziario, azienda retail",
+          "result": "−70%",
+          "resultLabel": "ritardi di fine mese"
         },
         {
           "quote": "Ad agosto avevamo il doppio delle prenotazioni e metà dello stress. Rispondevano agli ospiti più in fretta di noi.",
           "name": "Nome Cognome",
-          "role": "Titolare, tour operator"
+          "role": "Titolare, tour operator",
+          "result": "2×",
+          "resultLabel": "prenotazioni gestite ad agosto"
         },
         {
           "quote": "Avere a Tirana un team che ci scrive nella nostra lingua ha reso la scelta facile.",
           "name": "Nome Cognome",
-          "role": "Direttore operativo, azienda straniera"
+          "role": "Direttore operativo, azienda straniera",
+          "result": "100%",
+          "resultLabel": "report scritti in italiano"
         }
       ]
     }
@@ -991,8 +978,45 @@
     },
     "map": {
       "label": "Mappa della sede",
-      "caption": "Mappa segnaposto. Qui andrà una mappa incorporata."
-    }
+      "title": "Trova l'ufficio",
+      "load": "Mostra la mappa interattiva",
+      "note": "Apre Google Maps nella pagina.",
+      "frameTitle": "Google Maps: ufficio SAGES a Tirana"
+    },
+    "quick": {
+      "title": "Contattaci direttamente",
+      "call": "Chiamaci",
+      "email": "Scrivici",
+      "visit": "Vieni a trovarci",
+      "callAction": "Chiama ora",
+      "emailAction": "Scrivi una email",
+      "visitAction": "Indicazioni"
+    },
+    "status": {
+      "open": "Ufficio aperto ora",
+      "closed": "Ufficio chiuso ora",
+      "reply": "Risposta entro un giorno lavorativo"
+    },
+    "next": {
+      "title": "Cosa succede dopo",
+      "steps": [
+        {
+          "title": "Rispondiamo entro un giorno lavorativo",
+          "text": "Una persona reale legge il messaggio e ti risponde nella tua lingua."
+        },
+        {
+          "title": "Una call di 30 minuti",
+          "text": "Parliamo di volumi, strumenti e scadenze. Nessun copione commerciale."
+        },
+        {
+          "title": "Una proposta scritta",
+          "text": "Ambito, tempi e prezzo entro una settimana. Poi decidi tu."
+        }
+      ],
+      "languages": "Lavoriamo in"
+    },
+    "formTitle": "Raccontaci il tuo lavoro",
+    "formSub": "Bastano due minuti. Servono solo nome, email e messaggio."
   },
   "notFound": {
     "meta": {
@@ -1006,14 +1030,22 @@
     "services": "Sfoglia i servizi"
   },
   "images": {
-    "office": "Illustrazione di una scrivania nell'ufficio di Tirana con un portatile che mostra un registro",
-    "tirana": "Illustrazione di Tirana con edifici colorati e le montagne sullo sfondo",
-    "coast": "Illustrazione della costa albanese con una barca a vela e ombrelloni",
-    "meeting": "Illustrazione di un tavolo riunioni visto dall'alto, con portatili e appunti",
-    "documents": "Illustrazione di una pila di documenti verificati con un timbro di approvazione",
-    "hotel": "Illustrazione della reception di un hotel con portachiavi e campanello",
-    "planning": "Illustrazione di un calendario da parete con il lavoro pianificato e post-it",
-    "retail": "Illustrazione di un negozio con tenda da sole e scatoloni",
+    "office": "Un piccolo team che lavora insieme ai portatili su un tavolo condiviso",
+    "tirana": "Piazza Skanderbeg nel centro di Tirana in una giornata di sole",
+    "coast": "Le isole di Ksamil e il mare turchese della Riviera albanese, viste dall’alto",
+    "boat": "Una barca sull’acqua turchese lungo la costa albanese",
+    "meeting": "Colleghi in riunione che discutono davanti a un portatile",
+    "documents": "Documenti su una scrivania con una penna e una calcolatrice",
+    "accounting": "Documenti finanziari in una cartella accanto a una penna e a un telefono",
+    "hotel": "La hall di un hotel con il banco della reception e i divanetti",
+    "planning": "Un team che pianifica il lavoro con dei post-it su un tavolo",
+    "workshop": "Una persona che mappa un processo su una lavagna piena di note",
+    "retail": "Scatole di merce sugli scaffali di un magazzino",
+    "reporting": "Grafici e numeri sulla dashboard di un portatile",
+    "systems": "Un portatile con dashboard aziendali su una scrivania",
+    "integrations": "Uno specialista che lavora su più schermi alla scrivania",
+    "team": "Un team al lavoro attorno a un tavolo in ufficio",
+    "partnership": "Due persone si stringono la mano all’inizio di una collaborazione",
     "portrait": "Ritratto segnaposto di un cliente"
   }
 }
