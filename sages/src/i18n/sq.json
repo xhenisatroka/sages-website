@@ -17,7 +17,16 @@
     "menu": "Menyja",
     "close": "Mbyll menynë",
     "themeToLight": "Kalo në temën e çelët",
-    "themeToDark": "Kalo në temën e errët"
+    "themeToDark": "Kalo në temën e errët",
+    "desc": {
+      "home": "Fillo këtu",
+      "services": "Çfarë bëjmë",
+      "process": "Si punojmë",
+      "about": "Kush jemi",
+      "work": "Klientët dhe rezultatet"
+    },
+    "proposal": "Merr një ofertë falas",
+    "reach": "Ose na kontakto direkt"
   },
   "common": {
     "placeholder": "Shembull",

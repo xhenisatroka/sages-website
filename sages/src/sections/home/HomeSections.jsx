@@ -98,7 +98,6 @@ export function ServicesGrid() {
           label={t('home.services.label')}
           title={t('home.services.title')}
           intro={t('home.services.body')}
-          link={<LocalLink to="services">{t('home.services.all')}</LocalLink>}
         />
         <ul className={styles.svcGrid}>
           {SIX.map((slug, i) => {

@@ -17,7 +17,16 @@
     "menu": "Menu",
     "close": "Close menu",
     "themeToLight": "Switch to light theme",
-    "themeToDark": "Switch to dark theme"
+    "themeToDark": "Switch to dark theme",
+    "desc": {
+      "home": "Start here",
+      "services": "What we do",
+      "process": "How we work",
+      "about": "Who we are",
+      "work": "Clients and results"
+    },
+    "proposal": "Get a free proposal",
+    "reach": "Or reach us directly"
   },
   "common": {
     "placeholder": "Placeholder",
@@ -119,7 +128,7 @@
       "description": "SAGES handles data entry, accounting records, tourism operations and back-office work for businesses in Albania and abroad, so you can run the business."
     },
     "hero": {
-      "label": "Back-office and admin outsourcing from Tirana",
+      "label": "Back-office and admin outsourcing",
       "headline": "We do the back office,\nyou do the business.",
       "sub": "SAGES is a team of accountants, administrators and operations specialists in Albania. We take over the work that slows companies down: entering invoices, keeping records straight, confirming bookings and preparing reports. You get a named team, written procedures and a weekly report, in English, Italian or Albanian.",
       "primary": "Book a free call",

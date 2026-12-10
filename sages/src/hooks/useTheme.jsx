@@ -5,33 +5,17 @@ const ThemeContext = createContext(null);
 const KEY = 'sages-theme';
 
 function initialTheme() {
-  if (typeof document === 'undefined') return 'dark';
-  return document.documentElement.getAttribute('data-theme') || 'dark';
+  if (typeof document === 'undefined') return 'light';
+  return document.documentElement.getAttribute('data-theme') || 'light';
 }
 
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(initialTheme);
-  const [userChose, setUserChose] = useState(() => {
-    try {
-      return Boolean(localStorage.getItem(KEY));
-    } catch {
-      return false;
-    }
-  });
 
   // Apply to <html> whenever it changes.
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
-
-  // Follow the OS until the visitor makes an explicit choice.
-  useEffect(() => {
-    if (userChose) return undefined;
-    const mq = window.matchMedia('(prefers-color-scheme: light)');
-    const onChange = (e) => setTheme(e.matches ? 'light' : 'dark');
-    mq.addEventListener('change', onChange);
-    return () => mq.removeEventListener('change', onChange);
-  }, [userChose]);
 
   /**
    * Toggle with a circular clip-path reveal from the button (View Transitions API).
@@ -42,7 +26,6 @@ export function ThemeProvider({ children }) {
       const next = theme === 'dark' ? 'light' : 'dark';
       const commit = () => {
         setTheme(next);
-        setUserChose(true);
         try {
           localStorage.setItem(KEY, next);
         } catch {

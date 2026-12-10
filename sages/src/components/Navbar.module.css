@@ -120,36 +120,138 @@
   inset: 0;
   z-index: -1;
   background: var(--bg);
-  padding: calc(var(--nav-h) + 2rem) var(--gutter) 2rem;
+  padding: calc(var(--nav-h) + 1.25rem) var(--gutter) 1.5rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  gap: 1.25rem;
   overflow-y: auto;
 }
 
 .panelList {
   list-style: none;
+  display: grid;
+  gap: 6px;
 }
 
 .panelLink {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.45rem 0;
-  border-bottom: 1px solid var(--line);
-  font-family: var(--font-display);
-  font-size: clamp(1.9rem, 1.2rem + 4vw, 3.2rem);
-  line-height: 1.1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem 0.9rem 0.7rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 14px;
   text-decoration: none;
+  transition: background-color var(--dur-fast), border-color var(--dur-fast);
 }
 
-.panelLink:global(.active) span:last-child {
-  font-style: italic;
+.panelLink:hover {
+  background: var(--bg-elev);
+}
+
+.panelIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.panelText {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.panelLabel {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.15;
+}
+
+.panelDesc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.panelArrow {
+  color: var(--text-muted);
+}
+
+/* Current page */
+.panelLink:global(.active) {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  background: color-mix(in srgb, var(--accent) 8%, var(--bg-elev));
+}
+
+.panelLink:global(.active) .panelIcon {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
+.panelLink:global(.active) .panelArrow {
+  color: var(--accent-text);
+}
+
+.panelCta {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg-elev);
+}
+
+.panelBtn {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.panelCta > span:first-child {
+  display: block;
+}
+
+.panelReach {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.panelContacts {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.panelContacts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.panelContacts svg {
+  flex: none;
   color: var(--accent-text);
 }
 
 .panelFoot {
-  padding-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.panelFootLabel {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
 }
 
 /* Links collapse into the menu early, because IT/SQ labels are longer */
