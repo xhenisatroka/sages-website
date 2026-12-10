@@ -17,16 +17,7 @@
     "menu": "Menu",
     "close": "Chiudi il menu",
     "themeToLight": "Passa al tema chiaro",
-    "themeToDark": "Passa al tema scuro",
-    "desc": {
-      "home": "Inizia da qui",
-      "services": "Cosa facciamo",
-      "process": "Come lavoriamo",
-      "about": "Il nostro team",
-      "work": "Clienti e risultati"
-    },
-    "proposal": "Richiedi una proposta gratuita",
-    "reach": "Oppure contattaci direttamente"
+    "themeToDark": "Passa al tema scuro"
   },
   "common": {
     "placeholder": "Segnaposto",

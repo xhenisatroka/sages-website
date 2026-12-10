@@ -12,14 +12,10 @@ import { NAV_ROUTES } from '../routes/routeMap.js';
 import { useLocalizedPath } from '../hooks/useLang.js';
 import { useLenis } from '../hooks/useLenis.jsx';
 import { prefetchRoute } from '../routes/pageLoaders.js';
-import { contact } from '../data/site.js';
 import styles from './Navbar.module.css';
 
-// Mobile menu rows: icon per page
-const MENU = [
-  { key: 'home', path: '', icon: 'compassRose' },
-  ...NAV_ROUTES.map((r) => ({ ...r, icon: { services: 'stack', process: 'gear', about: 'handshake', work: 'chart' }[r.key] || 'arrow' })),
-];
+// Mobile menu: every page as a plain link
+const MENU = [{ key: 'home', path: '' }, ...NAV_ROUTES, { key: 'contact', path: 'contact' }];
 const EASE = [0.22, 1, 0.36, 1];
 
 export default function Navbar() {
@@ -137,49 +133,19 @@ export default function Navbar() {
                 {MENU.map((r, i) => (
                   <motion.li
                     key={r.key}
-                    initial={reduced ? false : { y: 16, opacity: 0 }}
+                    initial={reduced ? false : { y: 12, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.12 + i * 0.05, duration: 0.45, ease: EASE }}
+                    transition={{ delay: 0.1 + i * 0.04, duration: 0.4, ease: EASE }}
                   >
                     <NavLink to={lp(r.path)} end={r.path === ''} className={styles.panelLink}>
-                      <span className={styles.panelIcon}>
-                        <Icon name={r.icon} size={18} />
-                      </span>
-                      <span className={styles.panelText}>
-                        <span className={styles.panelLabel}>{t(`nav.${r.key}`)}</span>
-                        <span className={styles.panelDesc}>{t(`nav.desc.${r.key}`)}</span>
-                      </span>
-                      <Icon name="arrow" size={16} className={styles.panelArrow} />
+                      {t(`nav.${r.key}`)}
                     </NavLink>
                   </motion.li>
                 ))}
               </ul>
             </nav>
 
-            <motion.div
-              className={styles.panelCta}
-              initial={reduced ? false : { y: 16, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.12 + MENU.length * 0.05, duration: 0.45, ease: EASE }}
-            >
-              <MagneticButton to="contact" variant="primary" className={styles.panelBtn}>
-                {t('nav.proposal')}
-              </MagneticButton>
-              <p className={styles.panelReach}>{t('nav.reach')}</p>
-              <div className={styles.panelContacts}>
-                <a href={`tel:${contact.phoneHref}`}>
-                  <Icon name="phone" size={16} />
-                  {contact.phone}
-                </a>
-                <a href={`mailto:${contact.email}`}>
-                  <Icon name="mail" size={16} />
-                  {contact.email}
-                </a>
-              </div>
-            </motion.div>
-
             <div className={styles.panelFoot}>
-              <span className={styles.panelFootLabel}>{t('nav.language')}</span>
               <LangSwitcher onSwitch={() => setOpen(false)} />
             </div>
           </motion.div>

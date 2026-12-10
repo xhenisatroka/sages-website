@@ -17,16 +17,7 @@
     "menu": "Menu",
     "close": "Close menu",
     "themeToLight": "Switch to light theme",
-    "themeToDark": "Switch to dark theme",
-    "desc": {
-      "home": "Start here",
-      "services": "What we do",
-      "process": "How we work",
-      "about": "Who we are",
-      "work": "Clients and results"
-    },
-    "proposal": "Get a free proposal",
-    "reach": "Or reach us directly"
+    "themeToDark": "Switch to dark theme"
   },
   "common": {
     "placeholder": "Placeholder",
